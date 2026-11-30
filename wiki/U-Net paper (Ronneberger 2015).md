@@ -74,7 +74,7 @@ The paper lists none beyond the data-hungry caveat it addresses; it asserts appl
 
 %% refs:start %%
 **Cites in this wiki**: [[AlexNet (Krizhevsky 2012)]]
-**Cited by in this wiki**: [[Bayesian DenseED surrogate (Zhu 2018)]], [[DDIM (Song 2021)]], [[DDPM (Ho 2020)]], [[EDM2 (Karras 2024)]], [[FNO (Li 2021)]], [[Fourier space diffusion (Falck 2025)]], [[IFT for UQ of differential equations (Hao 2024)]], [[Min-SNR weighting (Hang 2023)]], [[Neural operator (Kovachki 2022)]]
+**Cited by in this wiki**: [[Bayesian DenseED surrogate (Zhu 2018)]], [[DDIM (Song 2021)]], [[DDPM (Ho 2020)]], [[EDM2 (Karras 2024)]], [[FNO (Li 2021)]], [[Fourier space diffusion (Falck 2025)]], [[FunDiff (Wang 2026)]], [[IFT for UQ of differential equations (Hao 2024)]], [[Min-SNR weighting (Hang 2023)]], [[Neural operator (Kovachki 2022)]]
 **Software cited**: [[software#Caffe|Caffe]]
 %% refs:end %%
 

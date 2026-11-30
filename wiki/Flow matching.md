@@ -61,6 +61,7 @@ Wiki note: the deterministic [[Diffusion models#Probability-flow ODE|probability
 - [[Step-by-step diffusion (Nakkiran 2025)]]: Chapter 4.
 - [[Flow matching tutorial (Chen 2024)]]: the general recipe, design choices and adaptations.
 - [[Inflationary flows (de Albuquerque 2024)]]: its pfODE is a full-covariance Gaussian-path flow (App. A.5), so it could be trained by flow matching.
+- [[FunDiff (Wang 2026)]]: rectified flow in an FAE latent space (eq. 9 p. 13).
 
 **Sources**: `papers/IFT/Wang - Generative priors for spatiotemporal turbulence.pdf`, `papers/Diffusion/Nakkiran, Bradley, Zhou, Advani - Step-by-Step Diffusion An Elementary Tutorial.pdf`, `papers/Diffusion/Chen, Lipman, Ben-Hamu - Flow Matching Tutorial.pdf`, `papers/Diffusion/de Albuquerque, Pearson - Inflationary Flows Calibrated Bayesian Inference with Diffusion-Based Models.pdf`.
 **Last updated**: 2026-11-11

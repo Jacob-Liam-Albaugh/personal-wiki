@@ -108,3 +108,4 @@ None of its own. The deck shows samples and cites numbers from the referenced pa
 ## Related pages
 - [[Flow matching]] · [[Diffusion models]] · [[Diffusion posterior sampling]] · [[Classifier-free guidance]] · [[Classifier guidance]]
 - [[Equivariance]] · [[Normalizing flows]] · [[Noise prediction]] · [[Neural ODE]]
+- [[FunDiff (Wang 2026)]]

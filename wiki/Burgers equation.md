@@ -37,6 +37,7 @@ The FNO error is flat in $s$, which is evidence of [[Discretization invariance]]
 ## Where it appears
 - [[FNO (Li 2021)]], [[Neural operator (Kovachki 2022)]].
 - Benchmark in [[PINNs (Raissi 2019)]] and the worked example in Box 3 of [[Physics-informed ML review (Karniadakis 2021)]].
+- [[FunDiff (Wang 2026)]]: generative reconstruction with a PDE-residual loss, ν = 0.001 (Fig. 4 p. 9).
 
 ## Related pages
 - [[Darcy flow]] · [[Navier-Stokes equations]] · [[Operator learning]]

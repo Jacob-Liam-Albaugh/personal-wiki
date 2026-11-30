@@ -65,6 +65,7 @@ Regenerate the file list when files are added; keep the status column in sync on
 | `Song, Ermon - Improved Techniques for Training Score-Based Generative Models.pdf` | 11 | ingested → [[NCSNv2 (Song 2020)]] | from Downloads; `2011.13456v2.pdf` in the same batch was an identical copy of the Score SDE file, not filed |
 | `Song, Meng, Ermon - Denoising Diffusion Implicit Models.pdf` | 22 | ingested → [[DDIM (Song 2021)]] |  |
 | `Wang - Generative priors for spatiotemporal turbulence.pdf` | 24 | ingested → [[Generative priors for turbulence (Wang 2026)]] | duplicate (identical file) of the papers/IFT/ copy |
+| `Wang et al - FunDiff - Diffusion Models Over Function Spaces for Physics-Informed Generative Modeling.pdf` | 15 | ingested → [[FunDiff (Wang 2026)]] | from `Wang, Dou, Shan, Liu, Lu Lu - FunDiff - Diffusion Models Over Function Spaces for Physics-Informed Generative Modeling.pdf`; added 2026-11-30 |
 
 ## papers/Generative ML
 
@@ -471,4 +472,4 @@ Cited by URL and commit; no local copy, because `text_books/` is read only.
 
 ## Totals
 
-alias: 8, ingested: 230, reference: 38
+alias: 8, ingested: 231, reference: 38

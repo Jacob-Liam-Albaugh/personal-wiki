@@ -283,3 +283,12 @@
 - [[Min-SNR weighting (Hang 2023)]]: timesteps as conflicting tasks; w_t = min{SNR(t), 5}; 3.4× faster convergence; ImageNet-256 FID 2.06 (Table 5 p. 8).
 - The appendices for EDM and EDM2 and the Min-SNR supplement are not in the PDFs; the pages mark what relies on them.
 - Back-links on Noise schedule, Diffusion models, DDPM, DDIM, Score matching, Score SDE (Song 2021), DDIM (Song 2021), Improved DDPM (Nichol 2021) and Classifier-free guidance (Ho 2022).
+
+## [2026-11-30] ingest | FunDiff (Wang 2026)
+- [[FunDiff (Wang 2026)]]: function autoencoder (ViT + Perceiver encoder, query-anywhere decoder) plus a rectified-flow DiT in the latent space (Fig. 1 p. 5, eq. 9 p. 13).
+- Theory: W1 ≤ autoencoder error + Lip(D) · latent W1 (eq. 1 p. 3). RKHS and Barron rates; minimax lower bound matching up to poly(log log n) (Theorems 1-3).
+- Physics enters only through the decoder: periodic embedding, stream function, symmetrised decoder, or PDE-residual loss.
+- Kolmogorov, Burgers, linear elasticity and RANS mass transfer; beats FNO, CViT, DPS and DiffusionPDE on noisy, low-resolution reconstruction (Figs. 3-6).
+- Published Nat. Commun. 17:5749 (2026). The Supplementary (proofs, baselines) is not in the PDF.
+- Back-links on Diffusion models, Flow matching, Neural operator, Burgers equation, Diffusion posterior sampling, PISD (Gallon 2026), Generative priors for turbulence (Wang 2026) and Flow matching tutorial (Chen 2024). PISD's plain-text "FunDiff (Wang 2025)" is now a link.
+
