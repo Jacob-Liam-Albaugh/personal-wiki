@@ -48,9 +48,14 @@ Regenerate the file list when files are added; keep the status column in sync on
 |---|---|---|---|
 | `Akhound-Sadegh, Rector-Brooks, Bose et al - Iterated Denoising Energy Matching for Sampling from Boltzmann Densities.pdf` | 27 | ingested → [[iDEM (Akhound-Sadegh 2024)]] | from USB (`akhound-sadegh24a.pdf`); appendix not read |
 | `Chen, Lipman, Ben-Hamu - Flow Matching Tutorial.pdf` | 175 | ingested → [[Flow matching tutorial (Chen 2024)]] | NeurIPS 2024 tutorial slides; text extraction only |
+| `Hang et al - Efficient Diffusion Training via Min-SNR Weighting Strategy.pdf` | 11 | ingested → [[Min-SNR weighting (Hang 2023)]] | from `Hang_Efficient_Diffusion_Training_via_Min-SNR_Weighting_Strategy_ICCV_2023_paper.pdf`; added 2026-11-30 |
 | `Ho, Jain, Abbeel - Denoising Diffusion Probabilistic Models.pdf` | 25 | ingested → [[DDPM (Ho 2020)]] |  |
 | `Ho, Salimans - Classifier-Free Diffusion Guidance.pdf` | 14 | ingested → [[Classifier-free guidance (Ho 2022)]] |  |
+| `Karras et al - Analyzing and Improving the Training Dynamics of Diffusion Models.pdf` | 11 | ingested → [[EDM2 (Karras 2024)]] | from `Karras_Analyzing_and_Improving_the_Training_Dynamics_of_Diffusion_Models_CVPR_2024_paper.pdf`; added 2026-11-30 |
+| `Karras et al - Elucidating the Design Space of Diffusion-Based Generative Models.pdf` | 13 | ingested → [[EDM (Karras 2022)]] | from `NeurIPS-2022-elucidating-the-design-space-of-diffusion-based-generative-models-Paper-Conference.pdf`; added 2026-11-30 |
 | `Nakkiran, Bradley, Zhou, Advani - Step-by-Step Diffusion An Elementary Tutorial.pdf` | 77 | ingested → [[Step-by-step diffusion (Nakkiran 2025)]] |  |
+| `Nichol, Dhariwal - Improved Denoising Diffusion Probabilistic Models - Supplementary.pdf` | 8 | ingested → [[Improved DDPM (Nichol 2021)]] | from `nichol21a-supp.pdf`; anonymous submission version; added 2026-11-30 |
+| `Nichol, Dhariwal - Improved Denoising Diffusion Probabilistic Models.pdf` | 10 | ingested → [[Improved DDPM (Nichol 2021)]] | from `nichol21a.pdf`; added 2026-11-30 |
 | `Radford et al - Learning Transferable Visual Models From Natural Language Supervision (CLIP) - Supplementary.pdf` | 25 | ingested → [[CLIP (Radford 2021)]] |  |
 | `Radford et al - Learning Transferable Visual Models From Natural Language Supervision (CLIP).pdf` | 16 | ingested → [[CLIP (Radford 2021)]] |  |
 | `Ronneberger, Fischer, Brox - U-Net Convolutional Networks for Biomedical Image Segmentation.pdf` | 8 | ingested → [[U-Net paper (Ronneberger 2015)]] |  |
@@ -466,4 +471,4 @@ Cited by URL and commit; no local copy, because `text_books/` is read only.
 
 ## Totals
 
-alias: 8, ingested: 225, reference: 38
+alias: 8, ingested: 230, reference: 38

@@ -8,14 +8,14 @@ tags: [diffusion, generative, signals]
 authors: ["[[Fabian Falck]]", "[[Teodora Pandeva]]", "[[Kiarash Zahirnia]]", "[[Rachel Lawrence]]", "[[Richard E. Turner]]", "[[Edward Meeds]]", "[[Javier Zazo]]", "[[Sushrut Karmalkar]]"]
 year: 2025
 venue: "arXiv:2505.11278v1 (Microsoft Research preprint)"
-file: "[[papers/ML/Falck et al - A Fourier Space Perspective on Diffusion Models.pdf]]"
+file: "[[papers/Diffusion/Falck et al - A Fourier Space Perspective on Diffusion Models.pdf]]"
 ---
 
 # Fourier space diffusion (Falck 2025)
 
 **Summary**: In Fourier space, DDPM's white noise drowns the high frequencies of power-law data faster and earlier than the low ones. That makes the reverse step non-Gaussian at high frequencies, so they are generated badly. The fix is to noise each frequency in proportion to its signal variance (EqualSNR). FID stays about the same and high-frequency fidelity is clearly better.
 
-**Authors**: Fabian Falck, Teodora Pandeva, Kiarash Zahirnia, Rachel Lawrence, Richard Turner, Edward Meeds, Javier Zazo, Sushrut Karmalkar · **Year**: 2025 · **File**: [[papers/ML/Falck et al - A Fourier Space Perspective on Diffusion Models.pdf]]
+**Authors**: Fabian Falck, Teodora Pandeva, Kiarash Zahirnia, Rachel Lawrence, Richard Turner, Edward Meeds, Javier Zazo, Sushrut Karmalkar · **Year**: 2025 · **File**: [[papers/Diffusion/Falck et al - A Fourier Space Perspective on Diffusion Models.pdf]]
 
 Printed page = PDF page (41 pp). Main-text eqs. 1-7; appendix eqs. 8-14.
 
@@ -115,7 +115,7 @@ Elsewhere:
 **Cites in this wiki**: [[Score SDE (Song 2021)]], [[Spectral bias (Rahaman 2019)]], [[U-Net paper (Ronneberger 2015)]]
 %% refs:end %%
 
-**Sources**: `papers/ML/Falck et al - A Fourier Space Perspective on Diffusion Models.pdf`.
+**Sources**: `papers/Diffusion/Falck et al - A Fourier Space Perspective on Diffusion Models.pdf`.
 **Last updated**: 2026-11-30
 
 ---
@@ -128,3 +128,4 @@ Elsewhere:
 - [[DDIM (Song 2021)]]
 - [[Spectral bias]]
 - [[Fourier transform]]
+- [[Improved DDPM (Nichol 2021)]]: source of the cosine schedule used in training (p. 21)

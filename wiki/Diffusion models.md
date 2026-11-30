@@ -77,6 +77,10 @@ Conditional sampling can be sharpened at the cost of diversity:
 - [[Path Integral Sampler (Zhang 2022)]]: a finite-time SDE sampler whose drift is a stochastic-control solution, trained from the energy.
 - [[Flow matching tutorial (Chen 2024)]]: diffusion as the Gaussian-path, independent-coupling case of flow matching (slides 31, 33).
 - [[Fourier space diffusion (Falck 2025)]]: DDPM noises high frequencies first; EqualSNR fixes it (§3, pp. 4-6).
+- [[Improved DDPM (Nichol 2021)]]: learned variances and cosine schedule give competitive NLL and 50-100-step sampling; higher recall than BigGAN (Table 4 p. 7).
+- [[EDM (Karras 2022)]]: one σ-ODE frame for VP/VE/DDIM; Heun sampler, preconditioning (Tables 1-2).
+- [[EDM2 (Karras 2024)]]: magnitude-preserving U-Net and post-hoc EMA (Table 1 p. 2, §3).
+- [[Min-SNR weighting (Hang 2023)]]: timesteps as conflicting tasks; clipped-SNR loss weight.
 
 **Sources**: `papers/Stochastic Methods/Kingma, Song, Sohl-Dickstein, Kumar, Ermon, Poole - Score-Based Generative Modeling Through Stochastic Differential Equations.pdf`, `papers/IFT/Wang - Generative priors for spatiotemporal turbulence.pdf`, `papers/Diffusion/Ho, Jain, Abbeel - Denoising Diffusion Probabilistic Models.pdf`, `papers/Diffusion/Nakkiran, Bradley, Zhou, Advani - Step-by-Step Diffusion An Elementary Tutorial.pdf`, `papers/Diffusion/de Albuquerque, Pearson - Inflationary Flows Calibrated Bayesian Inference with Diffusion-Based Models.pdf`, `papers/Diffusion/Chen, Lipman, Ben-Hamu - Flow Matching Tutorial.pdf`.
 **Last updated**: 2026-11-11

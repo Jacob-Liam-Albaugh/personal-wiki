@@ -37,6 +37,9 @@ DDIM's $\alpha_{1:T}$ fixes $\beta_t$ uniquely through $\alpha_t/\alpha_{t-1}$ (
 ## Where it appears
 - [[DDPM]], [[DDIM]], [[Diffusion models]], [[Classifier-free guidance]].
 - [[Fourier space diffusion (Falck 2025)]]: per-frequency noise, $\Sigma_{ii}=cC_i$ (EqualSNR, Def. 2, pp. 5-6; calibration A.3 p. 14).
+- [[Improved DDPM (Nichol 2021)]]: introduces the cosine schedule (eq. 16, p. 4), $s = 0.008$, $\beta_t \le 0.999$.
+- [[EDM (Karras 2022)]]: σ(t) = t, ρ = 7 sampling steps (eq. 5 p. 5), log-normal training σ (Table 1 p. 3).
+- [[Min-SNR weighting (Hang 2023)]]: loss weight w_t = min{SNR(t), 5} (§3.4 p. 5).
 
 ## Related pages
 - [[Noise prediction]] · [[DDPM (Ho 2020)]] · [[Step-by-step diffusion (Nakkiran 2025)]]

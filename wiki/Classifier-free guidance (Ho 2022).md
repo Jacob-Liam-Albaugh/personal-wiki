@@ -185,7 +185,8 @@ Wiki notes:
 - **Conditional sampling in other forms**: [[Diffusion posterior sampling]] steers an unconditional diffusion model with a likelihood gradient at sampling time (classifier-guidance-like, needs a differentiable forward model); classifier-free guidance instead bakes the conditional score into the network. Wiki note: this comparison is the wiki's, not the paper's.
 
 %% refs:start %%
-**Cites in this wiki**: [[DDPM (Ho 2020)]], [[Score SDE (Song 2021)]]
+**Cites in this wiki**: [[DDPM (Ho 2020)]], [[Improved DDPM (Nichol 2021)]], [[Score SDE (Song 2021)]]
+**Cited by in this wiki**: [[EDM (Karras 2022)]], [[EDM2 (Karras 2024)]], [[Min-SNR weighting (Hang 2023)]]
 %% refs:end %%
 
 **Sources**: `papers/Diffusion/Ho, Salimans - Classifier-Free Diffusion Guidance.pdf`.
@@ -205,3 +206,4 @@ Wiki notes:
 - [[Langevin dynamics]]
 - [[GAN]]
 - [[CLIP (Radford 2021)]]
+- [[EDM2 (Karras 2024)]]

@@ -269,3 +269,17 @@
 - [[Good functional prior for BDL (Tran 2022)]]: BNN weight priors fitted to a hierarchical GP by Wasserstein distance; GPi-H tops CIFAR10 for all three nets (Table 2, p. 24).
 - [[MGVI (Knollmüller 2019)]]: paper page beside the existing method page [[Metric Gaussian variational inference]]; Tables 1-2 (pp. 28, 46) vs HMC, ADVI, Laplace.
 - Back-links added on 16 concept pages. Tran and Meng are cross-linked: the same Wasserstein-critic functional prior, in weight space and in GAN latent space.
+
+## [2026-11-30] ingest | Improved DDPM (Nichol 2021)
+- [[Improved DDPM (Nichol 2021)]]: learned variances (eq. 14), hybrid loss with λ = 0.001 (eq. 15), cosine schedule (eq. 16), importance-sampled $L_{vlb}$ (eq. 17). ImageNet 64² NLL 3.53 against DDPM's 3.77 (Table 3 p. 6).
+- Fast sampling: near-optimal FID at 100 of 4000 steps; DDIM wins below 50 steps (Fig. 8 p. 6).
+- Against BigGAN-deep: FID 2.92 vs 4.06, recall 0.71 vs 0.59 (Table 4 p. 7).
+- The supplement is a separate PDF with tables and figures numbered from 1, cited as "Supp."
+- Back-links on Noise schedule, DDPM, DDIM, Diffusion models, DDPM (Ho 2020) and Fourier space diffusion (Falck 2025).
+
+## [2026-11-30] ingest | EDM (Karras 2022), EDM2 (Karras 2024), Min-SNR weighting (Hang 2023)
+- [[EDM (Karras 2022)]]: VP, VE and DDIM as one σ-ODE (Table 1 p. 3). Heun sampler with ρ = 7 steps (Alg. 1, eq. 5 p. 5); preconditioning and log-normal σ training (eqs. 7-8). CIFAR-10 FID 1.79 at 35 NFE (Table 2 p. 9); ImageNet-64 1.36.
+- [[EDM2 (Karras 2024)]]: magnitude-preserving U-Net takes ImageNet-512 FID from 8.00 to 2.56 (Table 1 p. 2). Post-hoc EMA picks the EMA length after training (§3). XXL: 1.81 with CFG (Table 2 p. 7).
+- [[Min-SNR weighting (Hang 2023)]]: timesteps as conflicting tasks; w_t = min{SNR(t), 5}; 3.4× faster convergence; ImageNet-256 FID 2.06 (Table 5 p. 8).
+- The appendices for EDM and EDM2 and the Min-SNR supplement are not in the PDFs; the pages mark what relies on them.
+- Back-links on Noise schedule, Diffusion models, DDPM, DDIM, Score matching, Score SDE (Song 2021), DDIM (Song 2021), Improved DDPM (Nichol 2021) and Classifier-free guidance (Ho 2022).

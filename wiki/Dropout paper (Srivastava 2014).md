@@ -92,7 +92,7 @@ $$\Gamma=\mathrm{diag}(X^\top X)^{1/2}$$
 - Concept page: [[Dropout]].
 
 %% refs:start %%
-**Cited by in this wiki**: [[Attention is all you need (Vaswani 2017)]], [[Priors in Bayesian deep learning (Fortuin 2022)]], [[Variational dropout (Kingma 2015)]]
+**Cited by in this wiki**: [[Attention is all you need (Vaswani 2017)]], [[EDM2 (Karras 2024)]], [[Priors in Bayesian deep learning (Fortuin 2022)]], [[Variational dropout (Kingma 2015)]]
 %% refs:end %%
 
 **Sources**: `papers/ML/Hinton, Srivastava, Krizhevsky, Sutskever, Salakhutdinov - Dropout.pdf`.

@@ -64,6 +64,8 @@ x_{t-Δt} = x_t + λ (μ_{t-Δt}(x_t) - x_t)
 - [[DDIM (Song 2021)]]: defines it.
 - [[Step-by-step diffusion (Nakkiran 2025)]]: Chapters 3-4.
 - [[Classifier-free guidance (Ho 2022)]]: named as a drop-in sampler for Alg. 2.
+- [[Improved DDPM (Nichol 2021)]]: DDIM beats learned-variance DDPM below 50 steps and loses above (Fig. 8 p. 6).
+- [[EDM (Karras 2022)]]: adopts DDIM's σ(t) = t, s(t) = 1; 3.2× fewer NFE than DDIM (p. 6).
 
 **Sources**: `papers/Diffusion/Song, Meng, Ermon - Denoising Diffusion Implicit Models.pdf`, `papers/Diffusion/Nakkiran, Bradley, Zhou, Advani - Step-by-Step Diffusion An Elementary Tutorial.pdf`.
 **Last updated**: 2026-11-06

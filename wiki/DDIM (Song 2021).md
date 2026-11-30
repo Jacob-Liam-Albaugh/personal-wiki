@@ -164,7 +164,7 @@ Wiki notes:
 
 %% refs:start %%
 **Cites in this wiki**: [[DDPM (Ho 2020)]], [[GAN paper (Goodfellow 2014)]], [[NCSNv2 (Song 2020)]], [[Score SDE (Song 2021)]], [[U-Net paper (Ronneberger 2015)]]
-**Cited by in this wiki**: [[Inflationary flows (de Albuquerque 2024)]]
+**Cited by in this wiki**: [[EDM (Karras 2022)]], [[EDM2 (Karras 2024)]], [[Improved DDPM (Nichol 2021)]], [[Inflationary flows (de Albuquerque 2024)]]
 %% refs:end %%
 
 **Sources**: `papers/Diffusion/Song, Meng, Ermon - Denoising Diffusion Implicit Models.pdf`.
@@ -183,3 +183,4 @@ Wiki notes:
 - [[ELBO]]
 - [[KL divergence]]
 - [[Score matching#Denoising score matching|denoising score matching]]
+- [[EDM (Karras 2022)]]

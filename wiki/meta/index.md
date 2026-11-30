@@ -171,6 +171,10 @@ Sub-wikis, which overlap: [[Classes wiki.base|Classes]] (ECE and Bilionis course
 | [[Classifier-free guidance (Ho 2022)]] | paper | Classifier-Free Diffusion Guidance (Ho 2022) |
 | [[DDIM (Song 2021)]] | paper | Denoising Diffusion Implicit Models (Song 2021) |
 | [[DDPM (Ho 2020)]] | paper | Denoising Diffusion Probabilistic Models (Ho 2020) |
+| [[EDM (Karras 2022)]] | paper | Elucidating the Design Space of Diffusion-Based Generative Models (Karras 2022) |
+| [[EDM2 (Karras 2024)]] | paper | Analyzing and Improving the Training Dynamics of Diffusion Models (Karras 2024) |
+| [[Improved DDPM (Nichol 2021)]] | paper | Improved Denoising Diffusion Probabilistic Models (Nichol 2021) |
+| [[Min-SNR weighting (Hang 2023)]] | paper | Efficient Diffusion Training via Min-SNR Weighting Strategy (Hang 2023) |
 | [[Fourier space diffusion (Falck 2025)]] | paper | A Fourier Space Perspective on Diffusion Models (Falck 2025) |
 | [[Monte Carlo bounding for stochastic programs (Mak 1999)]] | paper | Monte Carlo bounding for stochastic programs (Mak 1999) |
 | [[NCSNv2 (Song 2020)]] | paper | Improved Techniques for Training Score-Based Generative Models (Song 2020) |

@@ -58,6 +58,8 @@ Nakkiran write a VE chain with $t\in[0,1]$ and $\sigma_t=\sigma_q\sqrt t$. This 
 - [[DDIM (Song 2021)]]: the baseline that DDIM accelerates.
 - [[Step-by-step diffusion (Nakkiran 2025)]]: Chapter 2.
 - [[Score SDE (Song 2021)]]: shows it is the VP-SDE discretization.
+- [[Improved DDPM (Nichol 2021)]]: learned variances (eq. 14), hybrid loss (eq. 15), cosine schedule; ImageNet 64² NLL 3.53 (Table 3 p. 6).
+- [[Min-SNR weighting (Hang 2023)]]: L_simple is the constant-weight ε case of its weighting (p. 6).
 
 **Sources**: `papers/Diffusion/Ho, Jain, Abbeel - Denoising Diffusion Probabilistic Models.pdf`, `papers/Diffusion/Nakkiran, Bradley, Zhou, Advani - Step-by-Step Diffusion An Elementary Tutorial.pdf`, `papers/Diffusion/Song, Meng, Ermon - Denoising Diffusion Implicit Models.pdf`.
 **Last updated**: 2026-11-06

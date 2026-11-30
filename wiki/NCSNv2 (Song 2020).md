@@ -114,7 +114,7 @@ Architecture: RefineNet-based, ELU activations, trained with [[Adam]] (p. 7).
 
 %% refs:start %%
 **Cites in this wiki**: [[Adam paper (Kingma 2015)]], [[SGLD (Welling 2011)]]
-**Cited by in this wiki**: [[DDIM (Song 2021)]], [[DDPM (Ho 2020)]], [[Inflationary flows (de Albuquerque 2024)]]
+**Cited by in this wiki**: [[DDIM (Song 2021)]], [[DDPM (Ho 2020)]], [[Improved DDPM (Nichol 2021)]], [[Inflationary flows (de Albuquerque 2024)]]
 %% refs:end %%
 
 **Sources**: `papers/Diffusion/Song, Ermon - Improved Techniques for Training Score-Based Generative Models.pdf`

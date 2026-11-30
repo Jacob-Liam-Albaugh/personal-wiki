@@ -279,7 +279,7 @@ Wiki note (not in paper): FID/NLL comparisons depend on dequantization and check
 - Architecture borrows from GANs (BigGAN blocks, StyleGAN2 FIR, skip rescaling); see [[GAN]] and [[Group equivariant GANs (Dey 2021)]] for another GAN-based paper in this wiki.
 
 %% refs:start %%
-**Cited by in this wiki**: [[Classifier-free guidance (Ho 2022)]], [[DDIM (Song 2021)]], [[Fourier space diffusion (Falck 2025)]], [[IFT for UQ of differential equations (Hao 2024)]], [[Inflationary flows (de Albuquerque 2024)]], [[PISD (Gallon 2026)]], [[iDEM (Akhound-Sadegh 2024)]]
+**Cited by in this wiki**: [[Classifier-free guidance (Ho 2022)]], [[DDIM (Song 2021)]], [[EDM (Karras 2022)]], [[EDM2 (Karras 2024)]], [[Fourier space diffusion (Falck 2025)]], [[IFT for UQ of differential equations (Hao 2024)]], [[Improved DDPM (Nichol 2021)]], [[Inflationary flows (de Albuquerque 2024)]], [[PISD (Gallon 2026)]], [[iDEM (Akhound-Sadegh 2024)]]
 %% refs:end %%
 
 **Sources**: `papers/Stochastic Methods/Kingma, Song, Sohl-Dickstein, Kumar, Ermon, Poole - Score-Based Generative Modeling Through Stochastic Differential Equations.pdf`.
@@ -306,3 +306,4 @@ Wiki note (not in paper): FID/NLL comparisons depend on dequantization and check
 - [[DDPM (Ho 2020)]]
 - [[DDIM (Song 2021)]]
 - [[Step-by-step diffusion (Nakkiran 2025)]]
+- [[EDM (Karras 2022)]]

@@ -99,7 +99,7 @@ Possible extension: learned encoder–decoders, e.g. neural operators as in FunD
 - Wiki note: [[Generative priors for turbulence (Wang 2026)]] notes that learned priors can violate physics pointwise. PISD answers this with residual guidance plus a basis that enforces BCs and incompressibility.
 
 %% refs:start %%
-**Cites in this wiki**: [[DDPM (Ho 2020)]], [[DeepONet (Lu 2021)]], [[FNO (Li 2021)]], [[Neural operator (Kovachki 2022)]], [[PINNs (Raissi 2019)]], [[Score SDE (Song 2021)]]
+**Cites in this wiki**: [[DDPM (Ho 2020)]], [[DeepONet (Lu 2021)]], [[EDM (Karras 2022)]], [[FNO (Li 2021)]], [[Neural operator (Kovachki 2022)]], [[PINNs (Raissi 2019)]], [[Score SDE (Song 2021)]]
 %% refs:end %%
 
 **Sources**: `papers/Operators/Gallon, Wurstemberger, Cheridito, Jentzen - Physics-Informed Diffusion Models in Spectral Space.pdf`.

@@ -165,7 +165,7 @@ Wiki notes:
 
 %% refs:start %%
 **Cites in this wiki**: [[Adam paper (Kingma 2015)]], [[Attention is all you need (Vaswani 2017)]], [[GAN paper (Goodfellow 2014)]], [[NCSNv2 (Song 2020)]], [[Neural ODEs (Chen 2018)]], [[U-Net paper (Ronneberger 2015)]], [[VAE paper (Kingma 2014)]]
-**Cited by in this wiki**: [[Classifier-free guidance (Ho 2022)]], [[DDIM (Song 2021)]], [[IFT for UQ of differential equations (Hao 2024)]], [[Inflationary flows (de Albuquerque 2024)]], [[PISD (Gallon 2026)]]
+**Cited by in this wiki**: [[Classifier-free guidance (Ho 2022)]], [[DDIM (Song 2021)]], [[EDM (Karras 2022)]], [[IFT for UQ of differential equations (Hao 2024)]], [[Inflationary flows (de Albuquerque 2024)]], [[PISD (Gallon 2026)]]
 %% refs:end %%
 
 **Sources**: `papers/Diffusion/Ho, Jain, Abbeel - Denoising Diffusion Probabilistic Models.pdf`.
@@ -185,3 +185,4 @@ Wiki notes:
 - [[DDIM (Song 2021)]]
 - [[Score SDE (Song 2021)]]
 - [[U-Net]] · [[U-Net paper (Ronneberger 2015)]]: the denoiser backbone
+- [[Improved DDPM (Nichol 2021)]]: follow-up with learned variances and the cosine schedule
