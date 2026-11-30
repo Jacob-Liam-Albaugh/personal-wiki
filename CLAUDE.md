@@ -17,6 +17,13 @@ concept such as "stochastic gradient Langevin dynamics" or "reparameterization t
 
 Claude maintains the wiki. The human curates sources, asks questions, and guides the analysis.
 
+**The wiki is Claude's index, not the user's reading material.** The user reads the PDFs
+directly and rarely browses the pages; keep the Obsidian setup (graph colours, sub-wiki views)
+working, but it is secondary to the index. A page exists so Claude can find the right
+paper, section, equation and page number quickly. It is a quick-reference pointer, never the
+source of truth: answers come from the PDF it points to. Write pages for lookup (what the paper
+is about, which concepts it uses, where in the PDF each one is), not as finished prose for a human.
+
 Project-level write-ups (handoff notes, design decisions, ingest plans) live in
 `notes/NNN-<description>.md`, indexed in `notes/000-index.md`. These are about the *project*,
 not content; content goes in `wiki/`.
@@ -336,12 +343,14 @@ there to the user.
 
 ## Question answering
 
-1. Read `wiki/meta/index.md` first to find relevant pages.
-2. Read those pages and synthesize an answer.
-3. Cite specific wiki pages in the response.
-4. If the answer is not in the wiki, say so; check `sources.md` for an un-ingested source
+1. Find the relevant pages: `wiki/meta/index.md`, or grep frontmatter (`area`, `tags`, or
+   `wikis: [...lab]` to narrow to a sub-wiki).
+2. Read those pages to learn which papers, sections, equations and PDF pages matter.
+3. Open the PDFs at those places and answer from them. Never answer from a wiki page alone.
+4. Cite the PDF (file, section or equation, page). Mention the wiki page only as the pointer.
+5. If the answer is not in the wiki, say so; check `sources.md` for an un-ingested source
    that would answer it and offer to ingest it.
-5. If the answer is valuable, offer to save it as a new wiki page.
+6. If a page pointed to the wrong place or missed something, fix the page.
 
 ## Lint
 
