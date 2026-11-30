@@ -76,6 +76,7 @@ Conditional sampling can be sharpened at the cost of diversity:
 - [[iDEM (Akhound-Sadegh 2024)]]: a VE diffusion sampler for Boltzmann densities trained from the energy alone, with an MC estimate of the noised score.
 - [[Path Integral Sampler (Zhang 2022)]]: a finite-time SDE sampler whose drift is a stochastic-control solution, trained from the energy.
 - [[Flow matching tutorial (Chen 2024)]]: diffusion as the Gaussian-path, independent-coupling case of flow matching (slides 31, 33).
+- [[Fourier space diffusion (Falck 2025)]]: DDPM noises high frequencies first; EqualSNR fixes it (§3, pp. 4-6).
 
 **Sources**: `papers/Stochastic Methods/Kingma, Song, Sohl-Dickstein, Kumar, Ermon, Poole - Score-Based Generative Modeling Through Stochastic Differential Equations.pdf`, `papers/IFT/Wang - Generative priors for spatiotemporal turbulence.pdf`, `papers/Diffusion/Ho, Jain, Abbeel - Denoising Diffusion Probabilistic Models.pdf`, `papers/Diffusion/Nakkiran, Bradley, Zhou, Advani - Step-by-Step Diffusion An Elementary Tutorial.pdf`, `papers/Diffusion/de Albuquerque, Pearson - Inflationary Flows Calibrated Bayesian Inference with Diffusion-Based Models.pdf`, `papers/Diffusion/Chen, Lipman, Ben-Hamu - Flow Matching Tutorial.pdf`.
 **Last updated**: 2026-11-11

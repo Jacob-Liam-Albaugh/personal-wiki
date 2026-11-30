@@ -47,6 +47,7 @@ A [[PINN]] is the MAP estimate under this prior (Wiki note).
 - [[IFT state and parameter estimation (Hao 2024)]] — ODE-residual energy in time; prior is the Euler–Maruyama path density of $dX=f\,dt+(2\beta)^{-1/2}dB$ (App. A); B-PINN = this prior without $Z_\beta$.
 - [[Neural information field filter (Hao 2025)]] — kernel-relaxed version coupling $\hat x(0;w)$ to an auxiliary $x_0$, usable with neural paths.
 - [[IFT for UQ of differential equations (Hao 2024)]] — Ch. 5: closed-form GP prior (Green's-function covariance $G/\beta$) for a linear first-order BVP.
+- [[Learning functional priors and posteriors (Meng 2022)]]: prior learned by a physics-informed GAN from snapshots (§2.1, pp. 4-6).
 
 **Covered in**: ASML book ift/physics (ME 697 IFT.3)
 **Sources**: `papers/IFT/Bilionis, Alberts - IFT.pdf`, `papers/IFT/Bilionis, Alberts - IFT Thermal Conductivity.pdf`, `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/ift/intro.md`, `ift/physics/intro.md`.

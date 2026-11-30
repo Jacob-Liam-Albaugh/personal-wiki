@@ -49,6 +49,7 @@ Wiki note: dividing by $s_n$ is a diagonal whitening in the Fourier basis, so th
 
 ## Where it appears
 - [[PISD (Gallon 2026)]]: physics-guided sampling for Poisson, Helmholtz and Navier–Stokes.
+- [[Fourier space diffusion (Falck 2025)]]: EqualSNR forward process in Fourier space for images (Def. 2, Algs. 1-2, pp. 5-6).
 
 **Sources**: `papers/Operators/Gallon, Wurstemberger, Cheridito, Jentzen - Physics-Informed Diffusion Models in Spectral Space.pdf`.
 **Last updated**: 2026-11-07

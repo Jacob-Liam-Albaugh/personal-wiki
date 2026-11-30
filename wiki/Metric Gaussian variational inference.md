@@ -70,3 +70,4 @@ How to draw samples from $\mathcal G(s-m,D)$ without forming $D$? Since $D=(S^{-
 - [[Variational inference]] · [[KL divergence]] · [[ELBO]] · [[Fisher information]]
 - [[Geometric variational inference]] · [[Gibbs free energy]] · [[Laplace approximation]] (a mode-based Gaussian; MGVI instead matches a Fisher-metric Gaussian by KL)
 - [[Information field theory]] · [[Wiener filter]]
+- [[MGVI (Knollmüller 2019)]]: original paper, with experiments vs HMC, ADVI, Laplace.

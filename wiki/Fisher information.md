@@ -29,6 +29,7 @@ Notation: the book writes $g^{ij}$ with upper indices in eq. 117 and $g_{ij}$ in
 - [[Achieved information gain]] and [[KL divergence]]: the Fisher metric is the local quadratic form of the KL.
 - [[Riemannian manifold HMC]] and [[RMHMC (Girolami 2011)]]: use the expected Fisher information as the metric (Wiki note: the book does not discuss sampling).
 - [[Active learning]]: experiment design by expected information gain.
+- [[MGVI (Knollmüller 2019)]]: inverse Fisher metric as the VI covariance (eqs. 34-46, pp. 11-13).
 
 **Covered in**: Enßlin IT & IFT §2.9 (pp. 50-51)
 **Sources**: `text_books/Machine Learning & Statistics/Ensslin - Information Theory & Information Field Theory.pdf`.

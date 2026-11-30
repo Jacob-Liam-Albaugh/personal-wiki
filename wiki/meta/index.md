@@ -84,6 +84,7 @@ Sub-wikis, which overlap: [[Classes wiki.base|Classes]] (ECE and Bilionis course
 | [[Expert's guide to PINNs (Wang 2023)]] | paper | An expert's guide to training PINNs (Wang 2023) |
 | [[Hidden fluid mechanics (Raissi 2020)]] | paper | Hidden fluid mechanics (Raissi 2020) |
 | [[HNNs (Greydanus 2019)]] | paper | Hamiltonian Neural Networks (Greydanus 2019) |
+| [[Learning functional priors and posteriors (Meng 2022)]] | paper | Learning functional priors and posteriors from data and physics (Meng 2022) |
 | [[LNNs (Cranmer 2020)]] | paper | Lagrangian Neural Networks (Cranmer 2020) |
 | [[NIF (Pan 2023)]] | paper | Neural Implicit Flow: a mesh-agnostic dimensionality reduction paradigm (Pan 2023) |
 | [[Neural ODEs (Chen 2018)]] | paper | Neural Ordinary Differential Equations (Chen 2018) |
@@ -126,6 +127,7 @@ Sub-wikis, which overlap: [[Classes wiki.base|Classes]] (ECE and Bilionis course
 | [[IFT thermal conductivity (Alberts 2026)]] | paper | IFT identification of fibrous insulation conductivity (Alberts 2026) |
 | [[Low-precision SGLD (Zhang 2022)]] | paper | Low-Precision Stochastic Gradient Langevin Dynamics (Zhang 2022) |
 | [[MAP uniqueness in IFT (Alberts 2025)]] | paper | Uniqueness of MAP estimates for inverse problems under IFT (Alberts 2025) |
+| [[MGVI (Knollmüller 2019)]] | paper | Metric Gaussian Variational Inference (Knollmüller 2019) |
 | [[Neural information field filter (Hao 2025)]] | paper | Neural information field filter (Hao 2025) |
 | [[Path-space PIFT estimation (Hao 2025)]] | paper | Physics-informed IFT approach to dynamical system parameter and state estimation in path space (Hao 2025) |
 | [[PIFT (Alberts 2023)]] | paper | Physics-informed information field theory (Alberts 2023) |
@@ -169,6 +171,7 @@ Sub-wikis, which overlap: [[Classes wiki.base|Classes]] (ECE and Bilionis course
 | [[Classifier-free guidance (Ho 2022)]] | paper | Classifier-Free Diffusion Guidance (Ho 2022) |
 | [[DDIM (Song 2021)]] | paper | Denoising Diffusion Implicit Models (Song 2021) |
 | [[DDPM (Ho 2020)]] | paper | Denoising Diffusion Probabilistic Models (Ho 2020) |
+| [[Fourier space diffusion (Falck 2025)]] | paper | A Fourier Space Perspective on Diffusion Models (Falck 2025) |
 | [[Monte Carlo bounding for stochastic programs (Mak 1999)]] | paper | Monte Carlo bounding for stochastic programs (Mak 1999) |
 | [[NCSNv2 (Song 2020)]] | paper | Improved Techniques for Training Score-Based Generative Models (Song 2020) |
 | [[Diesel PM as OU process (Bolt 2026)]] | paper | Modeling diesel output PM as the Ornstein-Uhlenbeck process (Bolt 2026) |
@@ -231,6 +234,7 @@ Sub-wikis, which overlap: [[Classes wiki.base|Classes]] (ECE and Bilionis course
 | [[Amortized VI systematic review (Ganguly 2023)]] | paper | Amortized VI systematic review (Ganguly 2023) |
 | [[Amortized VI when and why (Margossian 2024)]] | paper | Amortized variational inference: when and why? (Margossian 2024) |
 | [[Bayesian DenseED surrogate (Zhu 2018)]] | paper | Bayesian DenseED Surrogates (Zhu 2018) |
+| [[Good functional prior for BDL (Tran 2022)]] | paper | All You Need is a Good Functional Prior for Bayesian Deep Learning (Tran 2022) |
 | [[Intro to VAEs (Kingma 2019)]] | paper | An Introduction to Variational Autoencoders (Kingma, Welling 2019) |
 | [[Priors in Bayesian deep learning (Fortuin 2022)]] | paper | Priors in Bayesian Deep Learning (Fortuin 2022) |
 | [[Scalable VI for dynamical systems (Gorbach 2017)]] | paper | Scalable variational inference for dynamical systems (Gorbach 2017) |

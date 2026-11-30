@@ -91,7 +91,7 @@ The book obtains MAP as the tree-level / zero-temperature limit ([[Interacting i
 **Covered in**: Enßlin IT & IFT §12.4, ch. 14 (pp. 133-148)
 
 %% refs:start %%
-**Cites in this wiki**: [[IFT state and parameter estimation (Hao 2024)]], [[Neural information field filter (Hao 2025)]], [[PIFT (Alberts 2023)]], [[PINNs (Raissi 2019)]], [[Physics-informed ML review (Karniadakis 2021)]]
+**Cites in this wiki**: [[IFT state and parameter estimation (Hao 2024)]], [[MGVI (Knollmüller 2019)]], [[Neural information field filter (Hao 2025)]], [[PIFT (Alberts 2023)]], [[PINNs (Raissi 2019)]], [[Physics-informed ML review (Karniadakis 2021)]]
 %% refs:end %%
 
 **Sources**: `papers/IFT/Alberts, Bilionis - Uniqueness of MAP estimates for inverse problems under information field theory.pdf`, `text_books/Machine Learning & Statistics/Ensslin - Information Theory & Information Field Theory.pdf`.

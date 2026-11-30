@@ -43,6 +43,7 @@ tags: [bayesian, vi]
 - [[EKF leak severity (Mirfarah 2025)]]: mean-field inverse-gamma VB for the EKF noise variances; does not beat the plain EKF.
 - [[Amortized VI systematic review (Ganguly 2023)]]: survey of CAVI, SVI, black-box and amortized VI, and chi, Rényi and Stein alternatives to reverse KL.
 - [[Scalable VI for dynamical systems (Gorbach 2017)]]: closed-form mean-field CAVI for ODE gradient matching with a GP on the states.
+- [[MGVI (Knollmüller 2019)]]: MGVI original paper (Alg. 1, p. 21).
 
 ## Examples
 

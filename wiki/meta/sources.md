@@ -32,6 +32,7 @@ Regenerate the file list when files are added; keep the status column in sync on
 | `Lund, Dyke, Song, Bilionis - Global sensitivity analysis for the design of nonlinear identification experiments.pdf` | 20 | ingested → [[Sobol sensitivity for identification experiments (Lund 2019)]] |  |
 | `Lund, Dyke, Song, Bilionis - Identification of an experimental nonlinear energy sink device using the unscented Kalman filter.pdf` | 19 | ingested → [[UKF identification of a nonlinear energy sink (Lund 2020)]] |  |
 | `Margossian, Blei - Amortized Variational Inference When & Why.pdf` | 16 | ingested → [[Amortized VI when and why (Margossian 2024)]] |  |
+| `Tran et al - All You Need is a Good Functional Prior for Bayesian Deep Learning.pdf` | 56 | ingested → [[Good functional prior for BDL (Tran 2022)]] | from `publi-6415.pdf`; added 2026-11-30 |
 | `Welling, Teh - Baysian Learning via Stochastic Gradient Langevin Dynamics.pdf` | 8 | ingested → [[SGLD (Welling 2011)]] | duplicate (identical file) of the papers/IFT/ copy |
 | `Zhu, Zabaras - Bayseian Deep Convolutional Encoder-Decoder Networks for Surrogate Modeling and Uncertainty Quantification.pdf` | 52 | ingested → [[Bayesian DenseED surrogate (Zhu 2018)]] |  |
 
@@ -90,6 +91,7 @@ Regenerate the file list when files are added; keep the status column in sync on
 | `Hao, Bilionis - An information field theory approach to Bayesian state and parameter estimation in dynamical systems.pdf` | 24 | ingested → [[IFT state and parameter estimation (Hao 2024)]] | JCP 512, 113139 |
 | `Hao, Bilionis - Neural information field filter.pdf` | 28 | ingested → [[Neural information field filter (Hao 2025)]] |  |
 | `Hao, Bilionis - Physics-informed information field theory approach to dynamical system parameter and state estimation in path space.pdf` | 5 | ingested → [[Path-space PIFT estimation (Hao 2025)]] | Springer IMAC proceedings chapter |
+| `Knollmüller, Enßlin - Metric Gaussian Variational Inference.pdf` | 51 | ingested → [[MGVI (Knollmüller 2019)]] | from `1901.11033v3.pdf`; added 2026-11-30 |
 | `Ruqi Zhang - AMAGOLD.pdf` | 10 | ingested → [[AMAGOLD (Zhang 2020)]] |  |
 | `Ruqi Zhang - Cyclical Stochastic Gradient MCMC.pdf` | 27 | ingested → [[Cyclical SG-MCMC (Zhang 2020)]] |  |
 | `Ruqi Zhang - Low Precision Stochastic Gradient Langevin Dynamics.pdf` | 21 | ingested → [[Low-precision SGLD (Zhang 2022)]] |  |
@@ -113,6 +115,7 @@ Regenerate the file list when files are added; keep the status column in sync on
 | `Brunton, Proctor, Kutz - Discovering governing equations from data by sparse identification of nonlinear dynamical systems.pdf` | 6 | ingested → [[SINDy (Brunton 2016)]] |  |
 | `Cranmer - PySR.pdf` | 24 | ingested → [[PySR (Cranmer 2023)]] |  |
 | `Cranmer, Gonzalez, Ho - Discovering Symbolic Models from DL with Inductive Biases.pdf` | 14 | ingested → [[Symbolic models from deep learning (Cranmer 2020)]] |  |
+| `Falck et al - A Fourier Space Perspective on Diffusion Models.pdf` | 41 | ingested → [[Fourier space diffusion (Falck 2025)]] | from `2505.11278v1.pdf`; added 2026-11-30 |
 | `Girolami, Calderhead - Riemann Manifold Langevin & Hamiltonian Monte Carlo Methods.pdf` | 92 | ingested → [[RMHMC (Girolami 2011)]] |  |
 | `Glorot, Bengio - Understanding the Difficulty of Training DFFNN.pdf` | 8 | ingested → [[Glorot init (Glorot 2010)]] |  |
 | `He, Zhang, Ren, Sun - ResNets.pdf` | 12 | ingested → [[ResNet paper (He 2016)]] |  |
@@ -166,6 +169,7 @@ Regenerate the file list when files are added; keep the status column in sync on
 | `Karniadakis, Raissi, Perdikaris - PINNs - Physics-Informed Neural Networks.pdf` | 45 | ingested → [[PINNs (Raissi 2019)]] |  |
 | `Kissas et al - Machine learning in cardiovascular flows modeling Predicting arterial blood pressure from non-invasive 4D flow MRI data.pdf` | 28 | ingested → [[Cardiovascular flow PINNs (Kissas 2020)]] |  |
 | `Lusch, Kutz, Brunton - Deep learning for universal linear embeddings of nonlinear dynamics.pdf` | 10 | ingested → [[Deep Koopman (Lusch 2018)]] |  |
+| `Meng et al - Learning functional priors and posteriors from data and physics.pdf` | 22 | ingested → [[Learning functional priors and posteriors (Meng 2022)]] | from `1-s2.0-S0021999122001358-main.pdf`; added 2026-11-30 |
 | `Raissi, Yazdani, Karniadakis - Hidden fluid mechanics Learning velocity and pressure fields from flow visualizations.pdf` | 5 | ingested → [[Hidden fluid mechanics (Raissi 2020)]] |  |
 | `Wang, Sankaran, Perdikaris - An Expert's Guide to Training PINNs.pdf` | 36 | ingested → [[Expert's guide to PINNs (Wang 2023)]] |  |
 | `Wang, Sankaran, Perdikaris - Respecting Causality is All You Need for Training PINNs.pdf` | 35 | ingested → [[Respecting causality (Wang 2022)]] |  |
@@ -462,4 +466,4 @@ Cited by URL and commit; no local copy, because `text_books/` is read only.
 
 ## Totals
 
-alias: 8, ingested: 221, reference: 38
+alias: 8, ingested: 225, reference: 38

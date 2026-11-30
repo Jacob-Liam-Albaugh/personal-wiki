@@ -36,6 +36,7 @@ DDIM's $\alpha_{1:T}$ fixes $\beta_t$ uniquely through $\alpha_t/\alpha_{t-1}$ (
 
 ## Where it appears
 - [[DDPM]], [[DDIM]], [[Diffusion models]], [[Classifier-free guidance]].
+- [[Fourier space diffusion (Falck 2025)]]: per-frequency noise, $\Sigma_{ii}=cC_i$ (EqualSNR, Def. 2, pp. 5-6; calibration A.3 p. 14).
 
 ## Related pages
 - [[Noise prediction]] · [[DDPM (Ho 2020)]] · [[Step-by-step diffusion (Nakkiran 2025)]]

@@ -33,6 +33,7 @@ tags: [physics-informed, ml, pde]
 - Inverse problems: see the section below (the book's notebooks are stubs).
 - [[PISD (Gallon 2026)]]: the PINN residual used as guidance during diffusion sampling rather than as a training loss.
 - [[SMURF (Hans 2026)]]: contrast; coordinate-network fields fitted to 4D flow MRI by a measurement likelihood with no PDE loss; conservation residuals checked, not enforced.
+- [[Learning functional priors and posteriors (Meng 2022)]]: PINN-encoded GAN generator as a functional prior (eq. 7, p. 5; §3.2).
 
 ## Forward problem (book, pinns/basics)
 PINNs encode the physics through a regularization term added to the loss (source: pinns/intro.md). The book's toy problem is a steady heat equation with zero Dirichlet data.

@@ -52,6 +52,8 @@ The NCSN++ score network reuses BigGAN residual blocks and StyleGAN2 FIR resampl
 - [[Group equivariant GANs (Dey 2021)]]: G-CNN generator and discriminator.
 - [[GAN paper (Goodfellow 2014)]]: the original minimax formulation, theory and MNIST/TFD/CIFAR-10 samples.
 - [[Score SDE (Song 2021)]]: as baselines.
+- [[Learning functional priors and posteriors (Meng 2022)]]: PI-GAN (WGAN-GP) as a learned functional prior; NUTS in the latent (§2, pp. 4-7).
+- [[Good functional prior for BDL (Tran 2022)]]: WGAN-style critic, but the generator is a BNN prior (eq. 13, p. 9).
 
 ## Related pages
 - [[Diffusion models]] · [[Equivariance]] · [[Normalizing flows]] · [[VAE]] · [[KL divergence]] · [[Convolutional neural network]]

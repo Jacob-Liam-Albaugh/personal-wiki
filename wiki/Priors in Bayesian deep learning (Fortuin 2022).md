@@ -105,7 +105,7 @@ Wiki note: the review gives no quantitative comparison across prior families, so
 - Function-space prior ideas connect to [[Physics-informed prior]] (Wiki note).
 
 %% refs:start %%
-**Cites in this wiki**: [[Cyclical SG-MCMC (Zhang 2020)]], [[Dropout paper (Srivastava 2014)]], [[GAN paper (Goodfellow 2014)]], [[NTK (Jacot 2018)]], [[VAE paper (Kingma 2014)]], [[Wide networks as GPs (Matthews 2018)]]
+**Cites in this wiki**: [[Cyclical SG-MCMC (Zhang 2020)]], [[Dropout paper (Srivastava 2014)]], [[GAN paper (Goodfellow 2014)]], [[Good functional prior for BDL (Tran 2022)]], [[NTK (Jacot 2018)]], [[VAE paper (Kingma 2014)]], [[Wide networks as GPs (Matthews 2018)]]
 **Software cited**: [[software#BNNpriors|BNNpriors]]
 %% refs:end %%
 
@@ -130,3 +130,4 @@ Wiki note: the review gives no quantitative comparison across prior families, so
 - [[SDE-BNN (Xu 2022)]]
 - [[Bayesian DenseED surrogate (Zhu 2018)]]
 - [[Wide networks as GPs (Matthews 2018)]] · [[Neural network Gaussian process]] · [[NTK (Jacot 2018)]]
+- [[Good functional prior for BDL (Tran 2022)]]: GP-matched weight priors, a concrete answer to the priors problem.

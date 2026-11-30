@@ -262,3 +262,10 @@
 - New `tools/wikis.py`, run by `make wikis` and `make`, writes a `wikis` list into each page's frontmatter. 525 pages tagged: classes 219, ml 480, lab 178; 27 pages (linear-optimisation math) are personal-only.
 - Lab rule: papers by Bilionis, Mirfarah, Alberts, Lund, Bolt, Dey (Anubhav), Singh or Hans (19 papers), the examples, and ME 697 / ME 539 pages.
 - Bases views in `meta/`: Classes wiki, ML wiki, Lab wiki, linked from [[index]]. No pages moved. Design: notes/003.
+
+## [2026-11-30] ingest | Four papers: Fourier diffusion, functional priors, MGVI
+- [[Fourier space diffusion (Falck 2025)]]: DDPM's white noise kills high frequencies first and makes their reverse step non-Gaussian; EqualSNR noise ($\Sigma_{ii}=cC_i$) gives on-par FID and near-chance high-frequency detection (Tables 1-2, p. 7).
+- [[Learning functional priors and posteriors (Meng 2022)]]: PI-GAN prior (PINN or DeepONet), then NUTS on the GAN latent. Fractional $\alpha$ 1.5187 ± 0.1333 vs 1.4523 (p. 13).
+- [[Good functional prior for BDL (Tran 2022)]]: BNN weight priors fitted to a hierarchical GP by Wasserstein distance; GPi-H tops CIFAR10 for all three nets (Table 2, p. 24).
+- [[MGVI (Knollmüller 2019)]]: paper page beside the existing method page [[Metric Gaussian variational inference]]; Tables 1-2 (pp. 28, 46) vs HMC, ADVI, Laplace.
+- Back-links added on 16 concept pages. Tran and Meng are cross-linked: the same Wasserstein-critic functional prior, in weight space and in GAN latent space.

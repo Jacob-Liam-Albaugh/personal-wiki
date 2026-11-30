@@ -39,3 +39,4 @@ tags: [bayesian, ml]
 - [[Priors in Bayesian deep learning (Fortuin 2022)]] · [[Variational dropout (Kingma 2015)]] · [[SGLD (Welling 2011)]]
 - [[Wide networks as GPs (Matthews 2018)]] · [[Neural network Gaussian process]]: a 3x50 Bayesian ReLU net with HMC matches exact GP inference on five of six small datasets.
 - [[Dropout]]. Dropout as an approximate Bayesian model is a later result (Gal) not in these sources **[unverified]**; Srivastava 2014 itself treats dropout as model averaging (§1, §7).
+- [[Good functional prior for BDL (Tran 2022)]]: BNN weight priors fitted to a GP functional prior by Wasserstein distance.

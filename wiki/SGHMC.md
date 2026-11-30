@@ -19,6 +19,7 @@ tags: [sampling, mcmc, bayesian]
 - [[AMAGOLD (Zhang 2020)]] — the biased baseline AMAGOLD corrects.
 - [[Cyclical SG-MCMC (Zhang 2020)]] — second base kernel.
 - [[Low-precision SGLD (Zhang 2022)]] — prior art (Ferianc et al., cited).
+- [[Good functional prior for BDL (Tran 2022)]]: posterior sampler for BNNs with GP-induced priors (eqs. 5-6, p. 7; App. A.3).
 
 **Sources**: `papers/IFT/Ruqi Zhang - AMAGOLD.pdf`.
 **Last updated**: 2026-11-06
