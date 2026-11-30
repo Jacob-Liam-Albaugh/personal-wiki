@@ -1,4 +1,5 @@
 import tempfile
+from pathlib import Path
 
 import fitz
 
@@ -6,6 +7,7 @@ from letter import convert, fingerprint, status
 from authors import firsts, norm, split_names
 from inbox import best_wanted, existing, filename, ref_surnames
 from refs import matches, software, words
+from wikis import memberships, write
 
 ddpm = dict(first="ho", title="DDPM Denoising diffusion probabilistic models", year="2020", file="x.pdf")
 assert matches("Jonathan Ho, Ajay Jain, and Pieter Abbeel. Denoising diffusion probabilistic models. NeurIPS 2020", ddpm, "")
@@ -49,4 +51,22 @@ with tempfile.TemporaryDirectory() as t:
     with fitz.open(f"{t}/a4.pdf") as a, fitz.open(f"{t}/letter.pdf") as b:
         assert status(a) == "convert" and status(b) == "letter"
         assert fingerprint(a) == fingerprint(b) and len(fingerprint(b)[2]) == 2
+def page(type="concept", areas=(), src="", authors="", example=False, links=()):
+    return dict(type=type, areas=set(areas), src=src, authors=authors, example=example, links=set(links))
+
+mem = memberships({
+    "Lab paper": page("paper", ["ift"], "Alberts & Bilionis 2025", links=["Fourier transform"]),
+    "Dey GAN": page("paper", ["ml"], "Dey et al 2021", '["[[Neel Dey]]"]'),
+    "Fourier transform": page(areas=["dsp"], src="ECE 301 sheet"),
+    "Example": page("example", ["me697"], example=True),
+    "Group": page(areas=["math"]),
+})
+assert mem == {"Lab paper": ["ml", "lab"], "Dey GAN": ["ml"], "Fourier transform": ["classes", "ml"],
+               "Example": ["classes", "ml", "lab"], "Group": []}
+with tempfile.TemporaryDirectory() as t:
+    f = Path(t) / "p.md"
+    f.write_text("---\ntype: concept\narea: ml\n---\nbody\n")
+    assert write(f, ["ml"]) and f.read_text() == "---\ntype: concept\narea: ml\nwikis: [ml]\n---\nbody\n"
+    assert not write(f, ["ml"])
+    assert write(f, []) and f.read_text() == "---\ntype: concept\narea: ml\n---\nbody\n"
 print("ok")

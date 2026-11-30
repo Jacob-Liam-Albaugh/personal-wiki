@@ -2,6 +2,7 @@
 type: method
 area: physics-informed
 areas: [physics-informed, ml, generative]
+wikis: [ml]
 source-ref: "Chen et al. 2018, eqs. 2-5; Greydanus 2019 eq. 1"
 tags: [physics-informed, ml, optimization]
 ---

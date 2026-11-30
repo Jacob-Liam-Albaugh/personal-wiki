@@ -1,0 +1,14 @@
+filters:
+  and:
+    - note.wikis.contains("lab")
+views:
+  - type: table
+    name: "Lab wiki"
+    groupBy:
+      property: note.area
+      direction: ASC
+    order:
+      - file.name
+      - note.type
+      - note.area
+      - note.wikis

@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, pde, inverse-problems]
+wikis: [ml]
 source-ref: "Raissi, Perdikaris, Karniadakis 2019, J. Comput. Phys., eqs. 1-28"
 tags: [physics-informed, pde, inverse-problems, ml]
 authors: ["[[Maziar Raissi]]", "[[Paris Perdikaris]]", "[[George Em Karniadakis]]"]

@@ -2,6 +2,7 @@
 type: concept
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "DeepSeek-V2 2024, §2.2"
 tags: [ml]
 ---

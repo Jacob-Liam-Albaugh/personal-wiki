@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Srivastava et al. 2014, JMLR 15:1929-1958, §4-5, §9"
 tags: [ml, optimization, bayesian]
 authors: ["[[Nitish Srivastava]]", "[[Geoffrey Hinton]]", "[[Alex Krizhevsky]]", "[[Ilya Sutskever]]", "[[Ruslan Salakhutdinov]]"]

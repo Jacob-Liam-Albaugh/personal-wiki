@@ -1,6 +1,7 @@
 ---
 type: concept
 area: dsp
+wikis: [classes, ml]
 source-ref: "ECE 438 Topic DSP.4.B, DSP.6, IP.4.B"
 tags: [signals]
 ---

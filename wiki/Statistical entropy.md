@@ -2,6 +2,7 @@
 type: definition
 area: ift
 areas: [ift, stochastic]
+wikis: [ml]
 source-ref: "Eastman, Introduction to Statistical Mechanics, ch. 2, ch. 3, ch. 5 (statisticaldescription.rst, largenumbers.rst, thermodynamics.rst)"
 tags: [ift, mechanics]
 ---

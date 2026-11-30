@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Ho, Salimans 2022, arXiv:2207.12598v1, eqs. 1-6, Alg. 1-2, Tables 1-2"
 tags: [diffusion, generative, ml]
 authors: ["[[Jonathan Ho]]", "[[Tim Salimans]]"]

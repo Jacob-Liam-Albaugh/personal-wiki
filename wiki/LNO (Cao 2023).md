@@ -2,6 +2,7 @@
 type: paper
 area: operators
 areas: [operators, math]
+wikis: [ml]
 source-ref: "Cao, Goswami, Karniadakis 2023, arXiv:2303.10528v2, eqs. 8-18"
 tags: [operators, ml, pde]
 authors: ["[[Qianying Cao]]", "[[Somdatta Goswami]]", "[[George Em Karniadakis]]"]

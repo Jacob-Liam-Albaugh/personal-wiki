@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [variational-inference]
+wikis: [ml]
 source-ref: "Margossian, Blei 2024, UAI, arXiv:2307.11018v4"
 tags: [bayesian, vi]
 authors: ["[[Charles C. Margossian]]", "[[David M. Blei]]"]

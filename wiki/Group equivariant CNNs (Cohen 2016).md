@@ -2,6 +2,7 @@
 type: paper
 area: symmetry
 areas: [symmetry, ml]
+wikis: [ml]
 source-ref: "Cohen & Welling 2016, ICML, arXiv:1602.07576, §4-8"
 tags: [symmetry, ml]
 authors: ["[[Taco S. Cohen]]", "[[Max Welling]]"]

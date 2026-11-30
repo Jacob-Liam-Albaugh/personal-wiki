@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Radford et al. 2021, ICML (PMLR 139), Fig. 3 pseudocode, §2.1-2.5, §3.1-3.4, §6; supplementary Apps. A-I"
 tags: [ml, generative]
 authors: ["[[Alec Radford]]", "[[Jong Wook Kim]]", "[[Chris Hallacy]]", "[[Aditya Ramesh]]", "[[Gabriel Goh]]", "[[Sandhini Agarwal]]", "[[Girish Sastry]]", "[[Amanda Askell]]", "[[Pamela Mishkin]]", "[[Jack Clark]]", "[[Gretchen Krueger]]", "[[Ilya Sutskever]]"]

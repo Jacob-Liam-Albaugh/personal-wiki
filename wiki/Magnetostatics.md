@@ -1,6 +1,7 @@
 ---
 type: concept
 area: em
+wikis: [classes]
 source-ref: "ECE 311 slides, lect_17, lect_18, lect_19, lect_20, lect_21, lect_22, lect_23, lect_24"
 tags: [electromagnetics, pde]
 ---

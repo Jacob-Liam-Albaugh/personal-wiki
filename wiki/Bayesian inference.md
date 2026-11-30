@@ -2,6 +2,7 @@
 type: method
 area: bayesian
 areas: [bayesian, ift]
+wikis: [ml]
 source-ref: "Enßlin, IT & IFT, ch. 1, §1.5-1.8, eqs. 13-72"
 tags: [bayesian, ift]
 ---

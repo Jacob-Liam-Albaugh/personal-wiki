@@ -2,6 +2,7 @@
 type: paper
 area: operators
 areas: [operators, ml]
+wikis: [ml]
 source-ref: "Lu, Jin, Pang, Zhang, Karniadakis 2021, Nat. Mach. Intell. 3, 218-229"
 tags: [operators, ml]
 authors: ["[[Lu Lu]]", "[[Pengzhan Jin]]", "[[Guofei Pang]]", "[[Zhongqiang Zhang]]", "[[George Em Karniadakis]]"]

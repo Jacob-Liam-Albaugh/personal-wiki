@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Chen, Lipman, Ben-Hamu 2024, NeurIPS tutorial slides 14-31, 39-46, 54-72, 80-109, 114-141, 145-168"
 tags: [generative, diffusion, inverse-problems, symmetry, ml]
 authors: ["[[Ricky T. Q. Chen]]", "[[Yaron Lipman]]", "[[Heli Ben-Hamu]]"]

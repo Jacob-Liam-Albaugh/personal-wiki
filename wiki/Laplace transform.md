@@ -2,6 +2,7 @@
 type: definition
 area: math
 areas: [math, operators]
+wikis: [ml]
 source-ref: "Cao, Goswami, Karniadakis 2023, eqs. 1-4, p. 2"
 tags: [operators]
 ---

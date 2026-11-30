@@ -2,6 +2,7 @@
 type: concept
 area: symmetry
 areas: [symmetry, ml]
+wikis: [ml]
 source-ref: "Cohen & Welling 2016, §4-8"
 tags: [symmetry, ml]
 ---

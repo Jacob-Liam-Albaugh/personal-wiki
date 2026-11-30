@@ -2,6 +2,7 @@
 type: concept
 area: ml
 areas: [ml, math]
+wikis: [ml]
 source-ref: "Gu & Dao 2023, §2"
 tags: [ml, signals]
 ---

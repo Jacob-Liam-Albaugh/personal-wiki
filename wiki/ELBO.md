@@ -2,6 +2,7 @@
 type: definition
 area: bayesian
 areas: [bayesian, ml]
+wikis: [ml]
 source-ref: "Tsilifis et al. 2014, eqs. 9-13; Kingma & Welling 2014, eqs. 1-3; Karumuri et al. 2024, eq. 1"
 tags: [bayesian, vi, generative]
 ---

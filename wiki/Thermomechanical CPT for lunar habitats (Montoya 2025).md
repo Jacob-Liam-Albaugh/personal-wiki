@@ -2,6 +2,7 @@
 type: paper
 area: habitats
 areas: [habitats, mechanics]
+wikis: [ml, lab]
 source-ref: "Montoya et al 2025, Acta Astronaut. 234, 644-659, secs. 3-5, Tables 2-4"
 tags: [mechanics, pde, uq]
 authors: ["[[Herta Montoya]]", "[[Manuel Salmeron]]", "[[Christian E. Silva]]", "[[Motahareh Mirfarah]]", "[[Shirley J. Dyke]]"]

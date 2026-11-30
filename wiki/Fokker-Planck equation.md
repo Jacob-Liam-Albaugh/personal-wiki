@@ -2,6 +2,7 @@
 type: definition
 area: stochastic
 areas: [stochastic, math]
+wikis: [ml]
 source-ref: "Song et al. 2021, App. D.1, eqs. 35-37, pp. 16-17"
 tags: [sampling, pde]
 ---

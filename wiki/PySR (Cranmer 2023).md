@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Cranmer 2023, arXiv:2305.01582v3, §2.1, Alg. 1-4, §3.2"
 tags: [ml, optimization]
 authors: ["[[Miles Cranmer]]"]

@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [bayesian, gp]
+wikis: [ml]
 source-ref: "Gorbach, Bauer, Buhmann 2017, NIPS 30, secs. 2-5, Alg. 1"
 tags: [vi, gp, bayesian, inverse-problems]
 authors: ["[[Nico S. Gorbach]]", "[[Stefan Bauer]]", "[[Joachim M. Buhmann]]"]

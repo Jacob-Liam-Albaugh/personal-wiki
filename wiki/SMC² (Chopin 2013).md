@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, bayesian]
+wikis: [ml]
 source-ref: "Chopin, Jacob, Papaspiliopoulos 2013, JRSS-B 75(3):397-426, secs. 2-5"
 tags: [sampling, mcmc, bayesian, inverse-problems]
 authors: ["[[Nicolas Chopin]]", "[[Pierre E. Jacob]]", "[[Omiros Papaspiliopoulos]]"]

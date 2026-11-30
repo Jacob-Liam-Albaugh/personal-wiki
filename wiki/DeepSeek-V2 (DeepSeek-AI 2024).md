@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "DeepSeek-AI, DeepSeek-V2, arXiv:2405.04434v5 (19 Jun 2024), §1-2, §3.1"
 tags: [ml, generative]
 authors: ["[[DeepSeek-AI]]"]

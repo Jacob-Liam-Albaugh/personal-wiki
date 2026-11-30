@@ -2,6 +2,7 @@
 type: concept
 area: me697
 areas: [me697, pde, mechanics]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, pinns/basics/energy.ipynb"
 tags: [physics-informed, pde, optimization, mechanics]
 ---

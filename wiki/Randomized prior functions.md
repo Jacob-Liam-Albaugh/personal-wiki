@@ -2,6 +2,7 @@
 type: method
 area: physics-informed
 areas: [physics-informed, uq]
+wikis: [ml]
 source-ref: "Sahli Costabal et al. 2020, §2.2, eqs. 8-9, p. 3 (method of Osband et al. 2018, cited, not read)"
 tags: [uq, bayesian, ml, physics-informed]
 ---

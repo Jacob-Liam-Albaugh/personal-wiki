@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml, math]
+wikis: [ml]
 source-ref: "Gu & Dao, arXiv:2312.00752v2 (31 May 2024), §2-4"
 tags: [ml, signals]
 authors: ["[[Albert Gu]]", "[[Tri Dao]]"]

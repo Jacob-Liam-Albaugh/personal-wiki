@@ -2,6 +2,7 @@
 type: definition
 area: ift
 areas: [ift, bayesian, stochastic]
+wikis: [ml]
 source-ref: "Eastman, Introduction to Statistical Mechanics, ch. 2 (statisticaldescription.rst), ch. 4 (interpretation.rst)"
 tags: [ift, mechanics, bayesian]
 ---

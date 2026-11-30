@@ -2,6 +2,7 @@
 type: method
 area: ift
 areas: [ift, bayesian]
+wikis: [ml]
 source-ref: "Alberts 2024 dissertation, Secs. 3.1-3.1.1, 4.2.2, pp. 37-46, 71-75"
 tags: [ift, bayesian, gp]
 ---

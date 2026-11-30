@@ -2,6 +2,7 @@
 type: example
 area: me697
 areas: [me697]
+wikis: [classes, ml, lab]
 source-ref: "ASML (ME 697)"
 tags: [uq, ml, vi, bayesian]
 data-origin: [simulated]

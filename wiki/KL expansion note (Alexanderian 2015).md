@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, math]
+wikis: [ml]
 source-ref: "Alexanderian 2015, arXiv:1509.07526, Thm 5.3, Cor 5.5"
 tags: [uq, gp]
 authors: ["[[Alen Alexanderian]]"]

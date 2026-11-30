@@ -1,6 +1,7 @@
 ---
 type: method
 area: math
+wikis: [ml]
 source-ref: "Bertsimas, Tsitsiklis 1997, ch. 9 §9.4-9.5; Bazaraa, Jarvis, Sherali 2010, §8.6"
 tags: [optimization]
 ---

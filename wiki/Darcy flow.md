@@ -2,6 +2,7 @@
 type: concept
 area: operators
 areas: [operators, physics-informed]
+wikis: [ml]
 source-ref: "Li et al. 2021, eq. 7, p. 6; Kovachki et al. 2022, §6.2"
 tags: [pde, operators]
 ---

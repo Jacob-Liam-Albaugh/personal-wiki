@@ -2,6 +2,7 @@
 type: theorem
 area: ml
 areas: [ml, operators]
+wikis: [ml]
 source-ref: "Hornik, Stinchcombe, White 1989, Thms 2.1-2.4, Thm 2.5, Cors 2.1-2.7"
 tags: [ml]
 ---

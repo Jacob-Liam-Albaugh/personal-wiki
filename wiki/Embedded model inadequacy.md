@@ -2,6 +2,7 @@
 type: method
 area: bayesian
 areas: [bayesian, inverse-problems]
+wikis: [ml]
 source-ref: "Andrés Arcones et al. 2025, arXiv:2410.12037v2, §2"
 tags: [bayesian, inverse-problems, uq]
 ---

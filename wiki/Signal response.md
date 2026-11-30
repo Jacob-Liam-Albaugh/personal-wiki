@@ -2,6 +2,7 @@
 type: concept
 area: ift
 areas: [ift, bayesian, signals]
+wikis: [ml]
 source-ref: "Enßlin IT & IFT, §6.3, pp. 88-93 (PDF pages)"
 tags: [ift, inverse-problems, signals]
 ---

@@ -2,6 +2,7 @@
 type: method
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Tancik et al. 2020, §4-5"
 tags: [ml, signals, gp]
 ---

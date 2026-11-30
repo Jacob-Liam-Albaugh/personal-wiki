@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [bayesian, stochastic]
+wikis: [ml, lab]
 source-ref: "Lund, Dyke, Song, Bilionis 2020, Mech. Syst. Signal Process. 136, 106512, secs. 2-6, Tables 3-6"
 tags: [bayesian, inverse-problems, uq, signals]
 authors: ["[[Alana Lund]]", "[[Shirley J. Dyke]]", "[[Wei Song]]", "[[Ilias Bilionis]]"]

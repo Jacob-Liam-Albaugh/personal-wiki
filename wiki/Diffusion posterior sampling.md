@@ -2,6 +2,7 @@
 type: method
 area: ml
 areas: [ml, bayesian]
+wikis: [ml]
 source-ref: "Wang 2026, eqs. 7, 14-21"
 tags: [diffusion, generative, inverse-problems, bayesian, sampling]
 ---

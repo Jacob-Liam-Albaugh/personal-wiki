@@ -1,6 +1,7 @@
 ---
 type: concept
 area: dsl
+wikis: [ml]
 source-ref: "Fong-Spivak 2019, Defs. 6.43, 6.52, 6.60, 6.75, Thms. 6.58, 6.77"
 tags: [category-theory]
 ---

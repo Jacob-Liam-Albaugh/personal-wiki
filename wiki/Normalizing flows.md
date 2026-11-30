@@ -2,6 +2,7 @@
 type: method
 area: ml
 areas: [ml, bayesian]
+wikis: [ml]
 source-ref: "Karumuri et al. 2024, eq. 6, pp. 10-15"
 tags: [generative, ml, vi]
 ---

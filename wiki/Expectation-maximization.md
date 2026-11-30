@@ -2,6 +2,7 @@
 type: method
 area: bayesian
 areas: [bayesian, stochastic, me697]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, sinverse/cali/02_em_example.ipynb (01_em_theory.md is headings only)"
 tags: [inverse-problems, bayesian, optimization]
 ---

@@ -1,6 +1,7 @@
 ---
 type: definition
 area: dsl
+wikis: [ml]
 source-ref: "Niu-Spivak 2024, Defs 4.1 and 4.4; Spivak 2020, Prop. 3.1"
 tags: [category-theory]
 ---

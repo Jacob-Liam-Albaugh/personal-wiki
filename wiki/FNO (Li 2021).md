@@ -2,6 +2,7 @@
 type: paper
 area: operators
 areas: [operators, ml, pde]
+wikis: [ml]
 source-ref: "Li, Kovachki, Azizzadenesheli, Liu, Bhattacharya, Stuart, Anandkumar 2021, ICLR 2021; arXiv:2010.08895v3"
 tags: [operators, ml, pde]
 authors: ["[[Zongyi Li]]", "[[Nikola B. Kovachki]]", "[[Kamyar Azizzadenesheli]]", "[[Burigede Liu]]", "[[Kaushik Bhattacharya]]", "[[Andrew M. Stuart]]", "[[Anima Anandkumar]]"]

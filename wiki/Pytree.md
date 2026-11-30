@@ -2,6 +2,7 @@
 type: definition
 area: me697
 areas: [me697, ml]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, ml-software/types_and_models/04_pytrees"
 tags: [software, ml]
 ---

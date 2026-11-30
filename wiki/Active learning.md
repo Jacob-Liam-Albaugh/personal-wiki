@@ -2,6 +2,7 @@
 type: concept
 area: me697
 areas: [me697, gp]
+wikis: [classes, ml, lab]
 tags: [uq, gp, ml, bayesian]
 ---
 

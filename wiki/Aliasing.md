@@ -1,6 +1,7 @@
 ---
 type: concept
 area: dsp
+wikis: [classes, ml]
 source-ref: "ECE 438 Topic DSP.4.A pp. 12-17, IP.2 aliasing"
 tags: [signals]
 ---

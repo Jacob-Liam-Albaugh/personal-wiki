@@ -2,6 +2,7 @@
 type: concept
 area: ml
 areas: [ml, stochastic]
+wikis: [ml]
 source-ref: "Dey et al. 2021, §3-4; Song et al. 2021, Table 3"
 tags: [generative, ml]
 ---

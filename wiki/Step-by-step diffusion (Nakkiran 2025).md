@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Nakkiran, Bradley, Zhou, Advani 2025, FnT Computer Graphics and Vision 17(1), Alg. 2.1, 3.1, Claims 2.1/2.2/3.1/4.1, eqs. 1.11, 2.6, 2.11, 2.15, 3.1, 3.25, 4.6, 4.10"
 tags: [diffusion, generative]
 authors: ["[[Preetum Nakkiran]]", "[[Arwen Bradley]]", "[[Hattie Zhou]]", "[[Madhu Advani]]"]

@@ -1,9 +1,12 @@
 N ?= 4
 
-all: letter authors refs graph
+all: letter wikis authors refs graph
 
 letter:
 	python3 tools/letter.py
+
+wikis:
+	python3 tools/wikis.py --write
 
 authors:
 	python3 tools/authors.py
@@ -20,4 +23,4 @@ sort:
 test:
 	cd tools && python3 test_tools.py
 
-.PHONY: all letter authors refs graph sort test
+.PHONY: all letter wikis authors refs graph sort test

@@ -2,6 +2,7 @@
 type: method
 area: stochastic
 areas: [stochastic, bayesian, me697]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, sinverse/fs/02_filter.ipynb and 03_smoother.ipynb (dax package)"
 tags: [inverse-problems, bayesian, sampling, uq]
 ---

@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, ml, generative]
+wikis: [ml]
 source-ref: "Chen, Rubanova, Bettencourt, Duvenaud 2018, NeurIPS, eqs. 1-5, Thm 1"
 tags: [physics-informed, ml, optimization, generative]
 authors: ["[[Ricky T. Q. Chen]]", "[[Yulia Rubanova]]", "[[Jesse Bettencourt]]", "[[David Duvenaud]]"]

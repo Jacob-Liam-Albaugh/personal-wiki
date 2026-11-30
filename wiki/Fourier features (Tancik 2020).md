@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Tancik et al. 2020, arXiv:2006.10739, §3-6"
 tags: [ml, signals, gp]
 authors: ["[[Matthew Tancik]]", "[[Pratul P. Srinivasan]]", "[[Ben Mildenhall]]", "[[Sara Fridovich-Keil]]", "[[Nithin Raghavan]]", "[[Utkarsh Singhal]]", "[[Ravi Ramamoorthi]]", "[[Jonathan T. Barron]]", "[[Ren Ng]]"]

@@ -2,6 +2,7 @@
 type: definition
 area: physics-informed
 areas: [physics-informed, ml, mechanics]
+wikis: [ml]
 source-ref: "Lusch, Kutz, Brunton 2018, eqs. 2-4; Koopman 1931 cited, not read"
 tags: [physics-informed, ml, mechanics]
 ---

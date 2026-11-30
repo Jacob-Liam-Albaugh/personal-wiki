@@ -2,6 +2,7 @@
 type: method
 area: ml
 areas: [ml, bayesian]
+wikis: [ml]
 source-ref: "Kingma, Salimans & Welling 2015, §2.3, eqs. 4-8, Table 1"
 tags: [vi, ml]
 ---

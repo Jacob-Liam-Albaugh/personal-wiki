@@ -2,6 +2,7 @@
 type: paper
 area: dsl
 areas: [dsl]
+wikis: [ml, lab]
 source-ref: "Bilionis 2026, Polynomial Equipment Interfaces and Experimental Protocols (Sept 2026)"
 tags: [category-theory]
 authors: ["[[Ilias Bilionis]]"]

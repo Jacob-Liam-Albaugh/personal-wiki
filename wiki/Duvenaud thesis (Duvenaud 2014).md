@@ -2,6 +2,7 @@
 type: paper
 area: gp
 areas: [gp, ml]
+wikis: [ml]
 source-ref: "Duvenaud 2014, PhD thesis, Univ. of Cambridge, chs. 2-8 (page numbers are the thesis's printed pages; PDF page = printed + 13)"
 tags: [gp, bayesian, ml]
 authors: ["[[David Duvenaud]]"]

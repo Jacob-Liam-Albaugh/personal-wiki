@@ -2,6 +2,7 @@
 type: definition
 area: stochastic
 areas: [stochastic, bayesian, me697]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, sinverse/fs (02_filter, 03_smoother) and sinverse/cali (02_em_example, 04_pmcmc_example)"
 tags: [inverse-problems, bayesian, uq, sampling]
 ---

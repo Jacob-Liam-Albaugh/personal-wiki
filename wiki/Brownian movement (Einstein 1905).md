@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic]
+wikis: [ml]
 source-ref: "Einstein 1905, Ann. d. Phys. 17, 549, §3-5 (Dover translation, eq. 10-12)"
 tags: [uq]
 authors: ["[[Albert Einstein]]"]

@@ -2,6 +2,7 @@
 type: concept
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Srivastava et al. 2014, §4-5, §9"
 tags: [ml, optimization, bayesian]
 ---

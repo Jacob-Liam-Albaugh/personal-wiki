@@ -2,6 +2,7 @@
 type: method
 area: me697
 areas: [me697, mechanics, uq]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, reduced_order_modeling/ and homework/05"
 tags: [ml, uq, pde, signals]
 ---

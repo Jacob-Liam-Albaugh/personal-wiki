@@ -2,6 +2,7 @@
 type: definition
 area: physics-informed
 areas: [physics-informed, pde]
+wikis: [ml]
 source-ref: "Sahli Costabal et al. 2020, eqs. 1-2, p. 2"
 tags: [pde, physics-informed]
 ---

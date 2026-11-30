@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [bayesian, inverse-problems]
+wikis: [ml]
 source-ref: "Andrés Arcones, Weiser, Koutsourelakis, Unger 2026, Data-Centric Engineering 7:e7"
 tags: [bayesian, inverse-problems, uq, mcmc]
 authors: ["[[Daniel Andrés Arcones]]", "[[Martin Weiser]]", "[[Phaedon-Stelios Koutsourelakis]]", "[[Jörg F. Unger]]"]

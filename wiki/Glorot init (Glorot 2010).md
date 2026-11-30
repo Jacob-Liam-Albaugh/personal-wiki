@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Glorot, Bengio 2010, AISTATS, eq. 12 and 16"
 tags: [optimization, ml]
 authors: ["[[Xavier Glorot]]", "[[Yoshua Bengio]]"]

@@ -2,6 +2,7 @@
 type: paper
 area: symmetry
 areas: [symmetry, ml]
+wikis: [ml]
 source-ref: "Quiroga et al., Revisiting Data Augmentation for Rotational Invariance in CNNs, pp. 1-16"
 tags: [symmetry, ml]
 authors: ["[[Facundo Quiroga]]", "[[Franco Ronchetti]]", "[[Laura Lanzarini]]", "[[Aurelio Fernandez-Bariviera]]"]

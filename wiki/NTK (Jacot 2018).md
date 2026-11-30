@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml, gp, optimization]
+wikis: [ml]
 source-ref: "Jacot, Gabriel, Hongler 2018, NeurIPS, Prop. 1, Thms 1-2, §5"
 tags: [ml, gp, optimization]
 authors: ["[[Arthur Jacot]]", "[[Franck Gabriel]]", "[[Clément Hongler]]"]

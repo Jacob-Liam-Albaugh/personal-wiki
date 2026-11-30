@@ -2,6 +2,7 @@
 type: method
 area: bayesian
 areas: [bayesian, stochastic]
+wikis: [ml]
 source-ref: "Zhu & Zabaras 2018, §3.3, Alg. 1; Fortuin 2022, eq. 34"
 tags: [sampling, vi, bayesian]
 ---

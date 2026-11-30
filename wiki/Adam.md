@@ -2,6 +2,7 @@
 type: method
 area: ml
 areas: [me697, ml]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, ml-software/optimization/06_adaptive (Kingma & Ba 2014)"
 tags: [optimization, ml]
 ---

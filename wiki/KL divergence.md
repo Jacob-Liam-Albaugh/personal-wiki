@@ -2,6 +2,7 @@
 type: definition
 area: math
 areas: [math, bayesian]
+wikis: [ml]
 source-ref: "Tsilifis et al. 2014, eqs. 7-8; Kingma & Welling 2014, App. B; Xu et al. 2022, eqs. 5-6"
 tags: [bayesian, vi]
 ---

@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, ml, optimization]
+wikis: [ml]
 source-ref: "Brunton, Proctor, Kutz 2016, PNAS 113(15), eqs. 1-9"
 tags: [physics-informed, ml, optimization]
 authors: ["[[Steven L. Brunton]]", "[[Joshua L. Proctor]]", "[[J. Nathan Kutz]]"]

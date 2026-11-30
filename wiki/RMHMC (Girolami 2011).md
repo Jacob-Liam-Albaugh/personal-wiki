@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic]
+wikis: [ml]
 source-ref: "Girolami & Calderhead 2011, JRSS B 73(2):123-214, §2-4, §6"
 tags: [sampling, mcmc, bayesian]
 authors: ["[[Mark Girolami]]", "[[Ben Calderhead]]"]

@@ -2,6 +2,7 @@
 type: method
 area: me697
 areas: [me697, pde]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, pinns/basics (forward.ipynb, energy.ipynb)"
 tags: [physics-informed, pde, optimization]
 ---

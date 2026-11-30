@@ -1,6 +1,7 @@
 ---
 type: method
 area: dsp
+wikis: [classes]
 source-ref: "ECE 438 Topic DSP.5, pp. 1-11; probability mini review"
 tags: [signals]
 ---

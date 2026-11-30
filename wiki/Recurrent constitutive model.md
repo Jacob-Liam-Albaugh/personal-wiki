@@ -2,6 +2,7 @@
 type: method
 area: operators
 areas: [operators, physics-informed]
+wikis: [ml]
 source-ref: "Bhattacharya et al. 2023, eq. 3.12, Thm 3.10, eqs. 3.16-3.17"
 tags: [mechanics, ml]
 ---

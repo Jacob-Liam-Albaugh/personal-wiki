@@ -2,6 +2,7 @@
 type: paper
 area: ift
 areas: [ift, bayesian, inverse-problems, physics-informed]
+wikis: [ml, lab]
 source-ref: "Alberts 2024, PhD dissertation, Purdue University (advisor I. Bilionis), May 2024"
 tags: [ift, bayesian, inverse-problems, physics-informed, pde, uq, sampling, mcmc]
 authors: ["[[Alexander Alberts]]"]

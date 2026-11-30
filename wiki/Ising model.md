@@ -2,6 +2,7 @@
 type: definition
 area: ift
 areas: [ift, stochastic, bayesian]
+wikis: [ml]
 source-ref: "Eastman, Introduction to Statistical Mechanics, ch. 6 (phasetransitions.rst)"
 tags: [ift, mechanics, sampling]
 ---

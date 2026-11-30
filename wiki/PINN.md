@@ -2,6 +2,7 @@
 type: method
 area: physics-informed
 areas: [physics-informed, ift]
+wikis: [ml]
 source-ref: "Alberts & Bilionis 2023, eqs. 28-32, pp. 15-17"
 tags: [physics-informed, ml, pde]
 ---

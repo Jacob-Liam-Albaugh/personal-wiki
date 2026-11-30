@@ -2,6 +2,7 @@
 type: method
 area: stochastic
 areas: [math]
+wikis: [ml]
 source-ref: "Mak, Morton, Wood 1999, Thms 1-2, eqs. 7-10"
 tags: [optimization, uq]
 ---

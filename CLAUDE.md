@@ -44,6 +44,7 @@ wiki/                          -- markdown pages maintained by Claude (flat; the
 wiki/examples/                 -- worked examples and datasets from the two Bilionis books; hub [[Examples catalogue]], raw rows examples.csv
 wiki/meta/                     -- navigation / bookkeeping scaffolding (hidden from graph by path)
 wiki/meta/index.md             -- table of contents for the whole wiki, one section per area
+wiki/meta/<Classes|ML|Lab> wiki.base -- Obsidian Bases views of the three overlapping sub-wikis
 wiki/meta/log.md               -- append-only record of all operations
 wiki/meta/sources.md           -- inventory of every source file and its ingest status
 wiki/meta/reading-group.md     -- PSL reading group sessions by date → paper page
@@ -109,7 +110,8 @@ When the user adds a source or asks you to ingest one:
 6. Update `wiki/meta/index.md`, `wiki/meta/sources.md` (status → ingested), and for reading
    group papers `wiki/meta/reading-group.md`.
 7. Append an entry to `wiki/meta/log.md` with the date, sources, and pages touched.
-8. Run `make` from the repo root. `make letter` converts any PDF still not Letter. `make authors` builds `wiki/authors/` and links each paper's
+8. Run `make` from the repo root. `make letter` converts any PDF still not Letter. `make wikis` sets each page's
+   `wikis` list (see Sub-wikis). `make authors` builds `wiki/authors/` and links each paper's
    `authors`. `make refs` rewrites each paper's `%% refs:start %%` block (Cites / Cited by in this
    wiki) and `wiki/meta/wanted-papers.md`, which lists works outside the wiki cited by at least
    n wiki sources (default 4; `make refs N=3` to change it). Tell the user about new wanted entries.
@@ -130,6 +132,24 @@ are ingested only when the user asks, or cited from a concept page to give anoth
 look. Book chapters are never pages of their own: their content folds into topic pages, the same
 way as course notes (see Course notes).
 
+## Sub-wikis
+
+Every page is in the personal wiki. Three sub-wikis overlap inside it, and the `wikis` frontmatter
+list names the ones a page is in. `tools/wikis.py` computes it on every `make`, so never edit
+`wikis` by hand: change the rules in `tools/wikis.py` instead (`python3 tools/wikis.py --show lab`
+lists a sub-wiki without writing).
+
+- `classes`: area or areas include `em`, `dsp`, `digital`, `me697` or `me539`, or `source-ref`
+  cites an ECE, ME 697 or ME 539 course.
+- `lab`: papers with a lab author (Ilias Bilionis, Motahareh Mirfarah, Alexander Alberts, Alana
+  Lund, Maxwell Bolt, Anubhav Dey, Abhishek Singh, Atharva Hans), `wiki/examples/`, and
+  Bilionis's courses and books (`me697`, `me539`). Concept pages are not lab because a lab paper
+  is their source. A new lab member goes in `LAB_AUTHORS` (and `LAB_SURNAMES`).
+- `ml`: the ML areas, every lab page, and every page an ML page links to.
+
+Obsidian views: `wiki/meta/Classes wiki.base`, `ML wiki.base`, `Lab wiki.base`. Graph filter:
+`[wikis:ml]` and so on. Design: notes/003.
+
 ## Page types and templates
 
 - `paper` — one research paper (never a book or book chapter)
@@ -147,6 +167,7 @@ way as course notes (see Course notes).
 type: paper | definition | theorem | method | concept | example
 area: <slug>
 areas: [<slug>, ...]          # optional, extra areas
+wikis: [classes, ml, lab]     # written by tools/wikis.py; omitted when the page is personal-only
 source-ref: "<short pointer, e.g. 'Welling, Teh 2011, eq. 4' or 'Topic DSP.6, §3'>"
 tags: [<topic>, ...]          # topic tags only, see below
 status: lead                  # only on stubs not built from an ingested source

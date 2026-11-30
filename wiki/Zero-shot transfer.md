@@ -2,6 +2,7 @@
 type: concept
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Radford et al. 2021, §2.5, §3.1, Table 1, Fig. 4, Fig. 7; supp. App. B, p. 9"
 tags: [ml]
 ---

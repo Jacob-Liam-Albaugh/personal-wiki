@@ -1,6 +1,7 @@
 ---
 type: method
 area: physics-informed
+wikis: [ml]
 source-ref: "Bhattacharya et al. 2023, eqs. 2.3-2.7, Thm 3.7"
 tags: [mechanics]
 ---

@@ -2,6 +2,7 @@
 type: theorem
 area: ift
 areas: [ift, stochastic]
+wikis: [ml]
 source-ref: "Eastman, Introduction to Statistical Mechanics, ch. 4 (interpretation.rst)"
 tags: [ift, mechanics]
 ---

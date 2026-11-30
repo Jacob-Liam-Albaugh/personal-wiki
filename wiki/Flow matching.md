@@ -2,6 +2,7 @@
 type: method
 area: ml
 areas: [ml, stochastic]
+wikis: [ml]
 source-ref: "Wang 2026, eq. 6; Nakkiran et al. 2025, §4, eqs. 4.6-4.15, Pseudocodes 4-5; Chen, Lipman, Ben-Hamu 2024, slides 19-31, 43, 64, 131-134; de Albuquerque, Pearson 2024, eqs. 44-46"
 tags: [generative, diffusion, ml]
 ---

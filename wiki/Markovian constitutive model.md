@@ -2,6 +2,7 @@
 type: definition
 area: operators
 areas: [operators, physics-informed]
+wikis: [ml]
 source-ref: "Bhattacharya et al. 2023, eq. 1.3, p. 4"
 tags: [mechanics, operators]
 ---

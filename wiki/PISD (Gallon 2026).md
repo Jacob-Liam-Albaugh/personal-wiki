@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, ml, pde, inverse-problems]
+wikis: [ml]
 source-ref: "Gallon, von Wurstemberger, Cheridito, Jentzen 2026, ICML (PMLR 306)"
 tags: [diffusion, generative, physics-informed, inverse-problems, pde, operators]
 year: 2026

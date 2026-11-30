@@ -2,6 +2,7 @@
 type: method
 area: stochastic
 areas: [stochastic, bayesian, me697]
+wikis: [classes, ml, lab]
 source-ref: "Not in the ME 697 book; background page for sinverse/fs (the book's filter is the particle filter)"
 tags: [inverse-problems, bayesian, signals]
 ---

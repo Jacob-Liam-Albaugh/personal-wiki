@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "He, Zhang, Ren, Sun 2016, CVPR, eq. 1-2"
 tags: [ml, optimization]
 authors: ["[[Kaiming He]]", "[[Xiangyu Zhang]]", "[[Shaoqing Ren]]", "[[Jian Sun]]"]

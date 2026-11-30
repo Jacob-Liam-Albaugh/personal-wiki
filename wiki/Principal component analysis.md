@@ -2,6 +2,7 @@
 type: method
 area: me697
 areas: [me697, ml]
+wikis: [classes, ml, lab]
 tags: [ml, uq, inverse-problems]
 ---
 

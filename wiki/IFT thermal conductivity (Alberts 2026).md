@@ -2,6 +2,7 @@
 type: paper
 area: ift
 areas: [ift, bayesian, physics-informed]
+wikis: [ml, lab]
 source-ref: "Alberts, Thomas, Daryabeigi, Bilionis 2026, arXiv:2601.15427v1"
 tags: [ift, bayesian, physics-informed, inverse-problems]
 authors: ["[[Alexander Alberts]]", "[[Akshay Jacob Thomas]]", "[[Kamran Daryabeigi]]", "[[Ilias Bilionis]]"]

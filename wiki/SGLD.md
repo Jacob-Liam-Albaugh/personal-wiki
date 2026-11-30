@@ -2,6 +2,7 @@
 type: method
 area: stochastic
 areas: [stochastic, bayesian, ift]
+wikis: [ml]
 source-ref: "Welling & Teh 2011, eqs. 1-4, 9-11"
 tags: [sampling, mcmc, bayesian]
 ---

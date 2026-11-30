@@ -1,6 +1,7 @@
 ---
 type: concept
 area: em
+wikis: [classes]
 source-ref: "ECE 311 slides, lect_42, lect_43"
 tags: [electromagnetics]
 ---

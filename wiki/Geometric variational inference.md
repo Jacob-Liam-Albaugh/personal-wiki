@@ -2,6 +2,7 @@
 type: method
 area: ift
 areas: [ift, bayesian, vi]
+wikis: [ml]
 source-ref: "Enßlin, IT & IFT, §17.3, pp. 176-178; Frank et al. 2021 (ref. [13])"
 tags: [ift, vi, bayesian]
 ---

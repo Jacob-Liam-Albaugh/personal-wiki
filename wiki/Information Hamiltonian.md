@@ -2,6 +2,7 @@
 type: definition
 area: ift
 areas: [ift, bayesian]
+wikis: [ml]
 source-ref: "Enßlin IT & IFT, ch. 5, pp. 79-82 (PDF pages)"
 tags: [ift, bayesian, inverse-problems]
 ---

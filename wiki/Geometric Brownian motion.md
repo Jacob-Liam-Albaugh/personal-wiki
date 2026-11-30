@@ -2,6 +2,7 @@
 type: definition
 area: stochastic
 areas: [stochastic, me697]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, sinverse/sodes/03_stochastic_exponential_growth.ipynb"
 tags: [sampling, uq, inverse-problems]
 ---

@@ -2,6 +2,7 @@
 type: overview
 area: bayesian
 areas: [bayesian, ift, gp, physics-informed, habitats]
+wikis: [ml, lab]
 source-ref: "Lab papers by Bilionis, Alberts, Bolt, Hans, Singh, Mirfarah (wiki PDFs plus papers found online, 2014-2026)"
 tags: [uq, inverse-problems, gp, sampling, ml]
 ---

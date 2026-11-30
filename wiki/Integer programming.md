@@ -1,6 +1,7 @@
 ---
 type: concept
 area: math
+wikis: [ml]
 source-ref: "Bertsimas, Tsitsiklis 1997, ch. 10-11"
 tags: [optimization]
 ---

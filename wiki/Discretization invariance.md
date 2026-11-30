@@ -1,6 +1,7 @@
 ---
 type: definition
 area: operators
+wikis: [ml]
 source-ref: "Kovachki et al. 2022, Defs. 1-4, pp. 8-9; Thm 8, p. 48"
 tags: [operators]
 ---

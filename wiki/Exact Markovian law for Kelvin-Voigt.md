@@ -2,6 +2,7 @@
 type: theorem
 area: physics-informed
 areas: [physics-informed, operators]
+wikis: [ml]
 source-ref: "Bhattacharya et al. 2023, Thm 3.6, Lemma A.3, Thm 3.4"
 tags: [mechanics]
 ---

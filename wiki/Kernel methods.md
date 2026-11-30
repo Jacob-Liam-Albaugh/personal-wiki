@@ -2,6 +2,7 @@
 type: concept
 area: gp
 areas: [gp, ml]
+wikis: [ml]
 source-ref: "Kanagawa et al. 2018 §2-3; Duvenaud 2014 ch. 2; Greengard-O'Neil 2022 §2"
 tags: [gp, ml]
 ---

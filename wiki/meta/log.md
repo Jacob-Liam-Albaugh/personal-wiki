@@ -256,3 +256,9 @@
 - Converted all 43 non-Letter PDFs in `papers/` in place. The originals are in `../personal-wiki-backups/pre-letter/`. Each conversion was checked for equal page count, visible text, link targets, image hashes and bookmarks before replacing the file.
 - Left as is: Flow Matching Tutorial and Inflationary Flows slides (landscape), and the Einstein Brownian movement scan (rotated book spread).
 - `make sort` now converts each PDF after moving it, and `make` runs `make letter` first. `make test` covers an A4 round trip.
+
+## [2026-11-29] tooling | Overlapping sub-wikis: classes, ML, lab
+
+- New `tools/wikis.py`, run by `make wikis` and `make`, writes a `wikis` list into each page's frontmatter. 525 pages tagged: classes 219, ml 480, lab 178; 27 pages (linear-optimisation math) are personal-only.
+- Lab rule: papers by Bilionis, Mirfarah, Alberts, Lund, Bolt, Dey (Anubhav), Singh or Hans (19 papers), the examples, and ME 697 / ME 539 pages.
+- Bases views in `meta/`: Classes wiki, ML wiki, Lab wiki, linked from [[index]]. No pages moved. Design: notes/003.

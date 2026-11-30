@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, ml, mechanics]
+wikis: [ml]
 source-ref: "Lusch, Kutz, Brunton 2018, Nat. Commun. 9:4950, eqs. 1-4, 11-15"
 tags: [physics-informed, ml, mechanics]
 authors: ["[[Bethany Lusch]]", "[[J. Nathan Kutz]]", "[[Steven L. Brunton]]"]

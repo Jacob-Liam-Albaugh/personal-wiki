@@ -2,6 +2,7 @@
 type: paper
 area: gp
 areas: [gp, math]
+wikis: [ml]
 source-ref: "Kanagawa, Hennig, Sejdinovic, Sriperumbudur 2018, arXiv review, Props 3.6-3.12, Thms 4.1-4.12, Props 6.1-6.3"
 tags: [gp, bayesian, ml]
 authors: ["[[Motonobu Kanagawa]]", "[[Philipp Hennig]]", "[[Dino Sejdinovic]]", "[[Bharath K. Sriperumbudur]]"]

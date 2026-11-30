@@ -1,6 +1,7 @@
 ---
 type: concept
 area: dsp
+wikis: [classes, ml]
 source-ref: "ECE 438 Topic IP.6; Reibman DL 08 slides"
 tags: [signals]
 ---

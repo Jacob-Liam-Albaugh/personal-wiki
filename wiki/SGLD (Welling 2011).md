@@ -2,6 +2,7 @@
 type: paper
 area: ift
 areas: [ift, bayesian, stochastic]
+wikis: [ml]
 source-ref: "Welling, Teh 2011, ICML, eq. 4"
 tags: [sampling, mcmc, bayesian]
 authors: ["[[Max Welling]]", "[[Yee Whye Teh]]"]

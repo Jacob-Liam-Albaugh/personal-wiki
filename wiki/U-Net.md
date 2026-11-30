@@ -2,6 +2,7 @@
 type: method
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Ronneberger et al. 2015, §2-3, Fig. 1; Ho et al. 2020, App. B"
 tags: [ml, diffusion]
 ---

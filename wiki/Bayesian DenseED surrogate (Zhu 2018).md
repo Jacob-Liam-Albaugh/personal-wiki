@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [bayesian, stochastic]
+wikis: [ml]
 source-ref: "Zhu, Zabaras 2018 (J. Comput. Phys.), Alg. 1, eqs. 11-17"
 tags: [bayesian, operators, ml]
 authors: ["[[Yinhao Zhu]]", "[[Nicholas Zabaras]]"]

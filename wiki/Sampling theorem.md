@@ -1,6 +1,7 @@
 ---
 type: theorem
 area: dsp
+wikis: [classes, ml]
 source-ref: "ECE 438 Topic DSP.4.A, DSP.4.B, IP.2, IP.3"
 tags: [signals]
 ---

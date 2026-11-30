@@ -2,6 +2,7 @@
 type: definition
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "de Albuquerque, Pearson 2024, eq. 7 (after Gao et al. 2017)"
 tags: [diffusion, generative, ml]
 ---

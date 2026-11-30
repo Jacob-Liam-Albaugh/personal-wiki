@@ -1,6 +1,7 @@
 ---
 type: method
 area: dsl
+wikis: [ml]
 source-ref: "Bilionis 2026, §4.5, Prop. 4.7, App. B"
 tags: [category-theory]
 ---

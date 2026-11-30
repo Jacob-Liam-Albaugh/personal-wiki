@@ -2,6 +2,7 @@
 type: definition
 area: symmetry
 areas: [symmetry, ml]
+wikis: [ml]
 source-ref: "Dey et al. 2021, §3, p. 3"
 tags: [symmetry, ml]
 ---

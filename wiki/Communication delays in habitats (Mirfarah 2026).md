@@ -2,6 +2,7 @@
 type: paper
 area: habitats
 areas: [habitats, bayesian]
+wikis: [ml, lab]
 source-ref: "Mirfarah et al 2026, Expert Syst. Appl. 331, 133138, secs. 2-5, Tables 1-8, App. A-D"
 tags: [bayesian, uq]
 authors: ["[[Motahareh Mirfarah]]", "[[Hyunjin Park]]", "[[Zhiwei Chu]]", "[[Sreehari Manikkan]]", "[[Manuel Salmeron]]", "[[Herta Montoya]]", "[[Seungho Rhee]]", "[[Christian E. Silva]]", "[[Ilias Bilionis]]", "[[Shirley J. Dyke]]"]

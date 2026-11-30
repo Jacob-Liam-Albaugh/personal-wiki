@@ -1,6 +1,7 @@
 ---
 type: method
 area: stochastic
+wikis: [ml]
 source-ref: "Zhang, Cooper, De Sa 2020, eq. 1, Alg. 1"
 tags: [sampling, mcmc, bayesian]
 ---

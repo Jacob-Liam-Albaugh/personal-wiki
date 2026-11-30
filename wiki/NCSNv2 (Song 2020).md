@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Song & Ermon 2020, Props. 1-3, Techniques 1-5, Table 1, pp. 3-9"
 tags: [diffusion, generative, sampling]
 authors: ["[[Yang Song]]", "[[Stefano Ermon]]"]

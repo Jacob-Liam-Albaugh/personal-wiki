@@ -2,6 +2,7 @@
 type: concept
 area: bayesian
 areas: [bayesian, ift]
+wikis: [ml]
 source-ref: "Enßlin, IT & IFT, ch. 2, §2.1-2.5, eqs. 73-99"
 tags: [bayesian, ift]
 ---

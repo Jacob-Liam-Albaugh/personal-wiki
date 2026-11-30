@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, bayesian, inverse-problems]
+wikis: [ml, lab]
 source-ref: "Hans et al. 2026, Med. Image Anal. 114, 104230, eqs. 1-14, §2-3"
 tags: [physics-informed, bayesian, inverse-problems, ml, pde]
 authors: ["[[Atharva Hans]]", "[[Abhishek Singh]]", "[[Yue-Hin Loke]]", "[[Pavlos P. Vlachos]]", "[[Ilias Bilionis]]"]

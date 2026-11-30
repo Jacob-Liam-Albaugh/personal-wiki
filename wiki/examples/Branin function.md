@@ -2,6 +2,7 @@
 type: example
 area: me697
 areas: [me697, me539]
+wikis: [classes, ml, lab]
 source-ref: "ASML (ME 697); Intro SciML (ME 539)"
 tags: [uq, ml, optimization, gp]
 data-origin: [simulated, analytic]

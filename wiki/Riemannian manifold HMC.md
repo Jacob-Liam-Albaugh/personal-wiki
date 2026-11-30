@@ -2,6 +2,7 @@
 type: method
 area: stochastic
 areas: [stochastic]
+wikis: [ml]
 source-ref: "Girolami & Calderhead 2011, §3-4"
 tags: [sampling, mcmc, bayesian]
 ---

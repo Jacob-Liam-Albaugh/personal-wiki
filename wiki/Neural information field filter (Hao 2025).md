@@ -2,6 +2,7 @@
 type: paper
 area: ift
 areas: [ift, bayesian, inverse-problems, physics-informed, sampling]
+wikis: [ml, lab]
 source-ref: "Hao, Bilionis 2025, Mech. Syst. Signal Process. 226, 112253"
 tags: [ift, vi, sampling, mcmc, bayesian, inverse-problems, physics-informed, uq]
 authors: ["[[Kairui Hao]]", "[[Ilias Bilionis]]"]

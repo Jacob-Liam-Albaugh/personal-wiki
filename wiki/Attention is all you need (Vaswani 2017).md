@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Vaswani et al., NIPS 2017, arXiv:1706.03762v7"
 tags: [ml, generative]
 authors: ["[[Ashish Vaswani]]", "[[Noam Shazeer]]", "[[Niki Parmar]]", "[[Jakob Uszkoreit]]", "[[Llion Jones]]", "[[Aidan N. Gomez]]", "[[Łukasz Kaiser]]", "[[Illia Polosukhin]]"]

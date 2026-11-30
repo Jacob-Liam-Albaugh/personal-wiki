@@ -2,6 +2,7 @@
 type: method
 area: ift
 areas: [ift, bayesian, stochastic]
+wikis: [ml]
 source-ref: "Enßlin, IT & IFT, ch. 14, eqs. 346-360, pp. 149-155"
 tags: [ift, bayesian, sampling, pde]
 ---

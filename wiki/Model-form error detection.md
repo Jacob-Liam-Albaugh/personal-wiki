@@ -2,6 +2,7 @@
 type: concept
 area: ift
 areas: [ift, inverse-problems, physics-informed]
+wikis: [ml]
 source-ref: "Alberts 2024 dissertation, Secs. 4.1.1, 4.3, 6.2, pp. 62-63, 79-85, 104-109"
 tags: [ift, inverse-problems, physics-informed, uq]
 ---

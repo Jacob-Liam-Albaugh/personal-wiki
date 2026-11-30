@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [math]
+wikis: [ml]
 source-ref: "Mak, Morton, Wood 1999, Oper. Res. Lett. 24:47-56"
 tags: [optimization, uq]
 authors: ["[[Wai-Kei Mak]]", "[[David P. Morton]]", "[[R. Kevin Wood]]"]

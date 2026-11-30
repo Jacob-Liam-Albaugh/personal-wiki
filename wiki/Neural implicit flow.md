@@ -2,6 +2,7 @@
 type: method
 area: physics-informed
 areas: [physics-informed, operators, ml]
+wikis: [ml]
 source-ref: "Pan, Brunton, Kutz 2023, §2"
 tags: [physics-informed, operators, ml, pde]
 ---

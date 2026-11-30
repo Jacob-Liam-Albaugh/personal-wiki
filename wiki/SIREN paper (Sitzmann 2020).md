@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Sitzmann et al. 2020, arXiv:2006.09661, §3-4"
 tags: [ml, physics-informed, pde, signals]
 authors: ["[[Vincent Sitzmann]]", "[[Julien Martel]]", "[[Alexander Bergman]]", "[[David Lindell]]", "[[Gordon Wetzstein]]"]

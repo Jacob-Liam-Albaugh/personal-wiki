@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, pde, software]
+wikis: [ml]
 source-ref: "Wang, Sankaran, Wang, Perdikaris, arXiv:2308.08468 (16 Aug 2023)"
 tags: [physics-informed, pde, optimization, software]
 authors: ["[[Sifan Wang]]", "[[Shyam Sankaran]]", "[[Hanwen Wang]]", "[[Paris Perdikaris]]"]

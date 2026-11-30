@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Song, Meng, Ermon 2021, ICLR, eqs. 5-7, 9-16; Thm. 1; Prop. 1; Tables 1-3"
 tags: [diffusion, generative, sampling]
 authors: ["[[Jiaming Song]]", "[[Chenlin Meng]]", "[[Stefano Ermon]]"]

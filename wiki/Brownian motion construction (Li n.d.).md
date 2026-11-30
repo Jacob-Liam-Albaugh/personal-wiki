@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, math]
+wikis: [ml]
 source-ref: "Li, Lecture 12, Construction of BM and its properties, Thm 1.1, 1.5, 1.7, 2.1-2.7"
 tags: [uq, gp]
 authors: ["[[Tiejun Li]]"]

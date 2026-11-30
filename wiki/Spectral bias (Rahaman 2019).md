@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Rahaman et al. 2019, ICML, §2-4"
 tags: [ml, optimization, signals]
 authors: ["[[Nasim Rahaman]]", "[[Aristide Baratin]]", "[[Devansh Arpit]]", "[[Felix Draxler]]", "[[Min Lin]]", "[[Fred Hamprecht]]", "[[Yoshua Bengio]]", "[[Aaron Courville]]"]

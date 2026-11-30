@@ -1,6 +1,7 @@
 ---
 type: definition
 area: dsl
+wikis: [ml]
 source-ref: "Fong-Spivak 2019, Def. 3.35, Def. 3.44, Def. 3.68"
 tags: [category-theory]
 ---

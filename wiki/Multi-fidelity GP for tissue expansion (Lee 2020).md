@@ -2,6 +2,7 @@
 type: paper
 area: gp
 areas: [gp, ml]
+wikis: [ml, lab]
 source-ref: "Lee, Bilionis, Buganza Tepole 2020, CMAME 359:112724, eqs. 13-23"
 tags: [gp, uq, bayesian, ml]
 authors: ["[[Taeksang Lee]]", "[[Ilias Bilionis]]", "[[Adrian Buganza Tepole]]"]

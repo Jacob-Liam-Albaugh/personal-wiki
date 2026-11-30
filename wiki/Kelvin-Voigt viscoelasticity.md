@@ -1,6 +1,7 @@
 ---
 type: definition
 area: physics-informed
+wikis: [ml]
 source-ref: "Bhattacharya et al. 2023, p. 8, eq. 2.2, App. D"
 tags: [mechanics]
 ---

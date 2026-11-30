@@ -2,6 +2,7 @@
 type: method
 area: ml
 areas: [me697, ml, math]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, ml-software/optimization/07_second_order"
 tags: [optimization]
 ---

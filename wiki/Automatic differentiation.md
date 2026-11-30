@@ -2,6 +2,7 @@
 type: method
 area: ml
 areas: [me697, ml]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, ml-software/differentiation/03_autodiff, 04_jax_grad"
 tags: [software, optimization, ml]
 ---

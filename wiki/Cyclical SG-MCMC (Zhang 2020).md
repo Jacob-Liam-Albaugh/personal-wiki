@@ -2,6 +2,7 @@
 type: paper
 area: ift
 areas: [ift, bayesian, stochastic]
+wikis: [ml]
 source-ref: "Zhang, Li, Zhang, Chen, Wilson 2020, ICLR, eq. 1, Alg. 1, Thm. 1-2"
 tags: [sampling, mcmc, bayesian]
 authors: ["[[Ruqi Zhang]]", "[[Chunyuan Li]]", "[[Jianyi Zhang]]", "[[Changyou Chen]]", "[[Andrew Gordon Wilson]]"]

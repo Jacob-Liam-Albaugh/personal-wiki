@@ -2,6 +2,7 @@
 type: method
 area: operators
 areas: [operators, gp]
+wikis: [ml]
 source-ref: "Kovachki, Lanthaler, Stuart 2024, §3.4, pp. 9-10"
 tags: [operators, ml]
 ---

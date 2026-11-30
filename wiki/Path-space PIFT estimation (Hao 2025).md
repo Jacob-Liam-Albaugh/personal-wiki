@@ -2,6 +2,7 @@
 type: paper
 area: ift
 areas: [ift, bayesian, inverse-problems, physics-informed]
+wikis: [ml, lab]
 source-ref: "Hao, Bilionis 2025, in Model Validation and Uncertainty Quantification Vol. 3 (Proc. IMAC), Springer, pp. 31–35"
 tags: [ift, vi, sampling, bayesian, inverse-problems, physics-informed, uq]
 authors: ["[[Kairui Hao]]", "[[Ilias Bilionis]]"]

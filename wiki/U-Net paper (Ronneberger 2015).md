@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Ronneberger, Fischer, Brox 2015, MICCAI, §2-4, Figs. 1-2, eqs. 1-2, Tables 1-2"
 tags: [ml, diffusion]
 authors: ["[[Olaf Ronneberger]]", "[[Philipp Fischer]]", "[[Thomas Brox]]"]

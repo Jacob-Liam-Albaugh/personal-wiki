@@ -1,6 +1,7 @@
 ---
 type: method
 area: stochastic
+wikis: [ml]
 source-ref: "Zhang, Cooper, De Sa 2020, eqs. 3, 6; Welling & Teh 2011 §3"
 tags: [sampling, mcmc]
 ---

@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Zaheer et al. 2017, NIPS, arXiv:1703.06114v3, §2-4"
 tags: [ml, symmetry]
 authors: ["[[Manzil Zaheer]]", "[[Satwik Kottur]]", "[[Siamak Ravanbhakhsh]]", "[[Barnabas Poczos]]", "[[Ruslan Salakhutdinov]]", "[[Alexander Smola]]"]

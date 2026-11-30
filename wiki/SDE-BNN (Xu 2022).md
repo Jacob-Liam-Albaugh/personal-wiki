@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [bayesian, stochastic]
+wikis: [ml]
 source-ref: "Xu, Chen, Li, Duvenaud 2022 (AISTATS), eqs. 3-12"
 tags: [bayesian, vi, ml]
 authors: ["[[Winnie Xu]]", "[[Ricky T. Q. Chen]]", "[[Xuechen Li]]", "[[David Duvenaud]]"]

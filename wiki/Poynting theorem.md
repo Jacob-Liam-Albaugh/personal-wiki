@@ -1,6 +1,7 @@
 ---
 type: concept
 area: em
+wikis: [classes]
 source-ref: "ECE 311 slides, lect_34, lect_35"
 tags: [electromagnetics, pde]
 ---

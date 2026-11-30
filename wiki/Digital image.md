@@ -1,6 +1,7 @@
 ---
 type: concept
 area: dsp
+wikis: [classes]
 source-ref: "ECE 438 Topic IP.1, IP.2; lectures L24-L26"
 tags: [signals]
 ---

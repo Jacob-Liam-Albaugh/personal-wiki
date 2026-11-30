@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Ho, Jain, Abbeel 2020, NeurIPS, eqs. 1-7, 11-14; Alg. 1-2; Tables 1-2"
 tags: [diffusion, generative, ml]
 authors: ["[[Jonathan Ho]]", "[[Ajay Jain]]", "[[Pieter Abbeel]]"]

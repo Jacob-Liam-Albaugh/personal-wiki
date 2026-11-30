@@ -1,6 +1,7 @@
 ---
 type: method
 area: dsp
+wikis: [classes]
 source-ref: "ECE 438 Topic IP.2, pp. 11-17"
 tags: [signals]
 ---

@@ -2,6 +2,7 @@
 type: overview
 area: me697
 areas: [me697, me539]
+wikis: [classes, ml, lab]
 source-ref: "ASML (ME 697) book and Intro SciML (ME 539) notebooks"
 tags: [uq, inverse-problems, bayesian, sampling, ml]
 ---

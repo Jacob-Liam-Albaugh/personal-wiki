@@ -2,6 +2,7 @@
 type: definition
 area: gp
 areas: [gp, math]
+wikis: [ml]
 source-ref: "Kanagawa et al. 2018 §2-4 (Thms 4.1-4.12, Cor 4.10, Prop 3.10); Greengard-O'Neil 2022 Thm 1"
 tags: [gp, ml]
 ---

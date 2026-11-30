@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Goodfellow et al. 2014, NeurIPS, eqs. 1-6, Prop. 1-2, Thm 1, Alg. 1, Table 1"
 tags: [generative, ml]
 authors: ["[[Ian J. Goodfellow]]", "[[Jean Pouget-Abadie]]", "[[Mehdi Mirza]]", "[[Bing Xu]]", "[[David Warde-Farley]]", "[[Sherjil Ozair]]", "[[Aaron Courville]]", "[[Yoshua Bengio]]"]

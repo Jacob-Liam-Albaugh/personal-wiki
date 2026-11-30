@@ -2,6 +2,7 @@
 type: paper
 area: symmetry
 areas: [symmetry, ml]
+wikis: [ml]
 source-ref: "Dey, Chen, Ghafurian 2021, ICLR, §3-4, Tables 1-4"
 tags: [symmetry, generative, ml]
 authors: ["[[Neel Dey]]", "[[Antong Chen]]", "[[Soheil Ghafurian]]"]

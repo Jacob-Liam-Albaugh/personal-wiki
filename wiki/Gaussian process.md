@@ -2,6 +2,7 @@
 type: concept
 area: gp
 areas: [gp, bayesian]
+wikis: [ml]
 source-ref: "Fortuin 2022, eqs. 4, 6, 8-11, 35"
 tags: [gp, bayesian]
 ---

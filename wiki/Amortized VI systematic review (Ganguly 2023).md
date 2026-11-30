@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [ml]
+wikis: [ml]
 source-ref: "Ganguly, Jain, Watchareeruetai 2023, JAIR 78:167-215"
 tags: [bayesian, vi, ml, generative]
 authors: ["[[Ankush Ganguly]]", "[[Sanjana Jain]]", "[[Ukrit Watchareeruetai]]"]

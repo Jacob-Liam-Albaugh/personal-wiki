@@ -2,6 +2,7 @@
 type: paper
 area: habitats
 areas: [habitats, inverse-problems]
+wikis: [ml, lab]
 source-ref: "Rautela et al 2023, Acta Astronaut. 203, 385-391, eq. 7-8, Alg. 1, Table 2"
 tags: [inverse-problems, optimization, pde]
 authors: ["[[Mahindra Rautela]]", "[[Motahareh Mirfarah]]", "[[Christian E. Silva]]", "[[Shirley J. Dyke]]", "[[Amin Maghareh]]", "[[S. Gopalakrishnan]]"]

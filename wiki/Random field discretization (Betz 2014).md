@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, math]
+wikis: [ml]
 source-ref: "Betz, Papaioannou, Straub 2014, CMAME 271, §2-3, eq. 5-20"
 tags: [uq, gp]
 authors: ["[[Wolfgang Betz]]", "[[Iason Papaioannou]]", "[[Daniel Straub]]"]

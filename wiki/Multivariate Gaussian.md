@@ -2,6 +2,7 @@
 type: definition
 area: bayesian
 areas: [bayesian, ift, gp]
+wikis: [ml]
 source-ref: "Enßlin, IT & IFT, ch. 4, §4.1-4.3, eqs. 225-282"
 tags: [bayesian, ift, gp]
 ---

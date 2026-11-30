@@ -2,6 +2,7 @@
 type: method
 area: ift
 areas: [ift, bayesian, vi]
+wikis: [ml]
 source-ref: "Enßlin, IT & IFT, ch. 12 (§12.1, eqs. 319-334, pp. 133-137); Enßlin & Weig 2010 (cited by the book)"
 tags: [ift, bayesian, vi, mechanics]
 ---

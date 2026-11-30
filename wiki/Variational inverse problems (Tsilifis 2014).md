@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [inverse-problems]
+wikis: [ml, lab]
 source-ref: "Tsilifis, Bilionis, Katsounaros, Zabaras 2014, arXiv:1410.5522"
 tags: [bayesian, vi, inverse-problems]
 authors: ["[[Panagiotis Tsilifis]]", "[[Ilias Bilionis]]", "[[Ioannis Katsounaros]]", "[[Nicholas Zabaras]]"]

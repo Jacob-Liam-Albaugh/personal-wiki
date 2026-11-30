@@ -2,6 +2,7 @@
 type: method
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Sitzmann et al. 2020, §3"
 tags: [ml, physics-informed, signals]
 ---

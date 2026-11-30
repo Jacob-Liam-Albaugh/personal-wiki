@@ -2,6 +2,7 @@
 type: definition
 area: stochastic
 areas: [stochastic, operators]
+wikis: [ml]
 source-ref: "Lu et al. 2021, p. 9"
 tags: [gp]
 ---

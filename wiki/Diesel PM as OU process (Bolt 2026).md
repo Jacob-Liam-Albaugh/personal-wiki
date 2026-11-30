@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, ml, uq]
+wikis: [ml, lab]
 source-ref: "Bolt, Alberts, Desai, Meckl, Bilionis 2026, arXiv 2603.12356v1 [stat.AP]"
 tags: [uq, ml, gp, signals, optimization]
 year: 2026

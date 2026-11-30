@@ -2,6 +2,7 @@
 type: method
 area: stochastic
 areas: [stochastic, bayesian]
+wikis: [ml]
 source-ref: "Zhang et al. 2020 (ICLR), eq. 1, Alg. 1, Thms 1-2"
 tags: [sampling, mcmc, bayesian]
 ---

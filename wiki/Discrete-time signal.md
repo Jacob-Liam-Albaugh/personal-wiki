@@ -1,6 +1,7 @@
 ---
 type: definition
 area: dsp
+wikis: [classes]
 source-ref: "ECE 438 Topic DSP.1; ECE 301 review topics 2.1-2.3; exam 1 review"
 tags: [signals]
 ---

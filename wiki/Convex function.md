@@ -2,6 +2,7 @@
 type: definition
 area: math
 areas: [math, optimization]
+wikis: [ml]
 source-ref: "Basu 2018 ch. 3, Defs 3.1-3.17, Thms 3.11, 3.12, 3.15, 3.27, 3.30, 3.39, 3.51, 3.55, 3.60, 3.61 (pp. 41-67)"
 tags: [optimization]
 ---

@@ -2,6 +2,7 @@
 type: concept
 area: bayesian
 areas: [bayesian, me697]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, inverse/odes 02; inverse/hbayes 04"
 tags: [inverse-problems, bayesian, uq, mcmc]
 ---

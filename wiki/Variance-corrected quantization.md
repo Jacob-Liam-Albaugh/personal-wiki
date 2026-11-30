@@ -2,6 +2,7 @@
 type: method
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Zhang, Wilson, De Sa 2022, p. 3, eq. 5, Algs. 1-2, Thms 1-3"
 tags: [sampling, mcmc]
 ---

@@ -1,6 +1,7 @@
 ---
 type: theorem
 area: dsl
+wikis: [ml]
 source-ref: "Niu-Spivak 2024, Thm. 7.28; Spivak 2020, §3"
 tags: [category-theory]
 ---

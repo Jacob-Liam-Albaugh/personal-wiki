@@ -2,6 +2,7 @@
 type: theorem
 area: ift
 areas: [ift, stochastic, math]
+wikis: [ml]
 source-ref: "Enßlin IT & IFT, §8.2-8.3, pp. 98-101 (PDF pages)"
 tags: [ift, signals, gp]
 ---

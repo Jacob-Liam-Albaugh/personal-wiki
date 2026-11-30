@@ -1,6 +1,7 @@
 ---
 type: concept
 area: dsl
+wikis: [ml]
 source-ref: "Fong-Spivak 2019, Defs. 7.12, 7.22, 7.25, 7.35, 7.69, Prop. 7.71, §7.5"
 tags: [category-theory]
 ---

@@ -2,6 +2,7 @@
 type: paper
 area: ift
 areas: [ift, bayesian, physics-informed]
+wikis: [ml, lab]
 source-ref: "Alberts, Bilionis 2023, J. Comput. Phys. 486, 112100"
 tags: [ift, bayesian, physics-informed, inverse-problems, sampling]
 authors: ["[[Alexander Alberts]]", "[[Ilias Bilionis]]"]

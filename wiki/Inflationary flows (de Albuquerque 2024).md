@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, bayesian, ml]
+wikis: [ml]
 source-ref: "de Albuquerque, Pearson 2024, NeurIPS, eqs. 4-11, 31, 37, 40, 44-50, 67-80; Tables 1-3, 11, 15"
 tags: [diffusion, generative, bayesian, uq]
 authors: ["[[Daniela de Albuquerque]]", "[[John Pearson]]"]

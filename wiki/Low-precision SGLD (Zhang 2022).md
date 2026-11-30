@@ -2,6 +2,7 @@
 type: paper
 area: ift
 areas: [ift, bayesian, stochastic]
+wikis: [ml]
 source-ref: "Zhang, Wilson, De Sa 2022, ICML (PMLR 162), Alg. 1-2, Thm. 1-3"
 tags: [sampling, mcmc]
 authors: ["[[Ruqi Zhang]]", "[[Andrew Gordon Wilson]]", "[[Christopher De Sa]]"]

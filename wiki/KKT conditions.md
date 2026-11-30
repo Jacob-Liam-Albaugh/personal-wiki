@@ -1,6 +1,7 @@
 ---
 type: theorem
 area: math
+wikis: [ml]
 source-ref: "Bazaraa, Jarvis, Sherali 2010, §5.4; Bertsimas, Tsitsiklis 1997, Lemma 9.5; Basu 2018 §4.1, §4.3 (pp. 67-69, 76-84)"
 tags: [optimization]
 ---

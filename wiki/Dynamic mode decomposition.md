@@ -2,6 +2,7 @@
 type: method
 area: me697
 areas: [me697, mechanics]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, dynamics/ (DMD notebook and text)"
 tags: [ml, signals, optimization]
 ---

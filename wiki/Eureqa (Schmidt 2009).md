@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml, physics-informed, mechanics]
+wikis: [ml]
 source-ref: "Schmidt, Lipson 2009, Science 324, pp. 81-85"
 tags: [ml, physics-informed, mechanics, optimization]
 authors: ["[[Michael Schmidt]]", "[[Hod Lipson]]"]

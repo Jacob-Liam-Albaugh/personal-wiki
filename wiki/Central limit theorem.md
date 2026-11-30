@@ -2,6 +2,7 @@
 type: theorem
 area: math
 areas: [math, ift, bayesian]
+wikis: [ml]
 source-ref: "Eastman, Introduction to Statistical Mechanics, ch. 3 (largenumbers.rst)"
 tags: [bayesian, mechanics]
 ---

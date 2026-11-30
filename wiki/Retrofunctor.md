@@ -1,6 +1,7 @@
 ---
 type: definition
 area: dsl
+wikis: [ml]
 source-ref: "Niu-Spivak 2024, Defs 7.49, 7.55; Ex 7.71; Props 7.79, 7.80"
 tags: [category-theory]
 ---

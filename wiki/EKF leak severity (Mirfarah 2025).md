@@ -2,6 +2,7 @@
 type: paper
 area: habitats
 areas: [habitats, bayesian]
+wikis: [ml, lab]
 source-ref: "Mirfarah, Lund, Dyke 2025, AIAA J. 63(4), secs. II-VI, Tables 3-5"
 tags: [bayesian, uq, inverse-problems]
 authors: ["[[Motahareh Mirfarah]]", "[[Alana Lund]]", "[[Shirley J. Dyke]]"]

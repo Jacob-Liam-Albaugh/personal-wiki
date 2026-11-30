@@ -2,6 +2,7 @@
 type: concept
 area: ml
 areas: [me697, ml]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, ml-software/optimization/08_initialization"
 tags: [optimization, ml]
 ---

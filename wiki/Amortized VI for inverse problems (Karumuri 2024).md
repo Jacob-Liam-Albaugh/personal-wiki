@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [inverse-problems, scientific-machine-learning]
+wikis: [ml, lab]
 source-ref: "Karumuri, Bilionis 2024, arXiv:2305.20004v3"
 tags: [bayesian, vi, inverse-problems, ml]
 authors: ["[[Sharmila Karumuri]]", "[[Ilias Bilionis]]"]

@@ -2,6 +2,7 @@
 type: method
 area: gp
 areas: [gp, uq]
+wikis: [ml]
 source-ref: "Lee, Bilionis, Buganza Tepole 2020, eqs. 20-23"
 tags: [gp, uq, ml]
 ---

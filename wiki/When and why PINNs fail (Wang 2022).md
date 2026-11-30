@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, pde, optimization]
+wikis: [ml]
 source-ref: "Wang, Yu, Perdikaris, arXiv:2007.14527 (preprint dated 30 Jul 2020)"
 tags: [physics-informed, pde, optimization, ml]
 authors: ["[[Sifan Wang]]", "[[Xinling Yu]]", "[[Paris Perdikaris]]"]

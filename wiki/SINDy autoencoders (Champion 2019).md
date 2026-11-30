@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, ml]
+wikis: [ml]
 source-ref: "Champion, Lusch, Kutz, Brunton 2019, PNAS, eqs. 1-7"
 tags: [physics-informed, ml, optimization]
 authors: ["[[Kathleen Champion]]", "[[Bethany Lusch]]", "[[J. Nathan Kutz]]", "[[Steven L. Brunton]]"]

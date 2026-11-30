@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, ml]
+wikis: [ml]
 source-ref: "Bakarji, Champion, Kutz, Brunton 2022, arXiv 2201.05136, eqs. 5-15"
 tags: [physics-informed, ml, optimization]
 authors: ["[[Joseph Bakarji]]", "[[Kathleen Champion]]", "[[J. Nathan Kutz]]", "[[Steven L. Brunton]]"]

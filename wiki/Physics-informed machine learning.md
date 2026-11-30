@@ -2,6 +2,7 @@
 type: concept
 area: physics-informed
 areas: [physics-informed, ml, pde]
+wikis: [ml]
 source-ref: "Karniadakis et al. 2021 review, Box 2 and §2-§5; Wiki note synthesis"
 tags: [physics-informed, ml, pde, mechanics]
 ---

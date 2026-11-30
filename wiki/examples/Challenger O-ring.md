@@ -2,6 +2,7 @@
 type: example
 area: me539
 areas: [me539]
+wikis: [classes, ml, lab]
 source-ref: "Intro SciML (ME 539)"
 tags: [sampling, mcmc, bayesian, inverse-problems, ml, vi]
 data-origin: [real]

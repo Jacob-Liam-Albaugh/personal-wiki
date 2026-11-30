@@ -2,6 +2,7 @@
 type: concept
 area: digital
 areas: [digital]
+wikis: [classes]
 source-ref: "ECE 270 lectures 09_07, 09_12, 10_03 (Wakerly ch. 3, 11)"
 tags: [digital-logic]
 ---

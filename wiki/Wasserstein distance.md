@@ -2,6 +2,7 @@
 type: definition
 area: math
 areas: [math, stochastic]
+wikis: [ml]
 source-ref: "Zhang et al. 2020 (cyclical), Thm 2; Zhang, Wilson, De Sa 2022, Thms 1-3, App. E"
 tags: [generative]
 ---

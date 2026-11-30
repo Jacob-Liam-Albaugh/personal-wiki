@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [bayesian, ml]
+wikis: [ml]
 source-ref: "Kingma, Welling 2014, ICLR (arXiv:1312.6114v10), eqs. 1-10"
 tags: [bayesian, vi, generative, ml]
 authors: ["[[Diederik P. Kingma]]", "[[Max Welling]]"]

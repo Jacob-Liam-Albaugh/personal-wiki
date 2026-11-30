@@ -1,6 +1,7 @@
 ---
 type: theorem
 area: operators
+wikis: [ml]
 source-ref: "Chen & Chen 1995, as Theorem 1 in Lu et al. 2021; Theorem 2, p. 3"
 tags: [operators]
 ---

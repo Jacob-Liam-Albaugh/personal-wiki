@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, pde, inverse-problems, uq]
+wikis: [ml]
 source-ref: "Sahli Costabal et al. 2020, Front. Phys. 8:42, eqs. 1-10, Alg. 1"
 tags: [physics-informed, pde, inverse-problems, uq, ml]
 authors: ["[[Francisco Sahli Costabal]]", "[[Yibo Yang]]", "[[Paris Perdikaris]]", "[[Daniel E. Hurtado]]", "[[Ellen Kuhl]]"]

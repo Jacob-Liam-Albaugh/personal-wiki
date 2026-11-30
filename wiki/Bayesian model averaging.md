@@ -1,6 +1,7 @@
 ---
 type: definition
 area: bayesian
+wikis: [ml]
 tags: [bayesian]
 ---
 

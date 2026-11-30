@@ -2,6 +2,7 @@
 type: method
 area: ml
 areas: [ml, bayesian]
+wikis: [ml]
 source-ref: "Kingma & Welling 2014, Alg. 1, eqs. 9-12; Kingma & Welling 2019, pp. 4-5"
 tags: [generative, vi, ml]
 ---

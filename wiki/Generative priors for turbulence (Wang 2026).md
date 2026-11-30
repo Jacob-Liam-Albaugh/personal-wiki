@@ -2,6 +2,7 @@
 type: paper
 area: ift
 areas: [ift, stochastic]
+wikis: [ml]
 source-ref: "Wang 2026, Phys. Rev. Fluids 11, 090502"
 tags: [diffusion, generative, inverse-problems, pde]
 authors: ["[[Jian-Xun Wang]]"]

@@ -2,6 +2,7 @@
 type: method
 area: me697
 areas: [me697, pde, operators]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, pinns/parametric"
 tags: [physics-informed, operators, pde, uq]
 ---

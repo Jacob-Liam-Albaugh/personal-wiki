@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, ml, mechanics]
+wikis: [ml]
 source-ref: "Cranmer, Greydanus, Hoyer, Battaglia, Spergel, Ho 2020, ICLR workshop, eqs. 2-8"
 tags: [physics-informed, mechanics, ml]
 authors: ["[[Miles Cranmer]]", "[[Sam Greydanus]]", "[[Stephan Hoyer]]", "[[Peter Battaglia]]", "[[David Spergel]]", "[[Shirley Ho]]"]

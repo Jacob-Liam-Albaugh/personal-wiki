@@ -2,6 +2,7 @@
 type: method
 area: bayesian
 areas: [bayesian, ml]
+wikis: [ml]
 source-ref: "Margossian & Blei 2024, eq. 1; Tsilifis et al. 2014, eq. 14; Kingma et al. 2015, eqs. 1-2"
 tags: [bayesian, vi]
 ---

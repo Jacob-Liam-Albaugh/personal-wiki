@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [bayesian, ml]
+wikis: [ml]
 source-ref: "Kingma, Salimans, Welling 2015, NIPS, §2.3, §3, eqs. 3-12"
 tags: [bayesian, vi, ml]
 authors: ["[[Diederik P. Kingma]]", "[[Tim Salimans]]", "[[Max Welling]]"]

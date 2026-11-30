@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Sutskever, Martens, Dahl, Hinton 2013, ICML, eq. 1-5"
 tags: [optimization, ml]
 authors: ["[[Ilya Sutskever]]", "[[James Martens]]", "[[George Dahl]]", "[[Geoffrey Hinton]]"]

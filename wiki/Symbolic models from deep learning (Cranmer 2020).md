@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Cranmer et al. 2020, NeurIPS, §2-4"
 tags: [ml, physics-informed, mechanics]
 authors: ["[[Miles Cranmer]]", "[[Alvaro Sanchez-Gonzalez]]", "[[Peter Battaglia]]", "[[Kyle Cranmer]]", "[[David Spergel]]", "[[Shirley Ho]]"]

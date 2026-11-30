@@ -2,6 +2,7 @@
 type: method
 area: bayesian
 areas: [bayesian, me697]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, inverse/sampling 01-02"
 tags: [mcmc, sampling, bayesian, inverse-problems]
 ---

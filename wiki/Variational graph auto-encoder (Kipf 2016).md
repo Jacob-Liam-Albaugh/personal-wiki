@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Kipf & Welling 2016, arXiv:1611.07308, pp. 1-2"
 tags: [ml, vi, bayesian, generative]
 authors: ["[[Thomas Kipf]]", "[[Max Welling]]"]

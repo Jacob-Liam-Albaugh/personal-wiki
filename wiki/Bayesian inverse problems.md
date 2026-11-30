@@ -1,6 +1,7 @@
 ---
 type: concept
 area: bayesian
+wikis: [ml]
 source-ref: "Tsilifis et al. 2014, eqs. 1-6; Karumuri et al. 2024, §2.1"
 tags: [bayesian, inverse-problems]
 ---

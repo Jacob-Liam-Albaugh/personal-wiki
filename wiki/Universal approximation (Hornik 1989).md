@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Hornik, Stinchcombe, White 1989, Neural Networks 2, Thms 2.1-2.5, Cors 2.1-2.7"
 tags: [ml]
 authors: ["[[Kurt Hornik]]", "[[Maxwell Stinchcombe]]", "[[Halbert White]]"]

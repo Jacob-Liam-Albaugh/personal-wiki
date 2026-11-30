@@ -2,6 +2,7 @@
 type: definition
 area: physics-informed
 areas: [physics-informed, inverse-problems]
+wikis: [ml]
 source-ref: "Kissas et al. 2020, eq. 19, p. 11; §2.8"
 tags: [physics-informed, pde, inverse-problems]
 ---

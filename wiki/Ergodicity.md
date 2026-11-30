@@ -2,6 +2,7 @@
 type: definition
 area: stochastic
 areas: [stochastic, ift]
+wikis: [ml]
 source-ref: "Eastman, Introduction to Statistical Mechanics, ch. 2, 6, 8"
 tags: [mechanics, sampling, mcmc]
 ---

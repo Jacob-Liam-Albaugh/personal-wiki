@@ -2,6 +2,7 @@
 type: method
 area: bayesian
 areas: [bayesian, stochastic, me697]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, sinverse/cali/04_pmcmc_example.ipynb (03_pmcmc_theory.md is headings only)"
 tags: [mcmc, inverse-problems, bayesian, sampling]
 ---

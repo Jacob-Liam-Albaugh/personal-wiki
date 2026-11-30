@@ -2,6 +2,7 @@
 type: concept
 area: bayesian
 areas: [bayesian, ml]
+wikis: [ml]
 source-ref: "Fortuin 2022; Xu et al. 2022; Zhu & Zabaras 2018, §3; Kingma et al. 2015"
 tags: [bayesian, ml]
 ---

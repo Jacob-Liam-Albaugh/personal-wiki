@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Krizhevsky, Sutskever, Hinton 2012 (CACM 2017 reprint), §4-7, Figs. 1-2, Tables 1-2"
 tags: [ml, optimization]
 authors: ["[[Alex Krizhevsky]]", "[[Ilya Sutskever]]", "[[Geoffrey Hinton]]"]

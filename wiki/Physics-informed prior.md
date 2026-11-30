@@ -2,6 +2,7 @@
 type: definition
 area: ift
 areas: [ift, physics-informed]
+wikis: [ml]
 tags: [ift, physics-informed, bayesian]
 source-ref: "Alberts & Bilionis 2023, eqs. 12-15, 20-21, pp. 6-10"
 ---

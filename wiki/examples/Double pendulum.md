@@ -2,6 +2,7 @@
 type: example
 area: me697
 areas: [me697, me539]
+wikis: [classes, ml, lab]
 source-ref: "Planned example; not from an ingested source"
 tags: [mechanics, physics-informed]
 status: lead

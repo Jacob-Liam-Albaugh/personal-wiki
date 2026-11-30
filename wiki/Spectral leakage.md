@@ -1,6 +1,7 @@
 ---
 type: concept
 area: dsp
+wikis: [classes, ml]
 source-ref: "ECE 438 Topic DSP.3.C, pp. 4-10, and Python examples"
 tags: [signals]
 ---

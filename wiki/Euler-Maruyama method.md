@@ -2,6 +2,7 @@
 type: method
 area: stochastic
 areas: [stochastic, me697]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, sinverse/sodes (03, 04) and sinverse/fs (02_filter)"
 tags: [sampling, uq, mcmc]
 ---

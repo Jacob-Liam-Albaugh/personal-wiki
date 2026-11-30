@@ -2,6 +2,7 @@
 type: method
 area: operators
 areas: [operators, ml]
+wikis: [ml]
 source-ref: "Cao, Goswami, Karniadakis 2023, eqs. 8-18, pp. 5-6"
 tags: [operators, ml]
 ---

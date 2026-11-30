@@ -2,6 +2,7 @@
 type: concept
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Vaswani 2017, §3"
 tags: [ml, generative]
 ---

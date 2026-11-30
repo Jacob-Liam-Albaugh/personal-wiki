@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [bayesian, ml]
+wikis: [ml]
 source-ref: "Kingma, Welling 2019, Found. Trends Mach. Learn. 12(4), ch. 1 and appendix A"
 tags: [bayesian, vi, generative, ml]
 authors: ["[[Diederik P. Kingma]]", "[[Max Welling]]"]

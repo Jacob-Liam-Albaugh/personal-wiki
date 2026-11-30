@@ -1,6 +1,7 @@
 ---
 type: theorem
 area: dsl
+wikis: [ml]
 source-ref: "Bilionis 2026, Prop. 3.1"
 tags: [category-theory]
 ---

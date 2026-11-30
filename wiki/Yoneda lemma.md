@@ -1,6 +1,7 @@
 ---
 type: theorem
 area: dsl
+wikis: [ml]
 source-ref: "Niu-Spivak 2024, Lemma 1.10"
 tags: [category-theory]
 ---

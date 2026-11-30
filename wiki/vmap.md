@@ -2,6 +2,7 @@
 type: definition
 area: me697
 areas: [me697, ml]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, ml-software/functional_programming/03_vectorization; types_and_models/03_haskell"
 tags: [software]
 ---

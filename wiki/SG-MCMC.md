@@ -2,6 +2,7 @@
 type: concept
 area: stochastic
 areas: [stochastic, bayesian]
+wikis: [ml]
 tags: [sampling, mcmc, bayesian]
 ---
 

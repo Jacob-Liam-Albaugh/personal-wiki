@@ -2,6 +2,7 @@
 type: definition
 area: gp
 areas: [gp, bayesian, ml]
+wikis: [ml]
 source-ref: "Matthews et al. 2018, eqs. 1-9, 15, Thm 4; Jacot et al. 2018, Prop. 1; Fortuin 2022, eqs. 8-9"
 tags: [gp, bayesian, ml]
 ---

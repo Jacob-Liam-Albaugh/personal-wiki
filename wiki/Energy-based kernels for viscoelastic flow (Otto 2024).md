@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, ml]
+wikis: [ml]
 source-ref: "Otto, Oishi, Amaral, Brunton, Kutz, SSRN 4820054 preprint, Thms. 1-3, Prop. 1"
 tags: [physics-informed, ml, mechanics, pde]
 authors: ["[[Samuel E. Otto]]", "[[Cassio M. Oishi]]", "[[Fabio Amaral]]", "[[Steven L. Brunton]]", "[[J. Nathan Kutz]]"]

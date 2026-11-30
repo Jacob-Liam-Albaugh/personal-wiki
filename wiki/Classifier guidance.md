@@ -2,6 +2,7 @@
 type: method
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Ho, Salimans 2022, §3.1, pp. 3-4 (describing Dhariwal and Nichol 2021)"
 tags: [diffusion, generative, ml]
 ---

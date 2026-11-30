@@ -2,6 +2,7 @@
 type: method
 area: ml
 areas: [ml, physics-informed, pde]
+wikis: [ml]
 source-ref: "Gallon 2026, Sec. 3.4, Lemma 3.2, App. A"
 tags: [diffusion, generative, pde, operators]
 ---

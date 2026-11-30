@@ -2,6 +2,7 @@
 type: concept
 area: stochastic
 areas: [stochastic, me697]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, sinverse/intro and sinverse/sodes"
 tags: [sampling, uq, inverse-problems, pde]
 ---

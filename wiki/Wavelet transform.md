@@ -2,6 +2,7 @@
 type: concept
 area: math
 areas: [math, ml]
+wikis: [ml]
 source-ref: "Strang 1993, §1-5"
 tags: [signals]
 ---

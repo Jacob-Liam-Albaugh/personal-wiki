@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Kingma, Ba 2015, ICLR, Algorithm 1"
 tags: [optimization, ml]
 authors: ["[[Diederik P. Kingma]]", "[[Jimmy Lei Ba]]"]

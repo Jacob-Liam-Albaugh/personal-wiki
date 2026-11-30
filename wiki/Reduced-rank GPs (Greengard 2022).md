@@ -2,6 +2,7 @@
 type: paper
 area: gp
 areas: [gp, stochastic]
+wikis: [ml]
 source-ref: "Greengard, O'Neil 2022, arXiv:2108.05924v2, Alg. 1-4, eqs. 1.10, 4.7-4.18"
 tags: [gp, bayesian, mcmc]
 authors: ["[[Philip Greengard]]", "[[Michael O'Neil]]"]

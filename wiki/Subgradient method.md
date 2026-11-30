@@ -2,6 +2,7 @@
 type: method
 area: math
 areas: [math, optimization]
+wikis: [ml]
 source-ref: "Basu 2018 ch. 4, Def 4.9, Cors 4.12-4.13, Remark 4.14 (pp. 69-72)"
 tags: [optimization]
 ---

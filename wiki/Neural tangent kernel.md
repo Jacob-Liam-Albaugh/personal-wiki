@@ -2,6 +2,7 @@
 type: concept
 area: physics-informed
 areas: [physics-informed, ml, optimization]
+wikis: [ml]
 source-ref: "Wang, Yu, Perdikaris (arXiv:2007.14527), §2-§5; Jacot et al. via that paper"
 tags: [ml, optimization, physics-informed, gp]
 ---

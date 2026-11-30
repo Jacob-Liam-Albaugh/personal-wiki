@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, math]
+wikis: [ml]
 source-ref: "Prakash et al. 2024, arXiv:2402.10132, Thm 2.5-2.12"
 tags: [uq, gp]
 authors: ["[[Anupam Prakash]]", "[[Yue Sun]]", "[[Shouvanik Chakrabarti]]", "[[Charlie Che]]"]

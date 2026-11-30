@@ -1,6 +1,7 @@
 ---
 type: definition
 area: stochastic
+wikis: [ml]
 source-ref: "Zhang, Wilson, De Sa 2022, eq. 1, App. B eq. 6; Welling & Teh 2011, eq. 3"
 tags: [sampling, mcmc]
 ---

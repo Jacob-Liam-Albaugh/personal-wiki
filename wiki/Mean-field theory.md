@@ -2,6 +2,7 @@
 type: method
 area: ift
 areas: [ift, bayesian]
+wikis: [ml]
 source-ref: "Eastman, Introduction to Statistical Mechanics, ch. 6 (phasetransitions.rst)"
 tags: [ift, mechanics, bayesian]
 ---

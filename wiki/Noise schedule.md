@@ -2,6 +2,7 @@
 type: concept
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Ho et al. 2020, p. 5, App. B; Song et al. 2021, eqs. 9-12; Nakkiran et al. 2025, eqs. 1.12, 5.1, p. 19; Ho, Salimans 2022, eq. 1"
 tags: [diffusion, generative]
 ---

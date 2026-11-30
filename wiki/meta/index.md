@@ -2,6 +2,8 @@
 
 Every wiki page, by primary area. Papers first, then the other page types. Inventory of source files: [[sources]]. Reading group: [[reading-group]]. History: [[log]]. Papers cited by several sources but not yet in the wiki: [[wanted-papers]]. Software cited by sources: [[software]]. Author pages live in `authors/` (one per person, linked from each paper's `authors` property).
 
+Sub-wikis, which overlap: [[Classes wiki.base|Classes]] (ECE and Bilionis courses), [[ML wiki.base|ML]], [[Lab wiki.base|Bilionis lab]]. Each page's `wikis` property says which it is in; this index covers them all.
+
 ## Poly / DSL
 
 | Page | Type | Title |

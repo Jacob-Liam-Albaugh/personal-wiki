@@ -2,6 +2,7 @@
 type: definition
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Krizhevsky et al. 2012, §4.1, Fig. 1"
 tags: [ml, optimization]
 ---

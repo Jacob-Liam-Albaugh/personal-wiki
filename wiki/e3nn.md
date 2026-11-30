@@ -2,6 +2,7 @@
 type: concept
 area: symmetry
 areas: [symmetry, ml]
+wikis: [ml]
 source-ref: "Geiger & Smidt 2022, §4-7"
 tags: [symmetry, ml, software]
 ---

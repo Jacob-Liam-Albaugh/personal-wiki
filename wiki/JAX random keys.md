@@ -2,6 +2,7 @@
 type: concept
 area: me697
 areas: [me697, ml]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, ml-software/functional_programming/04_random"
 tags: [software, sampling]
 ---

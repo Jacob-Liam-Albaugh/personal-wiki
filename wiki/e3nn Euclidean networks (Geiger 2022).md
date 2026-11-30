@@ -2,6 +2,7 @@
 type: paper
 area: symmetry
 areas: [symmetry, ml]
+wikis: [ml]
 source-ref: "Geiger & Smidt 2022, arXiv:2207.09453, §4-8"
 tags: [symmetry, ml, software]
 authors: ["[[Mario Geiger]]", "[[Tess Smidt]]"]

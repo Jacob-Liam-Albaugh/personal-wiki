@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, math]
+wikis: [ml]
 source-ref: "Deheuvels 2006, IMS Lecture Notes 51, Thm 1.1, 1.3"
 tags: [uq, gp]
 authors: ["[[Paul Deheuvels]]"]

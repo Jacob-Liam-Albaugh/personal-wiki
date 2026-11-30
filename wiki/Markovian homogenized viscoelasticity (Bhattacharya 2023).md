@@ -2,6 +2,7 @@
 type: paper
 area: operators
 areas: [operators, physics-informed]
+wikis: [ml]
 source-ref: "Bhattacharya, Liu, Stuart, Trautner 2023, Multiscale Model. Simul. 21(2), 641-679"
 tags: [operators, mechanics, ml]
 authors: ["[[Kaushik Bhattacharya]]", "[[Burigede Liu]]", "[[Andrew M. Stuart]]", "[[Margaret Trautner]]"]

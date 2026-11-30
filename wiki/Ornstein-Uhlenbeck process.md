@@ -2,6 +2,7 @@
 type: definition
 area: stochastic
 areas: [stochastic, me697]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, sinverse/sodes/04_ornstein_uhlenbeck.ipynb"
 tags: [sampling, uq, inverse-problems]
 ---

@@ -2,6 +2,7 @@
 type: concept
 area: ift
 areas: [ift, bayesian]
+wikis: [ml]
 source-ref: "Alberts 2024 dissertation, Secs. 2.1.3, 2.2.1-2.2.2, pp. 20-33, 121"
 tags: [ift, bayesian, inverse-problems]
 ---

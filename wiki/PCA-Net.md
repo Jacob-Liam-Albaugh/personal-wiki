@@ -1,6 +1,7 @@
 ---
 type: method
 area: operators
+wikis: [ml]
 source-ref: "Kovachki, Lanthaler, Stuart 2024, §3.1, p. 7; Thm 4.4, p. 14"
 tags: [operators, ml]
 ---

@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, pde, inverse-problems]
+wikis: [ml]
 source-ref: "Raissi, Yazdani, Karniadakis 2020, Science 367, eq. 1, pp. 2-3"
 tags: [physics-informed, pde, inverse-problems, ml]
 authors: ["[[Maziar Raissi]]", "[[Alireza Yazdani]]", "[[George Em Karniadakis]]"]

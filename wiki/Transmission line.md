@@ -1,6 +1,7 @@
 ---
 type: concept
 area: em
+wikis: [classes]
 source-ref: "ECE 311 slides, lect_38, lect_39, lect_41, lect_42, lect_44"
 tags: [electromagnetics, pde, signals]
 ---

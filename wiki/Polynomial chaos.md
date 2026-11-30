@@ -2,6 +2,7 @@
 type: method
 area: me697
 areas: [me697, uq]
+wikis: [classes, ml, lab]
 tags: [uq, pde, ml]
 ---
 

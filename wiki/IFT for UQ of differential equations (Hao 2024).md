@@ -2,6 +2,7 @@
 type: paper
 area: ift
 areas: [ift, bayesian, inverse-problems, physics-informed, sampling]
+wikis: [ml]
 source-ref: "Hao 2024, PhD dissertation, Purdue University"
 tags: [ift, vi, sampling, mcmc, bayesian, inverse-problems, physics-informed, uq, gp]
 authors: ["[[Kairui Hao]]"]

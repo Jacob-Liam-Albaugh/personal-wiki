@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Zhang & Chen 2022, eqs. 1-19, Thms. 1-4, Algs. 1-2, Tables 1-3, App. G"
 tags: [sampling, diffusion, generative]
 authors: ["[[Qinsheng Zhang]]", "[[Yongxin Chen]]"]

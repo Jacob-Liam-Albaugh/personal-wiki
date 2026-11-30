@@ -2,6 +2,7 @@
 type: method
 area: ml
 areas: [me697, ml, stochastic]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, ml-software/optimization/05_sgd"
 tags: [optimization, ml]
 ---

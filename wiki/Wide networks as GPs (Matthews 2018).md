@@ -2,6 +2,7 @@
 type: paper
 area: gp
 areas: [gp, bayesian, ml]
+wikis: [ml]
 source-ref: "Matthews, Rowland, Hron, Turner, Ghahramani 2018, arXiv:1804.11271v2, eqs. 1-9, Lemma 2, Thm 4, Cor. 5"
 tags: [gp, bayesian, ml]
 authors: ["[[Alexander G. de G. Matthews]]", "[[Mark Rowland]]", "[[Jiri Hron]]", "[[Richard E. Turner]]", "[[Zoubin Ghahramani]]"]

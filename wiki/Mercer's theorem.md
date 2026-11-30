@@ -2,6 +2,7 @@
 type: theorem
 area: math
 areas: [math, stochastic]
+wikis: [ml]
 source-ref: "Alexanderian 2015, Thm 3.1; Li, Thm 1.5"
 tags: [gp, uq]
 ---

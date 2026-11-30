@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, pde, uq]
+wikis: [ml]
 source-ref: "Karniadakis, Kevrekidis, Lu, Perdikaris, Wang, Yang 2021, Nature Reviews Physics 3:422-440 [unverified pages]"
 tags: [physics-informed, pde, ml, uq]
 authors: ["[[George Em Karniadakis]]", "[[Ioannis G. Kevrekidis]]", "[[Lu Lu]]", "[[Paris Perdikaris]]", "[[Sifan Wang]]", "[[Liu Yang]]"]

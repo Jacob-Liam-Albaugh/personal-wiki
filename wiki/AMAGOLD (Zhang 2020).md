@@ -2,6 +2,7 @@
 type: paper
 area: ift
 areas: [ift, bayesian, stochastic]
+wikis: [ml]
 source-ref: "Zhang, Cooper, De Sa 2020, AISTATS, Alg. 2, eq. 6, Thm. 1-2"
 tags: [sampling, mcmc, bayesian]
 authors: ["[[Ruqi Zhang]]", "[[A. Feder Cooper]]", "[[Christopher De Sa]]"]

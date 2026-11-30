@@ -1,6 +1,7 @@
 ---
 type: theorem
 area: operators
+wikis: [ml]
 source-ref: "Kovachki, Lanthaler, Stuart 2024, §5.2, pp. 21-27; Prop. 5.4"
 tags: [operators, ml]
 ---

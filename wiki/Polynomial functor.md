@@ -1,6 +1,7 @@
 ---
 type: definition
 area: dsl
+wikis: [ml]
 source-ref: "Bilionis 2026, Def. 2.1; Spivak-Niu (cited)"
 tags: [category-theory]
 ---

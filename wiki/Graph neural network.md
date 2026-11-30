@@ -2,6 +2,7 @@
 type: concept
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Kipf & Welling 2016; Cranmer et al. 2020; Zaheer et al. 2017"
 tags: [ml, symmetry]
 ---

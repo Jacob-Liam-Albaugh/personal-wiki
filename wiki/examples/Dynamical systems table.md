@@ -2,6 +2,7 @@
 type: overview
 area: me697
 areas: [me697, me539]
+wikis: [classes, ml, lab]
 source-ref: "Examples catalogue (ASML and Intro SciML books, lab papers)"
 tags: [uq, inverse-problems, sampling]
 ---

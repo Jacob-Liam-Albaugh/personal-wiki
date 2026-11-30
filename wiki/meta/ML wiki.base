@@ -1,0 +1,14 @@
+filters:
+  and:
+    - note.wikis.contains("ml")
+views:
+  - type: table
+    name: "ML wiki"
+    groupBy:
+      property: note.area
+      direction: ASC
+    order:
+      - file.name
+      - note.type
+      - note.area
+      - note.wikis

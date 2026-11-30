@@ -2,6 +2,7 @@
 type: paper
 area: ift
 areas: [ift, inverse-problems, physics-informed]
+wikis: [ml, lab]
 source-ref: "Alberts & Bilionis 2025, arXiv 2401.14224v3 [math-ph]"
 tags: [ift, bayesian, inverse-problems, physics-informed, gp, pde, uq]
 year: 2025

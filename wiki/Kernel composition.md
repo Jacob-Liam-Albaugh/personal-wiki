@@ -2,6 +2,7 @@
 type: concept
 area: gp
 areas: [gp, ml]
+wikis: [ml]
 source-ref: "Duvenaud 2014 ch. 2 (§2.3-2.8), ch. 3, ch. 6"
 tags: [gp, ml]
 ---

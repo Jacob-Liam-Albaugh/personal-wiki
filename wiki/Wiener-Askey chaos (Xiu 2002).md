@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, math]
+wikis: [ml]
 source-ref: "Xiu & Karniadakis 2002, SIAM J. Sci. Comput. 24(2), 619-644"
 tags: [uq, pde]
 authors: ["[[Dongbin Xiu]]", "[[George Em Karniadakis]]"]

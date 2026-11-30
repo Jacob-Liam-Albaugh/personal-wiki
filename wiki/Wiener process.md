@@ -2,6 +2,7 @@
 type: definition
 area: stochastic
 areas: [stochastic, math]
+wikis: [ml]
 source-ref: "Li, Lecture 12; Deheuvels 2006"
 tags: [uq, gp]
 ---

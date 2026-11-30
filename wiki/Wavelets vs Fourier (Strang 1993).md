@@ -2,6 +2,7 @@
 type: paper
 area: math
 areas: [math, stochastic]
+wikis: [ml]
 source-ref: "Strang, Bull. AMS 28(2):288-305, 1993, arXiv:math/9304214"
 tags: [signals]
 authors: ["[[Gilbert Strang]]"]

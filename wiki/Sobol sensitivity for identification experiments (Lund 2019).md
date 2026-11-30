@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [bayesian, stochastic]
+wikis: [ml, lab]
 source-ref: "Lund, Dyke, Song, Bilionis 2019, Nonlinear Dyn. 98:375-394, secs. 2-6, Tables 3-4"
 tags: [bayesian, inverse-problems, uq, signals]
 authors: ["[[Alana Lund]]", "[[Shirley J. Dyke]]", "[[Wei Song]]", "[[Ilias Bilionis]]"]

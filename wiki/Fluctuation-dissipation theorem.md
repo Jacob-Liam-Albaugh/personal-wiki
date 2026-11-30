@@ -2,6 +2,7 @@
 type: theorem
 area: stochastic
 areas: [stochastic, ift]
+wikis: [ml]
 source-ref: "Eastman, Introduction to Statistical Mechanics, ch. 7 (friction.rst)"
 tags: [sampling, mechanics, ift]
 ---

@@ -2,6 +2,7 @@
 type: theorem
 area: bayesian
 areas: [bayesian, ift]
+wikis: [ml]
 source-ref: "Enßlin, IT & IFT, ch. 1, §1.3-1.5 (sketch after Cox 1946, Jaynes, Caticha)"
 tags: [bayesian, ift]
 ---

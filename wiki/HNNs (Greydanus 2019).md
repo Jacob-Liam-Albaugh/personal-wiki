@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, ml, mechanics]
+wikis: [ml]
 source-ref: "Greydanus, Dzamba, Yosinski 2019, NeurIPS, eqs. 1-3, Table 1"
 tags: [physics-informed, mechanics, ml]
 authors: ["[[Sam Greydanus]]", "[[Misko Dzamba]]", "[[Jason Yosinski]]"]

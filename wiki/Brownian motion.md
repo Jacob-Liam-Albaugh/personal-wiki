@@ -2,6 +2,7 @@
 type: concept
 area: stochastic
 areas: [stochastic, math]
+wikis: [ml]
 source-ref: "Einstein 1905, §3-5; Li, Lecture 12"
 tags: [uq, sampling]
 ---

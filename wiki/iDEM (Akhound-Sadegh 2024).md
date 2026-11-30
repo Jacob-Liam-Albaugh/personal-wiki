@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Akhound-Sadegh et al. 2024, eqs. 1-10, Props. 1-2, Alg. 1, Tables 1-3, pp. 1-9"
 tags: [sampling, diffusion, generative]
 authors: ["[[Tara Akhound-Sadegh]]", "[[Jarrid Rector-Brooks]]", "[[Avishek Joey Bose]]", "[[Sarthak Mittal]]", "[[Pablo Lemos]]", "[[Cheng-Hao Liu]]", "[[Marcin Sendera]]", "[[Siamak Ravanbakhsh]]", "[[Gauthier Gidel]]", "[[Yoshua Bengio]]", "[[Nikolay Malkin]]", "[[Alexander Tong]]"]

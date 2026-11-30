@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, pde, inverse-problems]
+wikis: [ml]
 source-ref: "Kissas et al. 2020, CMAME 358:112623, eqs. 1-20"
 tags: [physics-informed, pde, inverse-problems, ml]
 authors: ["[[Georgios Kissas]]", "[[Yibo Yang]]", "[[Eileen Hwuang]]", "[[Walter R. Witschey]]", "[[John A. Detre]]", "[[Paris Perdikaris]]"]

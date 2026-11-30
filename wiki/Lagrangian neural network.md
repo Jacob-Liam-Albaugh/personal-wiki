@@ -2,6 +2,7 @@
 type: method
 area: physics-informed
 areas: [physics-informed, ml, mechanics]
+wikis: [ml]
 source-ref: "Cranmer et al. 2020, eqs. 3-6"
 tags: [physics-informed, mechanics, ml]
 ---

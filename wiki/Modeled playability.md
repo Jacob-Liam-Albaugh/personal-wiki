@@ -1,6 +1,7 @@
 ---
 type: definition
 area: dsl
+wikis: [ml]
 source-ref: "Bilionis 2026, Def. 4.4, Ex. 4.5"
 tags: [category-theory]
 ---

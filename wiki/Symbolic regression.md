@@ -2,6 +2,7 @@
 type: concept
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Cranmer 2023, §1; Cranmer et al. 2020, §1-2"
 tags: [ml, optimization, physics-informed]
 ---

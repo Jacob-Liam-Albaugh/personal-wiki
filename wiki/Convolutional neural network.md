@@ -2,6 +2,7 @@
 type: concept
 area: ml
 areas: [ml, symmetry]
+wikis: [ml]
 source-ref: "Krizhevsky et al. 2012, §2, §4-5; Ronneberger et al. 2015, §1-3"
 tags: [ml]
 ---

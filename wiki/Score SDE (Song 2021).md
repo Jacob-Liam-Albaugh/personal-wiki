@@ -2,6 +2,7 @@
 type: paper
 area: stochastic
 areas: [stochastic, ml]
+wikis: [ml]
 source-ref: "Song, Sohl-Dickstein, Kingma, Kumar, Ermon, Poole 2021, ICLR, eqs. 5-7, 11-13, 29; Alg. 1-5"
 tags: [diffusion, generative, sampling]
 authors: ["[[Yang Song]]", "[[Jascha Sohl-Dickstein]]", "[[Diederik P. Kingma]]", "[[Abhishek Kumar]]", "[[Stefano Ermon]]", "[[Ben Poole]]"]

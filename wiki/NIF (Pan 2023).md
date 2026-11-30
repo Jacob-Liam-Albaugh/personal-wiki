@@ -2,6 +2,7 @@
 type: paper
 area: physics-informed
 areas: [physics-informed, operators, ml]
+wikis: [ml]
 source-ref: "Pan, Brunton, Kutz 2023, JMLR 24, eqs. 1-8"
 tags: [physics-informed, operators, ml, pde]
 authors: ["[[Shaowu Pan]]", "[[Steven L. Brunton]]", "[[J. Nathan Kutz]]"]

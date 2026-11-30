@@ -2,6 +2,7 @@
 type: paper
 area: bayesian
 areas: [bayesian, gp, ml]
+wikis: [ml]
 source-ref: "Fortuin 2022 (arXiv:2105.06868v3), eqs. 8-11, 24, 30-34, 36"
 tags: [bayesian, ml]
 authors: ["[[Vincent Fortuin]]"]

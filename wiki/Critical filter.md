@@ -2,6 +2,7 @@
 type: method
 area: ift
 areas: [ift, bayesian, signals]
+wikis: [ml]
 source-ref: "Enßlin, IT & IFT, ch. 13, pp. 143-148; Enßlin & Frommert 2011, Enßlin & Weig 2010 (cited by the book)"
 tags: [ift, bayesian, inverse-problems, signals]
 ---

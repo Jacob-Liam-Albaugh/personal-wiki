@@ -2,6 +2,7 @@
 type: method
 area: ift
 areas: [ift, bayesian, math]
+wikis: [ml]
 source-ref: "Enßlin, IT & IFT, §16.1-16.2, pp. 173-175"
 tags: [ift, bayesian, inverse-problems]
 ---

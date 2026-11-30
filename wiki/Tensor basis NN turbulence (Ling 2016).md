@@ -2,6 +2,7 @@
 type: paper
 area: symmetry
 areas: [symmetry, ml]
+wikis: [ml]
 source-ref: "Ling, Kurzawski, Templeton, J. Fluid Mech. 807:155-166, 2016"
 tags: [ml, symmetry, pde]
 authors: ["[[Julia Ling]]", "[[Andrew Kurzawski]]", "[[Jeremy Templeton]]"]

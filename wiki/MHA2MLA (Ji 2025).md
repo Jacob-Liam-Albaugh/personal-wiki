@@ -2,6 +2,7 @@
 type: paper
 area: ml
 areas: [ml, math]
+wikis: [ml]
 source-ref: "Ji et al., arXiv:2502.14837v1 (20 Feb 2025)"
 tags: [ml]
 authors: ["[[Tao Ji]]", "[[Bin Guo]]", "[[Yuanbin Wu]]", "[[Qipeng Guo]]", "[[Lixing Shen]]", "[[Zhan Chen]]", "[[Xipeng Qiu]]", "[[Qi Zhang]]", "[[Tao Gui]]"]

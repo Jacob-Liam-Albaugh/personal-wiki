@@ -2,6 +2,7 @@
 type: method
 area: operators
 areas: [operators, ml]
+wikis: [ml]
 source-ref: "Li et al. 2021, eqs. 2, 4-5, Def. 3, p. 5"
 tags: [operators, ml]
 ---

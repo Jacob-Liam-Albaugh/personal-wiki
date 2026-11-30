@@ -2,6 +2,7 @@
 type: paper
 area: operators
 areas: [operators, ml, math]
+wikis: [ml]
 source-ref: "Kovachki, Lanthaler, Stuart 2024, arXiv:2402.15715v1, §3-5"
 tags: [operators, ml]
 authors: ["[[Nikola B. Kovachki]]", "[[Samuel Lanthaler]]", "[[Andrew M. Stuart]]"]

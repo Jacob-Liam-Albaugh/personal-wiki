@@ -2,6 +2,7 @@
 type: method
 area: ml
 areas: [ml]
+wikis: [ml]
 source-ref: "Zaheer et al. 2017, §2-3"
 tags: [ml, symmetry]
 ---

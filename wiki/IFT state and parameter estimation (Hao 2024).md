@@ -2,6 +2,7 @@
 type: paper
 area: ift
 areas: [ift, bayesian, inverse-problems, physics-informed]
+wikis: [ml, lab]
 source-ref: "Hao, Bilionis 2024, J. Comput. Phys. 512, 113139"
 tags: [ift, vi, bayesian, inverse-problems, physics-informed, uq]
 authors: ["[[Kairui Hao]]", "[[Ilias Bilionis]]"]

@@ -2,6 +2,7 @@
 type: method
 area: bayesian
 areas: [bayesian, me697]
+wikis: [classes, ml, lab]
 source-ref: "ME 697 book, inverse/basics 04-05"
 tags: [bayesian, inverse-problems, uq, optimization]
 ---
