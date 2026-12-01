@@ -34,6 +34,7 @@ tags: [physics-informed, ml, pde]
 - [[PISD (Gallon 2026)]]: the PINN residual used as guidance during diffusion sampling rather than as a training loss.
 - [[SMURF (Hans 2026)]]: contrast; coordinate-network fields fitted to 4D flow MRI by a measurement likelihood with no PDE loss; conservation residuals checked, not enforced.
 - [[Learning functional priors and posteriors (Meng 2022)]]: PINN-encoded GAN generator as a functional prior (eq. 7, p. 5; §3.2).
+- [[FokasNets (Georgiou 2026)]]: boundary values completed from the Fokas Global Relation and imposed by a lift; loss keeps only PDE and Neumann residuals (eqs. 19, 25).
 
 ## Forward problem (book, pinns/basics)
 PINNs encode the physics through a regularization term added to the loss (source: pinns/intro.md). The book's toy problem is a steady heat equation with zero Dirichlet data.
@@ -107,3 +108,4 @@ $$
 - [[SIREN]] (smooth derivatives for PDE losses, Sitzmann 2020 §4), [[Spectral bias]], [[Fourier features]].
 - [[Poisson and Laplace equations]], [[Maxwell's equations]]: classical PDEs of electrostatics and electromagnetics that PINNs can solve (source: courses/ECE 311/Lectures Slides/lect_12.pdf).
 - [[IFT state and parameter estimation (Hao 2024)]]
+- [[FokasNets (Georgiou 2026)]]

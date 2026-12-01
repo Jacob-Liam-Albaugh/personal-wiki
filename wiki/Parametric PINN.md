@@ -66,3 +66,4 @@ Sample $(x,\xi)$ jointly and minimize with [[Adam]] using unbiased gradient esti
 
 ## Related pages
 - [[PINN]] · [[Neural operator]] · [[Surrogate model]] · [[Physics-informed machine learning]]
+- [[FokasNets (Georgiou 2026)]]

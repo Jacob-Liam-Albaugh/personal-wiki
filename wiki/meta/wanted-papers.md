@@ -27,4 +27,4 @@ Link is the publisher DOI where Crossref finds a confident title match, else arX
 | 4 | 2009 |  15  Torsten A Enßlin, Mona Frommert, and Francisco S Kitaura. “Information field theory for cosmological perturbation reconstruction and nonlinear signal analysis”. In: Physical Review D—Particles, F | [DOI](https://doi.org/10.1103/physrevd.80.105005) | [[IFT thermal conductivity (Alberts 2026)]], [[MAP uniqueness in IFT (Alberts 2025)]], [[Neural information field filter (Hao 2025)]], [[PIFT (Alberts 2023)]] |
 | 4 | 2019 |  55  Yang Song and Stefano Ermon. Generative modeling by estimating gradients of the data distribution. In Advances in Neural Information Processing Systems, pages 11895–11907, 2019. | [Scholar](https://scholar.google.com/scholar?q=%5B55%5D+Yang+Song+and+Stefano+Ermon.+Generative+modeling+by+estimating+gradients+of+the+data+distribution.+In+Advances+in+Neural+Information+Processing+Systems%2C+pages+11895%E2%80%9311907%2C+2019.) | [[DDPM (Ho 2020)]], [[EDM2 (Karras 2024)]], [[Min-SNR weighting (Hang 2023)]], [[NCSNv2 (Song 2020)]] |
 
-**Last updated**: 2026-11-30
+**Last updated**: 2026-12-01

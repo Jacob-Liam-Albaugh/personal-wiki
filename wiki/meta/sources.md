@@ -169,6 +169,7 @@ Regenerate the file list when files are added; keep the status column in sync on
 | `Chen, Rubanova, Bettencourt, Duvenaud - Neural ODEs.pdf` | 18 | ingested → [[Neural ODEs (Chen 2018)]] |  |
 | `Costabal et al - Physics-Informed Neural Networks for Cardiac Activation Mapping.pdf` | 12 | ingested → [[Cardiac activation PINN (Sahli Costabal 2020)]] |  |
 | `Cranmer, Greydanus, Ho - LNNs.pdf` | 9 | ingested → [[LNNs (Cranmer 2020)]] |  |
+| `Georgiou et al - FokasNets.pdf` | 58 | ingested → [[FokasNets (Georgiou 2026)]] | note; added 2026-12-01 |
 | `Greydanus, Dzamba, Yosinski - HNNs.pdf` | 16 | ingested → [[HNNs (Greydanus 2019)]] |  |
 | `Hans, Singh, Loke, Vlachos, Bilionis - Patient-specific unsupervised neural reconstruction of cardiac blood flow from 4D flow MRI.pdf` | 13 | ingested → [[SMURF (Hans 2026)]] |  |
 | `Karniadakis, Lu, Kevrekidis, Perdikaris - Physics-Informed Machine Learning.pdf` | 20 | ingested → [[Physics-informed ML review (Karniadakis 2021)]] |  |
@@ -472,4 +473,4 @@ Cited by URL and commit; no local copy, because `text_books/` is read only.
 
 ## Totals
 
-alias: 8, ingested: 231, reference: 38
+alias: 8, ingested: 232, reference: 38

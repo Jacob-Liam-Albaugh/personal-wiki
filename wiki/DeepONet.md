@@ -51,6 +51,7 @@ For Lipschitz or $C^r$ operators, a ReLU DeepONet needs size $\ge\exp(c\,\vareps
 - [[Physics-informed ML review (Karniadakis 2021)]] — PINN-trained DeepONet for real-time prediction (p. 7-8).
 - Assigned reading and JAX tutorial link in [[Operator learning]] (source: `hup/op/01_reading.md`, `02_deeponet.ipynb`). The notebook is a stub.
 - [[Learning functional priors and posteriors (Meng 2022)]]: pretrained DeepONet maps GAN samples of $f$ to $u$ (eqs. 8-9, p. 6).
+- [[FokasNets (Georgiou 2026)]]: FONet, a lifted DeepONet whose missing boundary-trace coefficients are solved per datum from the Global Relation (eqs. 27, 94-95).
 
 **Examples**: [[Antiderivative operator (DeepONet)]] · [[Parametric Poisson]] (see [[Examples catalogue]])
 **Sources**: `26.10.22 - DeepONets.pdf`, `papers/Operators/Li, Kovachki, Stuart, Anandkumar - Neural Operators.pdf`, `papers/Operators/Stuart - Operator Leraning - Algorithms and Analysis.pdf`.
@@ -60,3 +61,4 @@ For Lipschitz or $C^r$ operators, a ReLU DeepONet needs size $\ge\exp(c\,\vareps
 
 ## Related pages
 - [[Universal approximation for operators]] · [[Operator learning]] · [[Karhunen-Loève expansion]]
+- [[FokasNets (Georgiou 2026)]]

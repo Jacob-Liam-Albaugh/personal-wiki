@@ -292,3 +292,11 @@
 - Published Nat. Commun. 17:5749 (2026). The Supplementary (proofs, baselines) is not in the PDF.
 - Back-links on Diffusion models, Flow matching, Neural operator, Burgers equation, Diffusion posterior sampling, PISD (Gallon 2026), Generative priors for turbulence (Wang 2026) and Flow matching tutorial (Chen 2024). PISD's plain-text "FunDiff (Wang 2025)" is now a link.
 
+
+## [2026-12-01] ingest | FokasNets (Georgiou 2026)
+- [[FokasNets (Georgiou 2026)]]: PINNs and DeepONets for mixed boundary data. The missing value trace on the Neumann boundary is solved from a finite Fokas Global Relation at every loss evaluation, then imposed exactly by a lift (eqs. 19, 37-42).
+- Gradient through the completion by the implicit function theorem (Prop. 3.2 p. 14); stability and universal approximation in §4.
+- Fokas-PINN best on all elliptic and evolution tests; FONet beats (lifted) PI-DeepONet by 3-40x, about 10^4x for pure-Neumann data (Tables 1-4).
+- Per-evaluation cost 1.3-2x for single problems; Gauss-Newton with the implicit Jacobian adds cost set by the trace size only (§6.6).
+- arXiv v2, 28 Nov 2026; PDF copied from the FokasNets Test project.
+- Back-links on PINN, DeepONet, Neural operator, PINNs (Raissi 2019), DeepONet (Lu 2021), Physics-informed ML review (Karniadakis 2021) and Parametric PINN.

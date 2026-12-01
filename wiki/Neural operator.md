@@ -48,6 +48,7 @@ With $W_0=0$, constant-in-$y$ kernels and sum projection, a two-layer neural ope
 - [[LNO (Cao 2023)]]: the Laplace instance.
 - [[Operator learning review (Kovachki 2024)]]: places it against [[Encoder-decoder operators]] models as a nonlinear approximation.
 - [[FunDiff (Wang 2026)]]: resolution-invariant ViT/Perceiver encoder with a query-anywhere decoder, used as a generative autoencoder.
+- [[FokasNets (Georgiou 2026)]]: FONet beats (lifted) PI-DeepONet by 3-40x, up to 10^4x for pure-Neumann data (Table 4 p. 32).
 
 ## Examples
 

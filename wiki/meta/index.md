@@ -89,6 +89,7 @@ Sub-wikis, which overlap: [[Classes wiki.base|Classes]] (ECE and Bilionis course
 | [[NIF (Pan 2023)]] | paper | Neural Implicit Flow: a mesh-agnostic dimensionality reduction paradigm (Pan 2023) |
 | [[Neural ODEs (Chen 2018)]] | paper | Neural Ordinary Differential Equations (Chen 2018) |
 | [[PISD (Gallon 2026)]] | paper | Physics-informed diffusion models in spectral space (Gallon 2026) |
+| [[FokasNets (Georgiou 2026)]] | paper | FokasNets: Completing missing boundary data in PINNs and operators via the Global Relation (Georgiou 2026) |
 | [[FunDiff (Wang 2026)]] | paper | FunDiff: Diffusion Models Over Function Spaces for Physics-Informed Generative Modeling (Wang 2026) |
 | [[PINNs (Raissi 2019)]] | paper | Physics-informed neural networks (Raissi 2019) |
 | [[Physics-informed ML review (Karniadakis 2021)]] | paper | Physics-informed machine learning review (Karniadakis 2021) |
