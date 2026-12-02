@@ -93,7 +93,7 @@ The network corrects a linear basis; the Fourier encoding addresses [[Spectral b
 
 %% refs:start %%
 **Cites in this wiki**: [[Adam paper (Kingma 2015)]], [[Fourier features (Tancik 2020)]], [[IFT state and parameter estimation (Hao 2024)]], [[MGVI (Knollmüller 2019)]], [[PIFT (Alberts 2023)]], [[PINNs (Raissi 2019)]], [[Path-space PIFT estimation (Hao 2025)]], [[SGLD (Welling 2011)]], [[SMC² (Chopin 2013)]], [[Spectral bias (Rahaman 2019)]], [[UKF identification of a nonlinear energy sink (Lund 2020)]], [[VAE paper (Kingma 2014)]], [[When and why PINNs fail (Wang 2022)]]
-**Cited by in this wiki**: [[IFT thermal conductivity (Alberts 2026)]], [[MAP uniqueness in IFT (Alberts 2025)]]
+**Cited by in this wiki**: [[Entropy switch (Manikkan 2026)]], [[IFT thermal conductivity (Alberts 2026)]], [[MAP uniqueness in IFT (Alberts 2025)]]
 **Software cited**: [[software#JAX|JAX]], [[software#PyTorch|PyTorch]]
 %% refs:end %%
 
@@ -112,3 +112,4 @@ The network corrects a linear basis; the Fourier encoding addresses [[Spectral b
 - [[Spectral bias]]
 - [[Identifiability]]
 - [[Duffing oscillator]]
+- [[Entropy switch (Manikkan 2026)]]

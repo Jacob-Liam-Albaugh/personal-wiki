@@ -276,6 +276,7 @@ Sub-wikis, which overlap: [[Classes wiki.base|Classes]] (ECE and Bilionis course
 | [[Jeffreys prior]] | definition | Jeffreys prior |
 | [[Fisher information]] | definition | Fisher information |
 | [[Multivariate Gaussian]] | definition | Multivariate Gaussian |
+| [[Entropy switch (Manikkan 2026)]] | paper | Entropy switch for Bayesian thermal network discovery (Manikkan 2026) |
 
 ## Machine learning
 

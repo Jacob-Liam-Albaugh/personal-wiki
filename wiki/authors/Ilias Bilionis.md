@@ -9,6 +9,7 @@ Pages in this wiki by Ilias Bilionis:
 
 - [[Amortized VI for inverse problems (Karumuri 2024)]]
 - [[Communication delays in habitats (Mirfarah 2026)]]
+- [[Entropy switch (Manikkan 2026)]]
 - [[IFT state and parameter estimation (Hao 2024)]]
 - [[IFT thermal conductivity (Alberts 2026)]]
 - [[Multi-fidelity GP for tissue expansion (Lee 2020)]]

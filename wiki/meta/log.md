@@ -300,3 +300,12 @@
 - Per-evaluation cost 1.3-2x for single problems; Gauss-Newton with the implicit Jacobian adds cost set by the trace size only (§6.6).
 - arXiv v2, 28 Nov 2026; PDF copied from the FokasNets Test project.
 - Back-links on PINN, DeepONet, Neural operator, PINNs (Raissi 2019), DeepONet (Lu 2021), Physics-informed ML review (Karniadakis 2021) and Parametric PINN.
+
+## [2026-12-01] ingest | Entropy switch (Manikkan 2026)
+- [[Entropy switch (Manikkan 2026)]]: Bayesian discovery of RC thermal network structure. Every dimensionless parameter passes through a ReLU, so a negative sample switches that R, C or heat source off (eqs. 5-10).
+- The second law motivates the switch: entropy generation forces each conductance to be non-negative (eqs. 3-4).
+- Mixture prior with mass below zero; posterior mass above zero is the inclusion probability. One NUTS run selects structure and parameters (eqs. 15-20).
+- Synthetic 4R3C, four offices (1 day training, 9-day forecast) and two ecobee homes (36 h forecast); 36-60% of parameters removed.
+- Posterior strongly multimodal; results conditional on one chain. Appendices A-D are in a separate supplement, not in the PDF.
+- Int. J. Therm. Sci. 230 (2026) 111148. Downloads file renamed in place.
+- Back-links on NUTS, Model-form error detection, Bayesian model averaging, Identifiability, IFT state and parameter estimation (Hao 2024), Neural information field filter (Hao 2025), Communication delays in habitats (Mirfarah 2026) and the ecobee and Twin Houses RC examples.

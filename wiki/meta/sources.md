@@ -31,6 +31,7 @@ Regenerate the file list when files are added; keep the status column in sync on
 | `Kingma, Welling, Salimans - Variational Dropout & Local Reparameterizing Trick.pdf` | 9 | ingested → [[Variational dropout (Kingma 2015)]] | main text only; appendices A-F missing |
 | `Lund, Dyke, Song, Bilionis - Global sensitivity analysis for the design of nonlinear identification experiments.pdf` | 20 | ingested → [[Sobol sensitivity for identification experiments (Lund 2019)]] |  |
 | `Lund, Dyke, Song, Bilionis - Identification of an experimental nonlinear energy sink device using the unscented Kalman filter.pdf` | 19 | ingested → [[UKF identification of a nonlinear energy sink (Lund 2020)]] |  |
+| `Manikkan, Karava, Bilionis - Entropy switch for Bayesian thermal network discovery.pdf` | 19 | ingested → [[Entropy switch (Manikkan 2026)]] | from `1-s2.0-S1290072926004928-main.pdf`; added 2026-12-01 |
 | `Margossian, Blei - Amortized Variational Inference When & Why.pdf` | 16 | ingested → [[Amortized VI when and why (Margossian 2024)]] |  |
 | `Tran et al - All You Need is a Good Functional Prior for Bayesian Deep Learning.pdf` | 56 | ingested → [[Good functional prior for BDL (Tran 2022)]] | from `publi-6415.pdf`; added 2026-11-30 |
 | `Welling, Teh - Baysian Learning via Stochastic Gradient Langevin Dynamics.pdf` | 8 | ingested → [[SGLD (Welling 2011)]] | duplicate (identical file) of the papers/IFT/ copy |
@@ -473,4 +474,4 @@ Cited by URL and commit; no local copy, because `text_books/` is read only.
 
 ## Totals
 
-alias: 8, ingested: 232, reference: 38
+alias: 8, ingested: 233, reference: 38

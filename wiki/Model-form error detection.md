@@ -29,6 +29,7 @@ Exact physics gives $\beta^*=\infty$; model-form error gives finite $\beta^*$, l
 - [[Path-space PIFT estimation (Hao 2025)]] — same experiment, conference version.
 - [[IFT for UQ of differential equations (Hao 2024)]] — Ch. 5 calls $\beta$ the model-form-uncertainty hyperparameter for $k(T)$ reconstruction.
 - Non-IFT counterpart: [[Embedded model bias with noise (Andres Arcones 2025)]] puts the model error inside a parameter as θ̃ = θ_m + δ and infers the spread of δ ([[Embedded model inadequacy]]). The spread plays a role like 1/β: large when the model is poor.
+- [[Entropy switch (Manikkan 2026)]]: model form inferred by switching RC components off; posterior inclusion probabilities per component (§2.2, eq. 15).
 
 **Sources**: `papers/IFT/Alberts - An Information Field Theory Approach to Engineering Inverse Problems.pdf`, `papers/Bayesian/Andres Arcones, Weiser, Koutsourelakis, Unger - Embedded Model Bias Quantification with Measurement Noise for Bayesian Model Calibration.pdf`.
 **Last updated**: 2026-11-21

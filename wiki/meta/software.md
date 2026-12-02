@@ -9,7 +9,7 @@ Software, libraries and code archives cited by wiki sources, kept off [[wanted-p
 
 ## JAX
 
-Cited by 12: [[Diesel PM as OU process (Bolt 2026)]], [[Expert's guide to PINNs (Wang 2023)]], [[Fourier features (Tancik 2020)]], [[IFT for UQ of differential equations (Hao 2024)]], [[IFT state and parameter estimation (Hao 2024)]], [[IFT thermal conductivity (Alberts 2026)]], [[LNNs (Cranmer 2020)]], [[Neural information field filter (Hao 2025)]], [[PySR (Cranmer 2023)]], [[Respecting causality (Wang 2022)]], [[SMURF (Hans 2026)]], [[Symbolic models from deep learning (Cranmer 2020)]]
+Cited by 13: [[Diesel PM as OU process (Bolt 2026)]], [[Entropy switch (Manikkan 2026)]], [[Expert's guide to PINNs (Wang 2023)]], [[Fourier features (Tancik 2020)]], [[IFT for UQ of differential equations (Hao 2024)]], [[IFT state and parameter estimation (Hao 2024)]], [[IFT thermal conductivity (Alberts 2026)]], [[LNNs (Cranmer 2020)]], [[Neural information field filter (Hao 2025)]], [[PySR (Cranmer 2023)]], [[Respecting causality (Wang 2022)]], [[SMURF (Hans 2026)]], [[Symbolic models from deep learning (Cranmer 2020)]]
 
 Reference: James Bradbury, Roy Frostig, Peter Hawkins, Matthew James Johnson, Chris Leary, Dougal Maclaurin, George Necula, Adam Paszke, Jake VanderPlas, Skye Wanderman-Milne, and Qiao Zhang. Jax: Composable transforma- tions of python+numpy programs, 2018. Available at: http://github.com/jax-ml/jax. [GitHub](http://github.com/jax-ml/jax)
 
@@ -31,6 +31,12 @@ Cited by 6: [[CLIP (Radford 2021)]], [[Diesel PM as OU process (Bolt 2026)]], [[
 
 Reference: Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cour- napeau, D., Brucher, M., Perrot, M., and Duchesnay, E. Scikit-learn: Machine learning in Python. Journal of Machine Learning Resea [Scholar](https://scholar.google.com/scholar?q=Pedregosa%2C+F.%2C+Varoquaux%2C+G.%2C+Gramfort%2C+A.%2C+Michel%2C+V.%2C+Thirion%2C+B.%2C+Grisel%2C+O.%2C+Blondel%2C+M.%2C+Prettenhofer%2C+P.%2C+Weiss%2C+R.%2C+Dubourg%2C+V.%2C+Vanderplas%2C+J.%2C+Passos%2C+A.%2C+Cour-+napeau%2C+D.%2C+Brucher%2C+M.%2C+Perro)
 
+## NumPyro
+
+Cited by 5: [[Entropy switch (Manikkan 2026)]], [[IFT for UQ of differential equations (Hao 2024)]], [[IFT for engineering inverse problems (Alberts 2024)]], [[IFT state and parameter estimation (Hao 2024)]], [[PIFT (Alberts 2023)]]
+
+Reference: Du Phan, Neeraj Pradhan, Martin Jankowiak, Composable effects for flexible and accelerated probabilistic programming in NumPyro, 2019, http://dx.doi.org/10. 48550/arxiv.1912.11554, arXiv:1912.11554. [arXiv](https://arxiv.org/abs/1912.11554)
+
 ## Matplotlib
 
 Cited by 4: [[Expert's guide to PINNs (Wang 2023)]], [[PySR (Cranmer 2023)]], [[Respecting causality (Wang 2022)]], [[Symbolic models from deep learning (Cranmer 2020)]]
@@ -42,12 +48,6 @@ Reference: John D Hunter. Matplotlib: A 2D graphics environment. IEEE Annals of 
 Cited by 4: [[Expert's guide to PINNs (Wang 2023)]], [[PySR (Cranmer 2023)]], [[Respecting causality (Wang 2022)]], [[Symbolic models from deep learning (Cranmer 2020)]]
 
 Reference: Charles R Harris, K Jarrod Millman, Stéfan J van der Walt, Ralf Gommers, Pauli Virtanen, David Cournapeau, Eric Wieser, Julian Taylor, Sebastian Berg, Nathaniel J Smith, et al. Array programming with numpy. Nature, 585(7825):357–362, 2020. [DOI](https://doi.org/10.1038/s41586-020-2649-2)
-
-## NumPyro
-
-Cited by 4: [[IFT for UQ of differential equations (Hao 2024)]], [[IFT for engineering inverse problems (Alberts 2024)]], [[IFT state and parameter estimation (Hao 2024)]], [[PIFT (Alberts 2023)]]
-
-Reference: D. Phan, N. Pradhan, and M. Jankowiak, “Composable eﬀects for ﬂexible and ac- celerated probabilistic programming in numpyro,” arXiv preprint arXiv:1912.11554, 2019. [arXiv](https://arxiv.org/abs/1912.11554)
 
 ## DeepXDE
 

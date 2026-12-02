@@ -48,3 +48,4 @@ The setup is a 4-DOF arm (slider height plus three joint angles, link lengths $(
 - [[Bayesian inverse problems]] · [[Hierarchical Bayesian model]]
 - [[Sensitivity analysis]]
 - [[Neural information field filter (Hao 2025)]]
+- [[Entropy switch (Manikkan 2026)]]

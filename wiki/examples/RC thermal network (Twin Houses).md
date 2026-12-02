@@ -39,3 +39,4 @@ Lead page written from web search and background knowledge, not from an ingested
 - [[Examples catalogue]]
 - [[Dynamical systems table]]
 - [[RC thermal network (NIST Net-Zero house)]]
+- [[Entropy switch (Manikkan 2026)]]

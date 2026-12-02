@@ -31,6 +31,7 @@ tags: [mcmc, sampling, bayesian]
 - [[Hierarchical Bayesian model]]: cars on a bumpy road.
 - [[Identifiability]]: harmonic oscillator.
 - [[Learning functional priors and posteriors (Meng 2022)]]: NUTS on the GAN latent $\xi$ (eqs. 10-11, p. 7; App. B timing).
+- [[Entropy switch (Manikkan 2026)]]: NumPyro NUTS over ReLU-switched RC parameters; chains stick in separate modes, so results use one chain (§3.2 p. 7).
 
 **Examples**: [[Banana density]] · [[Cars on a bumpy road]] · [[Challenger O-ring]] · [[Coal mining disasters]] · [[Harmonic oscillator identifiability]] · [[PK two-compartment IV bolus]] (see [[Examples catalogue]])
 **Covered in**: ASML book inverse/sampling (ME 697 4.2); ASML book inverse/hbayes (ME 697 4.4); ASML book inverse/odes (ME 697 4.5)

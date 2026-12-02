@@ -88,3 +88,4 @@ file: "[[papers/Space Habitats/Mirfarah, Bilionis, Dyke et al - Impact of long c
 - [[EKF leak severity (Mirfarah 2025)]]
 - [[Hierarchical Bayesian model]]
 - [[Information field theory]]
+- [[Entropy switch (Manikkan 2026)]]
