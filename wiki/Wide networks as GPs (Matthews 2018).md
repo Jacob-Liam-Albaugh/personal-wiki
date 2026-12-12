@@ -88,7 +88,7 @@ Stated by the authors:
 - The practical recommendation, that Bayesian deep learning papers routinely compare against the matching GP, bears on every [[Bayesian neural networks]] result.
 
 %% refs:start %%
-**Cited by in this wiki**: [[Neural operator (Kovachki 2022)]], [[Priors in Bayesian deep learning (Fortuin 2022)]], [[When and why PINNs fail (Wang 2022)]]
+**Cited by in this wiki**: [[Mercer priors for BNNs (Alberts 2026)]], [[Neural operator (Kovachki 2022)]], [[Priors in Bayesian deep learning (Fortuin 2022)]], [[When and why PINNs fail (Wang 2022)]]
 **Software cited**: [[software#GPflow|GPflow]]
 %% refs:end %%
 
@@ -101,3 +101,5 @@ Stated by the authors:
 - [[Neural network Gaussian process]] · [[Gaussian process]] · [[Bayesian neural networks]] · [[Kernel methods]]
 - [[NTK (Jacot 2018)]] · [[Neural tangent kernel]] · [[Priors in Bayesian deep learning (Fortuin 2022)]] · [[Hamiltonian Monte Carlo]]
 - [[Weight initialization]]
+- [[Physical activations from the NN-GP limit (Ranftl 2022)]]
+- [[Mercer priors for BNNs (Alberts 2026)]]

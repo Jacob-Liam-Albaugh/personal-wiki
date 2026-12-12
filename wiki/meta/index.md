@@ -352,6 +352,9 @@ Sub-wikis, which overlap: [[Classes wiki.base|Classes]] (ECE and Bilionis course
 | [[Multi-fidelity Gaussian process]] | method | Multi-fidelity Gaussian process |
 | [[Neural network Gaussian process]] | definition | Neural network Gaussian process |
 | [[RKHS]] | definition | RKHS |
+| [[Physical activations from the NN-GP limit (Ranftl 2022)]] | paper | A connection between probability, physics and neural networks (Ranftl 2022) |
+| [[Physics-consistent infinite NNs (Ranftl 2023)]] | paper | Physics-consistency condition for infinite neural networks (Ranftl, Guan 2023) |
+| [[Mercer priors for BNNs (Alberts 2026)]] | paper | Bayesian neural networks with interpretable priors from Mercer kernels (Alberts, Bilionis 2026) |
 
 ## Symmetry & equivariance
 

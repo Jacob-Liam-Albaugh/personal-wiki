@@ -30,6 +30,7 @@ Kovachki et al. report that the $a$-dependent kernel (eq. 8) beats the plain ker
 
 ## Where it appears
 - [[Neural operator (Kovachki 2022)]], [[FNO (Li 2021)]], [[LNO (Cao 2023)]], [[Operator learning review (Kovachki 2024)]] (eq. 4.2, p. 14).
+- [[Mercer priors for BNNs (Alberts 2026)]]: spectrum of the covariance operator gives the Mercer prior (Thm 3.1-3.2, p. 7).
 
 ## Spectral properties
 - for a continuous symmetric PSD kernel on a compact interval, the integral operator has real nonnegative eigenvalues and the kernel expands as a uniformly convergent sum of eigenvalue times eigenfunction products (Mercer; source: Greengard-O'Neil 2022, Thm 1, p. 4; Kanagawa 2018, Thm 4.1, p. 30). The eigenfunctions depend on the measure, the kernel does not (Kanagawa 2018, Remark 4.1).

@@ -131,3 +131,4 @@ Wiki note: the review gives no quantitative comparison across prior families, so
 - [[Bayesian DenseED surrogate (Zhu 2018)]]
 - [[Wide networks as GPs (Matthews 2018)]] · [[Neural network Gaussian process]] · [[NTK (Jacot 2018)]]
 - [[Good functional prior for BDL (Tran 2022)]]: GP-matched weight priors, a concrete answer to the priors problem.
+- [[Mercer priors for BNNs (Alberts 2026)]]

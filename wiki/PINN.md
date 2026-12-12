@@ -35,6 +35,7 @@ tags: [physics-informed, ml, pde]
 - [[SMURF (Hans 2026)]]: contrast; coordinate-network fields fitted to 4D flow MRI by a measurement likelihood with no PDE loss; conservation residuals checked, not enforced.
 - [[Learning functional priors and posteriors (Meng 2022)]]: PINN-encoded GAN generator as a functional prior (eq. 7, p. 5; §3.2).
 - [[FokasNets (Georgiou 2026)]]: boundary values completed from the Fokas Global Relation and imposed by a lift; loss keeps only PDE and Neumann residuals (eqs. 19, 25).
+- [[Physical activations from the NN-GP limit (Ranftl 2022)]]: hard-constraint alternative; sine activations make every network obey 1D Helmholtz, so the physics loss vanishes (§3.4).
 
 ## Forward problem (book, pinns/basics)
 PINNs encode the physics through a regularization term added to the loss (source: pinns/intro.md). The book's toy problem is a steady heat equation with zero Dirichlet data.

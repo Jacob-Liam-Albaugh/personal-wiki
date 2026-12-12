@@ -46,3 +46,4 @@ Wiki note: the same $\sqrt t$ growth appears as the noise term in [[Langevin dyn
 - [[Quantum option pricing KL (Prakash 2025)]]
 - [[Stochastic differential equation]], [[Euler-Maruyama method]], [[Geometric Brownian motion]], [[Ornstein-Uhlenbeck process]], [[Stochastic differential equation]].
 - [[Fluctuation-dissipation theorem]] (Einstein relation D = kT/γ) · [[Central limit theorem]]
+- [[Mercer priors for BNNs (Alberts 2026)]]

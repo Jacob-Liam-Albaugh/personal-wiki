@@ -80,3 +80,4 @@ Weights act as angular frequencies and biases as phase offsets. Few weights exce
 - [[PINN]]
 - [[Neural ODE]]
 - [[Weight initialization]]
+- [[Physical activations from the NN-GP limit (Ranftl 2022)]]

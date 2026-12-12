@@ -79,12 +79,15 @@ Regenerate the file list when files are added; keep the status column in sync on
 
 | File | Pages | Status | Notes |
 |---|---|---|---|
+| `Alberts, Bilionis - Bayesian neural networks with interpretable priors from Mercer kernels.pdf` | 35 | ingested → [[Mercer priors for BNNs (Alberts 2026)]] | from `2510.23745v2.pdf`; added 2026-12-11 |
 | `Bilionis, Lee, Buganza - Propagation of Uncertainty in Tissues Reponse via multi-fidelity GP Regression.pdf` | 22 | ingested → [[Multi-fidelity GP for tissue expansion (Lee 2020)]] |  |
 | `Duvenaud - Thesis - Automatic Model Construction with Gaussian Processes.pdf` | 157 | ingested → [[Duvenaud thesis (Duvenaud 2014)]] |  |
 | `Gaussian Processes for Machine Learning` |  | alias | points to text_books/Machine Learning & Statistics/Gaussian Processes for Machine Learning.pdf |
 | `Greengard, O'Neil - Efficient reduced-rank methods for Gaussian processes with eigenfunction expansions.pdf` | 20 | ingested → [[Reduced-rank GPs (Greengard 2022)]] |  |
 | `Kanagawa, Hennig, Sejdinovic, Sriperumbudur - GPs & Kernel Methods.pdf` | 64 | ingested → [[Gaussian processes and kernel methods (Kanagawa 2018)]] |  |
 | `Matthews et al - Gaussian Process Behaviour in Wide Deep Neural Networks.pdf` | 36 | ingested → [[Wide networks as GPs (Matthews 2018)]] |  |
+| `Ranftl - A Connection between Probability, Physics and Neural Networks.pdf` | 10 | ingested → [[Physical activations from the NN-GP limit (Ranftl 2022)]] | from `psf-05-00011.pdf`; added 2026-12-11 |
+| `Ranftl, Guan - Physics-Consistency Condition for Infinite Neural Networks.pdf` | 11 | ingested → [[Physics-consistent infinite NNs (Ranftl 2023)]] | from `psf-09-00015.pdf`; added 2026-12-11 |
 
 ## papers/IFT
 
@@ -474,4 +477,4 @@ Cited by URL and commit; no local copy, because `text_books/` is read only.
 
 ## Totals
 
-alias: 8, ingested: 233, reference: 38
+alias: 8, ingested: 236, reference: 38

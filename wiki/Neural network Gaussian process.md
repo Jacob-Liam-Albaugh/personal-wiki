@@ -39,6 +39,9 @@ tags: [gp, bayesian, ml]
 - [[NTK (Jacot 2018)]] — Prop. 1 re-derives the limit and uses $\Sigma^{(L)}$ inside $\Theta_\infty^{(L)}$.
 - [[Priors in Bayesian deep learning (Fortuin 2022)]] — survey statement of the NNGP kernel (eqs. 8-9).
 - [[Bayesian neural networks]] — infinite-width limit of the weight-space prior.
+- [[Physical activations from the NN-GP limit (Ranftl 2022)]]: run the limit backwards; pick the activation whose NNGP kernel obeys a linear PDE (eqs. 8-11).
+- [[Physics-consistent infinite NNs (Ranftl 2023)]]: finite nets look Gaussian by about 100 neurons (KL, Fig. 5).
+- [[Mercer priors for BNNs (Alberts 2026)]]: keep the activation, change the weight prior so a finite BNN matches a chosen GP (eq. 3.2).
 
 **Sources**: `papers/Guassian Processes/Matthews et al - Gaussian Process Behaviour in Wide Deep Neural Networks.pdf`, `papers/ML/Jacot, Gabriel, Hongler - Neural Tangent Kernel Convergence and Generalization in Neural Networks.pdf`, `papers/Bayesian/Fortuin - Priors in Bayesian Deep Learning.pdf`.
 **Last updated**: 2026-11-07

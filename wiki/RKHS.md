@@ -56,3 +56,4 @@ A positive definite kernel has PSD Gram matrices; a symmetric matrix is PSD iff 
 - [[Kernel methods]] · [[Kernel integral operator]] · [[Karhunen-Loève expansion]] · [[Gaussian process]]
 - [[Kernel composition]] · [[Random features model]]
 - [[Gaussian processes and kernel methods (Kanagawa 2018)]] · [[Reduced-rank GPs (Greengard 2022)]]
+- [[Mercer priors for BNNs (Alberts 2026)]]

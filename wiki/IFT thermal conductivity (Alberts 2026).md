@@ -129,3 +129,4 @@ Wiki note: $\beta=1000$ is set rather than inferred; the paper defers justificat
 - [[SGLD (Welling 2011)]]
 - [[Generative priors for turbulence (Wang 2026)]]
 - Wiki note: the book's placeholder "Inferring thermal conductivity" (`inverse/pdes/02_thermal.ipynb`, empty) names the same problem: [[Bayesian inverse problems]].
+- [[Mercer priors for BNNs (Alberts 2026)]]

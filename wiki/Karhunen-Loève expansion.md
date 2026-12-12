@@ -32,6 +32,7 @@ Wiki note: [[PCA-Net]] uses the empirical version, PCA of sampled input and outp
 > KL model of oil-reservoir permeability on $[0,356]\times[0,670]$ m, positive and conditioned on a geologist's estimate.
 
 - [[Stochastic differential equation]] uses a KL expansion for the Brownian bridge (source: sinverse/sodes).
+- [[Mercer priors for BNNs (Alberts 2026)]]: Mercer eigenpairs of the precision operator define a BNN weight prior; Brownian motion needs about 1000 terms (§4.1).
 
 ## Queued sources
 Four KL papers in `papers/Stochastic Methods/` (Alexanderian; Betz-Papaioannou-Straub; Deheuvels; Prakash et al.) should extend this page with the Mercer / convergence statements. Everything beyond the formula above is **[unverified]** until then.

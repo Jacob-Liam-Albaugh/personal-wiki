@@ -84,6 +84,7 @@ The stat-mech dictionary above is used explicitly in the book: evidence as parti
 - [[IFT state and parameter estimation (Hao 2024)]] — extends PIFT to ODE initial-value problems with stochastic VI.
 - [[Neural information field filter (Hao 2025)]] — neural path parameterizations; NSVI and NPSGLD.
 - [[IFT for UQ of differential equations (Hao 2024)]] — Hao's dissertation: noisy inputs, 1D BVPs, analytic GP prior.
+- [[Mercer priors for BNNs (Alberts 2026)]]: IFT path-integral density of a Gaussian measure, evaluated on a network to give a weight prior (eqs. 3.1-3.2).
 
 ## Related pages
 - [[MAP uniqueness in IFT (Alberts 2025)]]

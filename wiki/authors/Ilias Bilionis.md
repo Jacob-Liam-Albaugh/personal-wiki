@@ -12,6 +12,7 @@ Pages in this wiki by Ilias Bilionis:
 - [[Entropy switch (Manikkan 2026)]]
 - [[IFT state and parameter estimation (Hao 2024)]]
 - [[IFT thermal conductivity (Alberts 2026)]]
+- [[Mercer priors for BNNs (Alberts 2026)]]
 - [[Multi-fidelity GP for tissue expansion (Lee 2020)]]
 - [[Neural information field filter (Hao 2025)]]
 - [[PIFT (Alberts 2023)]]

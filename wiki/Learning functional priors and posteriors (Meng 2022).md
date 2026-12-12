@@ -86,7 +86,7 @@ Mostly plots; few numbers.
 
 %% refs:start %%
 **Cites in this wiki**: [[DeepONet (Lu 2021)]], [[Good functional prior for BDL (Tran 2022)]], [[PINNs (Raissi 2019)]]
-**Cited by in this wiki**: [[IFT for engineering inverse problems (Alberts 2024)]], [[PIFT (Alberts 2023)]]
+**Cited by in this wiki**: [[IFT for engineering inverse problems (Alberts 2024)]], [[Mercer priors for BNNs (Alberts 2026)]], [[PIFT (Alberts 2023)]]
 %% refs:end %%
 
 **Sources**: `papers/Physics Informed Architectures/Meng et al - Learning functional priors and posteriors from data and physics.pdf`.

@@ -40,3 +40,5 @@ Wiki note: the operator is compact and self-adjoint, so it has a real eigenbasis
 - [[KL expansion note (Alexanderian 2015)]]
 - [[Brownian motion construction (Li n.d.)]]
 - [[Wiener process]]
+- [[Mercer priors for BNNs (Alberts 2026)]]
+- [[Physical activations from the NN-GP limit (Ranftl 2022)]]

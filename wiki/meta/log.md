@@ -309,3 +309,10 @@
 - Posterior strongly multimodal; results conditional on one chain. Appendices A-D are in a separate supplement, not in the PDF.
 - Int. J. Therm. Sci. 230 (2026) 111148. Downloads file renamed in place.
 - Back-links on NUTS, Model-form error detection, Bayesian model averaging, Identifiability, IFT state and parameter estimation (Hao 2024), Neural information field filter (Hao 2025), Communication delays in habitats (Mirfarah 2026) and the ecobee and Twin Houses RC examples.
+
+## [2026-12-11] ingest | Ranftl 2022, Ranftl 2023, Alberts 2026 (BNN priors from GP kernels)
+- [[Physical activations from the NN-GP limit (Ranftl 2022)]]: choose the activation so the infinite-width NNGP kernel obeys a linear PDE; 1D Helmholtz gives a sine activation and a hard physics constraint (eqs. 8-15).
+- [[Physics-consistent infinite NNs (Ranftl 2023)]]: physics-consistency condition for the network itself, which couples activation and weight prior (eq. 8); finite nets look Gaussian by about 100 neurons (Fig. 5).
+- [[Mercer priors for BNNs (Alberts 2026)]]: Mercer prior, a weight prior from the GP precision operator's eigenpairs, sampled with SGLD; matches Brownian motion at about 1000 eigenpairs and 1000 neurons; motorcycle, Mauna Loa CO2 and OFI conductivity examples.
+- Alberts and Bilionis thank Sascha Ranftl (now Purdue ME) for the conversation behind the idea and cite his NeurIPS 2023 workshop paper.
+- Back-links on Neural network Gaussian process, Gaussian process, Karhunen-Loève expansion, SGLD, Information field theory, PINN, Kernel integral operator, Bayesian neural networks, Mercer's theorem, RKHS, PIFT (Alberts 2023), IFT thermal conductivity (Alberts 2026), Wide networks as GPs (Matthews 2018), SIREN, Fourier features, Brownian motion and Priors in BDL (Fortuin 2022).

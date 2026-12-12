@@ -85,6 +85,10 @@ Structured kernel models versus unstructured deep GPs: optimisation difficulty, 
 - Eigenfunction view of the same kernels: [[Reduced-rank GPs (Greengard 2022)]], [[Karhunen-Loève expansion]].
 - Symmetric kernels: compare [[Equivariance]].
 
+%% refs:start %%
+**Cited by in this wiki**: [[Physical activations from the NN-GP limit (Ranftl 2022)]], [[Physics-consistent infinite NNs (Ranftl 2023)]]
+%% refs:end %%
+
 **Sources**: `papers/Guassian Processes/Duvenaud - Thesis - Automatic Model Construction with Gaussian Processes.pdf` (read contents, chs. 1-3 and 5-8 in the main passages, ch. 4 first and last sections; appendices B-E not read in detail).
 **Last updated**: 2026-11-06
 

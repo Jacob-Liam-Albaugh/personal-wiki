@@ -156,7 +156,7 @@ Wiki note: the published values for the noise in Examples 2 and 4 (both printed 
 
 %% refs:start %%
 **Cites in this wiki**: [[Adam paper (Kingma 2015)]], [[Cardiac activation PINN (Sahli Costabal 2020)]], [[Cardiovascular flow PINNs (Kissas 2020)]], [[DeepONet (Lu 2021)]], [[Learning functional priors and posteriors (Meng 2022)]], [[MGVI (Knollmüller 2019)]], [[SGLD (Welling 2011)]]
-**Cited by in this wiki**: [[IFT for UQ of differential equations (Hao 2024)]], [[IFT for engineering inverse problems (Alberts 2024)]], [[IFT state and parameter estimation (Hao 2024)]], [[IFT thermal conductivity (Alberts 2026)]], [[MAP uniqueness in IFT (Alberts 2025)]], [[Neural information field filter (Hao 2025)]], [[Path-space PIFT estimation (Hao 2025)]], [[SMURF (Hans 2026)]]
+**Cited by in this wiki**: [[IFT for UQ of differential equations (Hao 2024)]], [[IFT for engineering inverse problems (Alberts 2024)]], [[IFT state and parameter estimation (Hao 2024)]], [[IFT thermal conductivity (Alberts 2026)]], [[MAP uniqueness in IFT (Alberts 2025)]], [[Mercer priors for BNNs (Alberts 2026)]], [[Neural information field filter (Hao 2025)]], [[Path-space PIFT estimation (Hao 2025)]], [[SMURF (Hans 2026)]]
 **Software cited**: [[software#NumPyro|NumPyro]], [[software#UQLab|UQLab]]
 %% refs:end %%
 
@@ -182,3 +182,4 @@ Wiki note: the published values for the noise in Examples 2 and 4 (both printed 
 - [[IFT state and parameter estimation (Hao 2024)]]
 - [[Neural information field filter (Hao 2025)]]
 - [[Path-space PIFT estimation (Hao 2025)]]
+- [[Mercer priors for BNNs (Alberts 2026)]]

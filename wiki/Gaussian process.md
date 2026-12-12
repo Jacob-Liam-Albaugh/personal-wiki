@@ -76,6 +76,7 @@ Hyperparameters fit by maximising the marginal likelihood (eq. 35).
 - GP as random-field input to a PDE, expanded by KLE: [[Karhunen-Loève expansion]].
 - [[Good functional prior for BDL (Tran 2022)]]: hierarchical GP as the target functional prior for BNNs (eq. 8, p. 7).
 - [[Learning functional priors and posteriors (Meng 2022)]]: GPR baseline in the meta-learning test (§3.1, Fig. 4).
+- [[Mercer priors for BNNs (Alberts 2026)]]: BNN stand-in for a GP prior, built from the kernel's Mercer eigenpairs (Prop. 3.1).
 
 ## Related pages
 - [[Random features model]] (kernel link, Kovachki et al. 2024 p. 11) · [[Bayesian neural networks]] · [[Information field theory]]
