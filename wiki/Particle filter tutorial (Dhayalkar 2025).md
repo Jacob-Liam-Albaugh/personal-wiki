@@ -63,7 +63,7 @@ The paper notes a trade-off: resampling too rarely lets degeneracy grow, and res
 - The worked examples are linear-Gaussian, the case where the Kalman filter is already exact, so they do not show the nonlinear advantage the text motivates.
 - The curse of dimensionality is only named (p. 21). Rao-Blackwellisation and better proposals are deferred to a promised follow-up.
 - Only the bootstrap proposal and multinomial or systematic resampling are covered. There is no smoothing, parameter estimation or convergence theory.
-- It has five references. Gordon, Salmond and Smith (1993) and Arulampalam et al. (2002) are the primary sources.
+- It has five references. Gordon, Salmond and Smith (1993) and Arulampalam et al. (2002), [[Particle filter tutorial (Arulampalam 2002)]], are the primary sources.
 
 ## Connections
 
@@ -71,7 +71,11 @@ The paper notes a trade-off: resampling too rarely lets degeneracy grow, and res
 - [[Kalman filter]]: the linear-Gaussian baseline the paper starts from.
 - [[Stochastic state-space model]]: the model class being filtered.
 - [[SMC² (Chopin 2013)]], [[Particle MCMC]] and [[Particle MCMC (Andrieu 2010)]]: what to read next for parameter estimation with particle filters.
-- Not in wiki: Gordon, Salmond, Smith (1993); Arulampalam et al. (2002); Doucet, de Freitas, Gordon (2001).
+- Not in wiki: Gordon, Salmond, Smith (1993); Doucet, de Freitas, Gordon (2001).
+
+%% refs:start %%
+**Cites in this wiki**: [[Particle filter tutorial (Arulampalam 2002)]]
+%% refs:end %%
 
 **Sources**: `papers/Stochastic Methods/Dhayalkar - Particle Filter Made Simple.pdf`.
 **Last updated**: 2026-12-21
@@ -86,4 +90,5 @@ The paper notes a trade-off: resampling too rarely lets degeneracy grow, and res
 - [[SMC² (Chopin 2013)]]
 - [[Particle MCMC]]
 - [[Particle MCMC (Andrieu 2010)]]
-- [[Particle filtering and smoothing tutorial (Doucet 2008)]]: the next step up
+- [[Particle filter tutorial (Arulampalam 2002)]]: the next step up, with pseudo-code
+- [[Particle filtering and smoothing tutorial (Doucet 2008)]]: after that

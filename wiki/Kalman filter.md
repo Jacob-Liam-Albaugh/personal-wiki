@@ -52,7 +52,7 @@ $$
 
 ## Relation to the book
 - Exact for linear drift with additive Gaussian noise, such as an [[Ornstein-Uhlenbeck process]] observed with Gaussian noise.
-- The stochastic Duffing oscillator of [[Particle filter]] has the cubic term $\beta x^3$, so the state law is non-Gaussian and the book uses a bootstrap [[Particle filter]]. Extended and unscented Kalman filters are Gaussian approximations of that case **[unverified]**.
+- The stochastic Duffing oscillator of [[Particle filter]] has the cubic term $\beta x^3$, so the state law is non-Gaussian and the book uses a bootstrap [[Particle filter]]. The extended Kalman filter always approximates the posterior as Gaussian, so it does poorly when the true one is bimodal or heavily skewed ([[Particle filter tutorial (Arulampalam 2002)]] §IV-A, p. 177). On that paper's bimodal benchmark its RMSE is 23.19, against 5.54 for a 50-particle SIR filter (Table I).
 - The Gaussian marginal likelihood from the filter's innovations makes [[Expectation-maximization]] and likelihood calibration exact in the linear case.
 - Rao-Blackwellised particle filters run one Kalman filter per particle for the linear Gaussian part of a model ([[Particle filtering and smoothing tutorial (Doucet 2008)]] §4.6).
 - The smoothing analogue is the Rauch-Tung-Striebel smoother **[unverified]**.
@@ -72,4 +72,4 @@ The Wiener filter is the Gaussian posterior mean for a linear measurement; the M
 - [[Particle filter]] · [[Stochastic state-space model]] · [[Ornstein-Uhlenbeck process]] · [[Gaussian process]]
 - [[IFT state and parameter estimation (Hao 2024)]]
 - [[Wiener filter]] · [[Wiener process]]
-- [[Particle filter tutorial (Dhayalkar 2025)]] · [[Particle filtering and smoothing tutorial (Doucet 2008)]]
+- [[Particle filter tutorial (Dhayalkar 2025)]] · [[Particle filter tutorial (Arulampalam 2002)]] · [[Particle filtering and smoothing tutorial (Doucet 2008)]]

@@ -30,6 +30,7 @@ The bootstrap smoother keeps whole trajectories and conditions on all data, givi
 ## Notes
 - Beginner walk-through of the same bootstrap (SIR) filter, with the importance-sampling derivation, ESS-triggered resampling and a hand-worked five-particle example: [[Particle filter tutorial (Dhayalkar 2025)]].
 - Better proposals, auxiliary filters, resample-move and block sampling, all as one SMC algorithm: [[Particle filtering and smoothing tutorial (Doucet 2008)]] §4.
+- Pseudo-code for the SIR, auxiliary and regularised filters, with an RMSE comparison against the extended Kalman filter: [[Particle filter tutorial (Arulampalam 2002)]] §V–VI.
 - Limits (source: [[Particle filtering and smoothing tutorial (Doucet 2008)]], p. 18): repeated resampling leaves early states with a single ancestor, and the error constants typically grow with the state dimension.
 - Other smoothers (same source, §5): fixed-lag is nearly free but biased; forward-backward costs $O(N^2T)$.
 - The smoother is the E-step workhorse of [[Expectation-maximization]].
@@ -38,7 +39,7 @@ The bootstrap smoother keeps whole trajectories and conditions on all data, givi
 
 **Examples**: [[Duffing oscillator examples]] (see [[Examples catalogue]])
 **Covered in**: ASML book sinverse/fs (ME 697 6.2)
-**Sources**: `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/sinverse/fs/02_filter.ipynb`, `03_smoother.ipynb`, `01_reading.md` (heading "Particle Filters" only), `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/sinverse/fs/intro.md`; `papers/Stochastic Methods/Dhayalkar - Particle Filter Made Simple.pdf`; `papers/Stochastic Methods/Doucet, Johansen - A Tutorial on Particle Filtering and Smoothing Fifteen Years Later.pdf`; `papers/Stochastic Methods/Andrieu, Doucet, Holenstein - Particle Markov Chain Monte Carlo Methods.pdf`.
+**Sources**: `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/sinverse/fs/02_filter.ipynb`, `03_smoother.ipynb`, `01_reading.md` (heading "Particle Filters" only), `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/sinverse/fs/intro.md`; `papers/Stochastic Methods/Dhayalkar - Particle Filter Made Simple.pdf`; `papers/Stochastic Methods/Arulampalam, Maskell, Gordon, Clapp - A Tutorial on Particle Filters for Online Nonlinear Non-Gaussian Bayesian Tracking.pdf`; `papers/Stochastic Methods/Doucet, Johansen - A Tutorial on Particle Filtering and Smoothing Fifteen Years Later.pdf`; `papers/Stochastic Methods/Andrieu, Doucet, Holenstein - Particle Markov Chain Monte Carlo Methods.pdf`.
 **Further reading**: Särkkä 2013 ch. 7 (particle filter), ch. 11 (particle smoothers), `text_books/Machine Learning & Statistics/Sarkka - Bayseian Filtering and Smoothing.pdf`; Murphy PML2 ch. 13 (SMC), `text_books/Machine Learning & Statistics/Murphy - Probabilistic Machine Learning Advanced Topics.pdf`.
 **Last updated**: 2026-12-21
 
@@ -48,4 +49,4 @@ The bootstrap smoother keeps whole trajectories and conditions on all data, givi
 - [[Stochastic state-space model]] · [[Kalman filter]] · [[Expectation-maximization]] · [[Particle MCMC]]
 - [[Markov chain Monte Carlo]] · [[Euler-Maruyama method]]
 - [[IFT state and parameter estimation (Hao 2024)]]
-- [[Particle filter tutorial (Dhayalkar 2025)]] · [[Particle filtering and smoothing tutorial (Doucet 2008)]] · [[Particle MCMC (Andrieu 2010)]]
+- [[Particle filter tutorial (Dhayalkar 2025)]] · [[Particle filter tutorial (Arulampalam 2002)]] · [[Particle filtering and smoothing tutorial (Doucet 2008)]] · [[Particle MCMC (Andrieu 2010)]]

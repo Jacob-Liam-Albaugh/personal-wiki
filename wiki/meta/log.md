@@ -342,3 +342,8 @@
 - [[Particle filtering and smoothing tutorial (Doucet 2008)]]: particle filters as one generic SMC algorithm; proposals, auxiliary filter, resample-move, block sampling, Rao-Blackwellisation, smoothing. Known parameters only.
 - Replaced the unverified limits on Particle filter with page citations.
 - Back-links on Particle filter, Stochastic state-space model, Particle MCMC (Andrieu 2010), Particle filter tutorial (Dhayalkar 2025) and Kalman filter.
+
+## [2026-12-21] ingest | Arulampalam et al. 2002 (particle filter tutorial)
+- [[Particle filter tutorial (Arulampalam 2002)]]: SIS, SIR, auxiliary and regularised filters with pseudo-code; RMSE comparison with the extended Kalman filter. Known parameters only.
+- Replaced the unverified extended Kalman claim on Kalman filter with a page citation.
+- Back-links on Particle filter, Kalman filter, Stochastic state-space model, Particle filter tutorial (Dhayalkar 2025) and Particle filtering and smoothing tutorial (Doucet 2008).

@@ -199,6 +199,7 @@ Regenerate the file list when files are added; keep the status column in sync on
 | `Deheuvels - Karhunen-Loeve Expantions of mean-centered Wiener Processes.pdf` | 15 | ingested → [[KL expansions of the Wiener process (Deheuvels 2006)]] |  |
 | `Dhayalkar - Particle Filter Made Simple.pdf` | 26 | ingested → [[Particle filter tutorial (Dhayalkar 2025)]] |  |
 | `Andrieu, Doucet, Holenstein - Particle Markov Chain Monte Carlo Methods.pdf` | 74 | ingested → [[Particle MCMC (Andrieu 2010)]] |  |
+| `Arulampalam, Maskell, Gordon, Clapp - A Tutorial on Particle Filters for Online Nonlinear Non-Gaussian Bayesian Tracking.pdf` | 15 | ingested → [[Particle filter tutorial (Arulampalam 2002)]] | from Downloads; added 2026-12-21 |
 | `Doucet, Johansen - A Tutorial on Particle Filtering and Smoothing Fifteen Years Later.pdf` | 41 | ingested → [[Particle filtering and smoothing tutorial (Doucet 2008)]] | from Downloads (DJ11.pdf); added 2026-12-21 |
 | `Einstein - Brownian Movement.pdf` | 11 | ingested → [[Brownian movement (Einstein 1905)]] |  |
 | `Karniadakis, Xiu - The Weiner - Askey Polynomial Chaos for Stochastic Differential Equations.pdf` | 26 | ingested → [[Wiener-Askey chaos (Xiu 2002)]] |  |

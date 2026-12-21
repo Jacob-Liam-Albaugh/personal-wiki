@@ -101,12 +101,14 @@ The common auxiliary-filter shortcut, a point estimate $g(y_n\mid\mu(x_{n-1}))$ 
 ## Connections
 - [[Particle filter]]: the book's bootstrap filter is the $q=f$ case with resampling at every step.
 - [[Particle filter tutorial (Dhayalkar 2025)]]: gentler; read it first if importance sampling is new.
+- [[Particle filter tutorial (Arulampalam 2002)]]: pseudo-code for the SIR, auxiliary and regularised filters; read it between the two.
 - [[Particle MCMC (Andrieu 2010)]]: takes up the unknown-parameter problem left open here, by running SMC inside MCMC.
 - [[SMC² (Chopin 2013)]]: the same problem with a second SMC over the parameters.
 - [[Kalman filter]]: exact building block of the Rao-Blackwellised filter.
-- Not in wiki: Gordon, Salmond & Smith 1993 (bootstrap filter); Arulampalam et al. 2002 (tutorial); Pitt & Shephard 1999 (auxiliary filter); Gilks & Berzuini 2001 (resample-move); Doucet, Briers & Senecal 2006 (block sampling); Del Moral 2004 (convergence theory).
+- Not in wiki: Gordon, Salmond & Smith 1993 (bootstrap filter); Pitt & Shephard 1999 (auxiliary filter); Gilks & Berzuini 2001 (resample-move); Doucet, Briers & Senecal 2006 (block sampling); Del Moral 2004 (convergence theory).
 
 %% refs:start %%
+**Cites in this wiki**: [[Particle filter tutorial (Arulampalam 2002)]]
 **Cited by in this wiki**: [[Particle MCMC (Andrieu 2010)]]
 %% refs:end %%
 
@@ -118,4 +120,4 @@ The common auxiliary-filter shortcut, a point estimate $g(y_n\mid\mu(x_{n-1}))$ 
 ## Related pages
 - [[Particle filter]] · [[Kalman filter]] · [[Stochastic state-space model]]
 - [[Particle MCMC]] · [[Markov chain Monte Carlo]]
-- [[Particle filter tutorial (Dhayalkar 2025)]] · [[Particle MCMC (Andrieu 2010)]] · [[SMC² (Chopin 2013)]]
+- [[Particle filter tutorial (Dhayalkar 2025)]] · [[Particle filter tutorial (Arulampalam 2002)]] · [[Particle MCMC (Andrieu 2010)]] · [[SMC² (Chopin 2013)]]
