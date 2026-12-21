@@ -82,9 +82,10 @@ Conditional sampling can be sharpened at the cost of diversity:
 - [[EDM2 (Karras 2024)]]: magnitude-preserving U-Net and post-hoc EMA (Table 1 p. 2, §3).
 - [[Min-SNR weighting (Hang 2023)]]: timesteps as conflicting tasks; clipped-SNR loss weight.
 - [[FunDiff (Wang 2026)]]: latent rectified flow over a function autoencoder; physics in the decoder (Fig. 1 p. 5).
+- [[Diffusion system identification (Hänseroth 2026)]]: a conditional VE diffusion over parameters, states and measurements of a state-space model, with a Markov attention mask (§4).
 
 **Sources**: `papers/Stochastic Methods/Kingma, Song, Sohl-Dickstein, Kumar, Ermon, Poole - Score-Based Generative Modeling Through Stochastic Differential Equations.pdf`, `papers/IFT/Wang - Generative priors for spatiotemporal turbulence.pdf`, `papers/Diffusion/Ho, Jain, Abbeel - Denoising Diffusion Probabilistic Models.pdf`, `papers/Diffusion/Nakkiran, Bradley, Zhou, Advani - Step-by-Step Diffusion An Elementary Tutorial.pdf`, `papers/Diffusion/de Albuquerque, Pearson - Inflationary Flows Calibrated Bayesian Inference with Diffusion-Based Models.pdf`, `papers/Diffusion/Chen, Lipman, Ben-Hamu - Flow Matching Tutorial.pdf`.
-**Last updated**: 2026-11-11
+**Last updated**: 2026-12-21
 
 ---
 

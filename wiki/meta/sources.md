@@ -51,6 +51,7 @@ Regenerate the file list when files are added; keep the status column in sync on
 | `Akhound-Sadegh, Rector-Brooks, Bose et al - Iterated Denoising Energy Matching for Sampling from Boltzmann Densities.pdf` | 27 | ingested → [[iDEM (Akhound-Sadegh 2024)]] | from USB (`akhound-sadegh24a.pdf`); appendix not read |
 | `Chen, Lipman, Ben-Hamu - Flow Matching Tutorial.pdf` | 175 | ingested → [[Flow matching tutorial (Chen 2024)]] | NeurIPS 2024 tutorial slides; text extraction only |
 | `Hang et al - Efficient Diffusion Training via Min-SNR Weighting Strategy.pdf` | 11 | ingested → [[Min-SNR weighting (Hang 2023)]] | from `Hang_Efficient_Diffusion_Training_via_Min-SNR_Weighting_Strategy_ICCV_2023_paper.pdf`; added 2026-11-30 |
+| `Hanseroth, Wahlstrom, Schon, Seel, Ewering - Conditional Diffusion Models for Amortized Bayesian System Identification.pdf` | 8 | ingested → [[Diffusion system identification (Hänseroth 2026)]] | from USB; added 2026-12-21 |
 | `Ho, Jain, Abbeel - Denoising Diffusion Probabilistic Models.pdf` | 25 | ingested → [[DDPM (Ho 2020)]] |  |
 | `Ho, Salimans - Classifier-Free Diffusion Guidance.pdf` | 14 | ingested → [[Classifier-free guidance (Ho 2022)]] |  |
 | `Karras et al - Analyzing and Improving the Training Dynamics of Diffusion Models.pdf` | 11 | ingested → [[EDM2 (Karras 2024)]] | from `Karras_Analyzing_and_Improving_the_Training_Dynamics_of_Diffusion_Models_CVPR_2024_paper.pdf`; added 2026-11-30 |

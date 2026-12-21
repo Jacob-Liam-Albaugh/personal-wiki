@@ -32,6 +32,7 @@ tags: [bayesian, vi, ml]
 ## Where it appears
 - [[Amortized VI for inverse problems (Karumuri 2024)]]: guides trained on simulated datasets for inverse problems.
 - [[Amortized VI when and why (Margossian 2024)]]: theory of when amortization costs nothing.
+- [[Diffusion system identification (Hänseroth 2026)]]: amortized with a conditional diffusion model, not a variational guide; its parameter posteriors stay too wide on long records (§5.3).
 - [[VAE paper (Kingma 2014)]] · [[Intro to VAEs (Kingma 2019)]] (p. 4 coins "amortized inference"): the VAE encoder.
 - Inverse kinematics example: guide $q_\phi(\xi|y)=\mathcal N(\mu_\phi(y),L_\phi L_\phi^T)$ with three MLPs, trained on prior samples. Discusses mode seeking and variational versus amortization gap. (source: `inverse/hbayes/04_amortized_vi.ipynb`; [[Hierarchical Bayesian model]])
 - Duffing oscillator: AVI is much faster at inference but its solution space is a subset of per-dataset VI. (source: `inverse/odes/03_dyn_system_multiple_traj.ipynb`; [[Identifiability]])
@@ -40,7 +41,7 @@ tags: [bayesian, vi, ml]
 - [[Amortized VI systematic review (Ganguly 2023)]]: review of amortized VI; amortization, approximation and inference gaps, semi-amortized refinement, posterior collapse.
 **Covered in**: ASML book inverse/hbayes (ME 697 4.4)
 **Sources**: `papers/Bayesian/Margossian, Blei - Amortized Variational Inference When & Why.pdf`, `papers/Bayesian/Bilionis, Karumuri - Learning to solve Baysian inverse problems An Amortizeed Variational Inferece approach useing Gaussian and Flow guides.pdf`.
-**Last updated**: 2026-11-06
+**Last updated**: 2026-12-21
 
 ---
 

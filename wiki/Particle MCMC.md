@@ -35,6 +35,7 @@ Reusing the stored $\hat Z$ is what keeps the chain exact, because the particle 
 - Cost per iteration is a full particle filter run.
 - Two sibling samplers come from the same paper: PIMH, which samples the path only, and particle Gibbs, which alternates parameters and path using a conditional particle filter (source: [[Particle MCMC (Andrieu 2010)]], pp. 276–278).
 - [[SMC² (Chopin 2013)]] uses the PMMH kernel as the rejuvenation move inside a sequential sampler over parameters.
+- [[Diffusion system identification (Hänseroth 2026)]] trains a diffusion model to replace the rerun for each record: over ten times faster to sample, but the parameter error is two to five times larger (§5.3).
 
 **Wiki note**: in the notebook the code passes `s_0` in the control slot of `Duffing(...)`, and the markdown ratio has a stray parenthesis and no hat on $Z'$.
 

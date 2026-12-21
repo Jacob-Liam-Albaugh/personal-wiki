@@ -180,6 +180,7 @@ Sub-wikis, which overlap: [[Classes wiki.base|Classes]] (ECE and Bilionis course
 | [[EDM2 (Karras 2024)]] | paper | Analyzing and Improving the Training Dynamics of Diffusion Models (Karras 2024) |
 | [[Improved DDPM (Nichol 2021)]] | paper | Improved Denoising Diffusion Probabilistic Models (Nichol 2021) |
 | [[Min-SNR weighting (Hang 2023)]] | paper | Efficient Diffusion Training via Min-SNR Weighting Strategy (Hang 2023) |
+| [[Diffusion system identification (Hänseroth 2026)]] | paper | Conditional Diffusion Models for Amortized Bayesian System Identification (Hänseroth 2026) |
 | [[Fourier space diffusion (Falck 2025)]] | paper | A Fourier Space Perspective on Diffusion Models (Falck 2025) |
 | [[Monte Carlo bounding for stochastic programs (Mak 1999)]] | paper | Monte Carlo bounding for stochastic programs (Mak 1999) |
 | [[NCSNv2 (Song 2020)]] | paper | Improved Techniques for Training Score-Based Generative Models (Song 2020) |

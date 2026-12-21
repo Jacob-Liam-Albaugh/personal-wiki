@@ -123,7 +123,7 @@ The transition density has no closed form but can be simulated, so the prior dyn
 - Not in wiki: Beaumont (2003) and Andrieu and Roberts (2009), the pseudo-marginal approach; Del Moral (2004), *Feynman-Kac Formulae*.
 
 %% refs:start %%
-**Cited by in this wiki**: [[Neural information field filter (Hao 2025)]], [[RMHMC (Girolami 2011)]], [[SMC² (Chopin 2013)]]
+**Cited by in this wiki**: [[Diffusion system identification (Hänseroth 2026)]], [[Neural information field filter (Hao 2025)]], [[RMHMC (Girolami 2011)]], [[SMC² (Chopin 2013)]]
 %% refs:end %%
 
 **Sources**: `papers/Stochastic Methods/Andrieu, Doucet, Holenstein - Particle Markov Chain Monte Carlo Methods.pdf`.
@@ -135,3 +135,4 @@ The transition density has no closed form but can be simulated, so the prior dyn
 - [[Particle MCMC]] · [[Particle filter]] · [[Stochastic state-space model]]
 - [[Markov chain Monte Carlo]] · [[Metropolis-Hastings correction]]
 - [[SMC² (Chopin 2013)]] · [[Particle filter tutorial (Dhayalkar 2025)]]
+- [[Diffusion system identification (Hänseroth 2026)]]: uses PMMH as its reference

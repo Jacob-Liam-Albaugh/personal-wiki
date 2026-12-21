@@ -333,3 +333,7 @@
 - [[Particle MCMC (Andrieu 2010)]]: PIMH, PMMH and particle Gibbs; exact for any number of particles; nonlinear state-space and stochastic volatility examples. Printed discussion not read.
 - Replaced the unverified unbiased-likelihood claims on Particle MCMC and Particle filter with page citations.
 - Back-links on SMC² (Chopin 2013), Particle filter tutorial (Dhayalkar 2025), Stochastic state-space model, Markov chain Monte Carlo and Metropolis-Hastings correction. Removed from [[wanted-papers]].
+
+## [2026-12-21] ingest | Hänseroth 2026 (diffusion system identification)
+- [[Diffusion system identification (Hänseroth 2026)]]: one conditional diffusion model for joint inference and reconstruction in state-space models; Markov attention mask; state posteriors hold on longer records, parameter posteriors stay too wide.
+- Back-links on Particle MCMC, Particle MCMC (Andrieu 2010), Stochastic state-space model, Diffusion models, Amortized VI, Bayesian inverse problems, Diffusion posterior sampling and Score matching.

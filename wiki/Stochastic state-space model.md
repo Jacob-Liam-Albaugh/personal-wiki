@@ -49,6 +49,7 @@ centered at the Euler step, and only $x$ is observed with noise standard deviati
 | Smoothing | $p(x_t\mid y_{1:T})$ | bootstrap smoother |
 | Point calibration | $\arg\max_\theta p_\theta(y_{1:T})$ | [[Expectation-maximization]] |
 | Posterior calibration | $p(\theta\mid y_{1:T})$ | [[Particle MCMC]] |
+| Any of these, amortized | $p(v_u\mid v_o)$ | [[Diffusion system identification (Hänseroth 2026)]] |
 
 The likelihood $p_\theta(y_{1:T})$ is an integral over all state paths, which is why exact calibration is hard.
 
