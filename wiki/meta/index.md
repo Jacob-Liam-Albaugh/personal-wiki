@@ -219,6 +219,7 @@ Sub-wikis, which overlap: [[Classes wiki.base|Classes]] (ECE and Bilionis course
 | [[Noise schedule]] | concept | Noise schedule |
 | [[Ornstein-Uhlenbeck process]] | definition | Ornstein-Uhlenbeck process |
 | [[Particle filter]] | method | Particle filter |
+| [[Particle filter tutorial (Dhayalkar 2025)]] | paper | Particle filter made simple: a beginner guide |
 | [[Riemannian manifold HMC]] | method | Riemannian manifold HMC |
 | [[Sample average approximation]] | method | Sample average approximation and optimality-gap bounds |
 | [[SG-MCMC]] | concept | Stochastic-gradient MCMC |

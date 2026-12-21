@@ -28,6 +28,7 @@ The bootstrap smoother keeps whole trajectories and conditions on all data, givi
 > The smoother beats the filter, most for the hidden velocity at early times, and more so with larger observation noise (source: 03_smoother.ipynb).
 
 ## Notes
+- Beginner walk-through of the same bootstrap (SIR) filter, with the importance-sampling derivation, ESS-triggered resampling and a hand-worked five-particle example: [[Particle filter tutorial (Dhayalkar 2025)]].
 - Generic limits: weight degeneracy in high dimensions, cost grows with $N$ **[unverified]**.
 - The smoother is the E-step workhorse of [[Expectation-maximization]].
 - In the linear-Gaussian case the [[Kalman filter]] is exact and cheaper.
@@ -35,9 +36,9 @@ The bootstrap smoother keeps whole trajectories and conditions on all data, givi
 
 **Examples**: [[Duffing oscillator examples]] (see [[Examples catalogue]])
 **Covered in**: ASML book sinverse/fs (ME 697 6.2)
-**Sources**: `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/sinverse/fs/02_filter.ipynb`, `03_smoother.ipynb`, `01_reading.md` (heading "Particle Filters" only), `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/sinverse/fs/intro.md`.
+**Sources**: `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/sinverse/fs/02_filter.ipynb`, `03_smoother.ipynb`, `01_reading.md` (heading "Particle Filters" only), `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/sinverse/fs/intro.md`; `papers/Stochastic Methods/Dhayalkar - Particle Filter Made Simple.pdf`.
 **Further reading**: Särkkä 2013 ch. 7 (particle filter), ch. 11 (particle smoothers), `text_books/Machine Learning & Statistics/Sarkka - Bayseian Filtering and Smoothing.pdf`; Murphy PML2 ch. 13 (SMC), `text_books/Machine Learning & Statistics/Murphy - Probabilistic Machine Learning Advanced Topics.pdf`.
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-21
 
 ---
 
@@ -45,3 +46,4 @@ The bootstrap smoother keeps whole trajectories and conditions on all data, givi
 - [[Stochastic state-space model]] · [[Kalman filter]] · [[Expectation-maximization]] · [[Particle MCMC]]
 - [[Markov chain Monte Carlo]] · [[Euler-Maruyama method]]
 - [[IFT state and parameter estimation (Hao 2024)]]
+- [[Particle filter tutorial (Dhayalkar 2025)]]

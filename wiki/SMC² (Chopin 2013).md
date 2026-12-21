@@ -87,3 +87,4 @@ p(y_{1:t})   (evidence)
 - [[Stochastic state-space model]]
 - [[Markov chain Monte Carlo]]
 - [[IFT state and parameter estimation (Hao 2024)]]
+- [[Particle filter tutorial (Dhayalkar 2025)]]

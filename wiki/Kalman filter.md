@@ -71,3 +71,4 @@ The Wiener filter is the Gaussian posterior mean for a linear measurement; the M
 - [[Particle filter]] · [[Stochastic state-space model]] · [[Ornstein-Uhlenbeck process]] · [[Gaussian process]]
 - [[IFT state and parameter estimation (Hao 2024)]]
 - [[Wiener filter]] · [[Wiener process]]
+- [[Particle filter tutorial (Dhayalkar 2025)]]

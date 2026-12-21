@@ -321,3 +321,7 @@
 - [[Agent harnesses (Reimer 2026)]]: a harness is a lens from a socket and its own coordination state to an external interface; it lives in the category Harn, with sequential, parallel, state-holding and hierarchical composition. Harn has no products or coproducts (Thm. B.7). Chat, tools, Bash, skills and an autoresearch harness whose best score never regresses for any model (Prop. 7.1).
 - Pierce, Basic Category Theory for Computer Scientists, added to text_books/Mathmatics/Category Theory; folded into [[Category]], [[Functor]], [[Natural transformation]], [[Adjunction]] and [[Universal property]], with new pages [[Cartesian closed category]] and [[F-algebra]]. Book page = PDF page minus 12.
 - Back-links on Polynomial equipment interfaces (Bilionis 2026), Dependent lens, Dynamical system as lens, Polynomial functor, Moore machine and Poly product.
+
+## [2026-12-21] ingest | Dhayalkar 2025 (particle filter tutorial)
+- [[Particle filter tutorial (Dhayalkar 2025)]]: beginner mini-book on the bootstrap (SIR) particle filter; importance-sampling derivation, ESS with resampling below N/2, hand-worked 5-particle 1D example and Python for 2D constant-velocity tracking. arXiv:2511.01281.
+- Back-links on Particle filter, Kalman filter, Stochastic state-space model and SMC² (Chopin 2013).
