@@ -70,7 +70,7 @@ The paper notes a trade-off: resampling too rarely lets degeneracy grow, and res
 - [[Particle filter]]: the wiki's method page, built on the ME 697 bootstrap filter in `dax`. This tutorial gives the same algorithm with a slower derivation.
 - [[Kalman filter]]: the linear-Gaussian baseline the paper starts from.
 - [[Stochastic state-space model]]: the model class being filtered.
-- [[SMC² (Chopin 2013)]] and [[Particle MCMC]]: what to read next for parameter estimation with particle filters.
+- [[SMC² (Chopin 2013)]], [[Particle MCMC]] and [[Particle MCMC (Andrieu 2010)]]: what to read next for parameter estimation with particle filters.
 - Not in wiki: Gordon, Salmond, Smith (1993); Arulampalam et al. (2002); Doucet, de Freitas, Gordon (2001).
 
 **Sources**: `papers/Stochastic Methods/Dhayalkar - Particle Filter Made Simple.pdf`.
@@ -85,3 +85,4 @@ The paper notes a trade-off: resampling too rarely lets degeneracy grow, and res
 - [[State space model]]
 - [[SMC² (Chopin 2013)]]
 - [[Particle MCMC]]
+- [[Particle MCMC (Andrieu 2010)]]

@@ -328,3 +328,8 @@
 
 ## [2026-12-21] wanted | Andrieu 2010 (particle MCMC)
 - Added to [[wanted-papers]] under "Added by hand": the one particle filter paper named in ME 697 Module 7 (lecture 7.3.4). `make refs` now keeps that section.
+
+## [2026-12-21] ingest | Andrieu 2010 (particle MCMC)
+- [[Particle MCMC (Andrieu 2010)]]: PIMH, PMMH and particle Gibbs; exact for any number of particles; nonlinear state-space and stochastic volatility examples. Printed discussion not read.
+- Replaced the unverified unbiased-likelihood claims on Particle MCMC and Particle filter with page citations.
+- Back-links on SMC² (Chopin 2013), Particle filter tutorial (Dhayalkar 2025), Stochastic state-space model, Markov chain Monte Carlo and Metropolis-Hastings correction. Removed from [[wanted-papers]].

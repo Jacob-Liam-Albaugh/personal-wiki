@@ -197,6 +197,7 @@ Regenerate the file list when files are added; keep the status column in sync on
 | `Chopin, Jacob, Papaspiliopoulos - SMC2 An efficient algorithm for sequential analysis of state space models.pdf` | 30 | ingested → [[SMC² (Chopin 2013)]] | from the JRSS-B download (filename says 2012; published 2013) |
 | `Deheuvels - Karhunen-Loeve Expantions of mean-centered Wiener Processes.pdf` | 15 | ingested → [[KL expansions of the Wiener process (Deheuvels 2006)]] |  |
 | `Dhayalkar - Particle Filter Made Simple.pdf` | 26 | ingested → [[Particle filter tutorial (Dhayalkar 2025)]] |  |
+| `Andrieu, Doucet, Holenstein - Particle Markov Chain Monte Carlo Methods.pdf` | 74 | ingested → [[Particle MCMC (Andrieu 2010)]] |  |
 | `Einstein - Brownian Movement.pdf` | 11 | ingested → [[Brownian movement (Einstein 1905)]] |  |
 | `Karniadakis, Xiu - The Weiner - Askey Polynomial Chaos for Stochastic Differential Equations.pdf` | 26 | ingested → [[Wiener-Askey chaos (Xiu 2002)]] |  |
 | `Kingma, Song, Sohl-Dickstein, Kumar, Ermon, Poole - Score-Based Generative Modeling Through Stochastic Differential Equations.pdf` | 36 | ingested → [[Score SDE (Song 2021)]] |  |

@@ -70,20 +70,22 @@ p(y_{1:t})   (evidence)
 ## Connections
 - Fulop and Li (2011) found a similar algorithm independently. Software: py-smc2.
 - Baseline in [[IFT state and parameter estimation (Hao 2024)]] (500 θ × 1000 x particles).
-- Builds on [[Particle filter]] and [[Particle MCMC]].
+- Builds on [[Particle filter]] and [[Particle MCMC]]; the PMMH move and its exactness proof are in [[Particle MCMC (Andrieu 2010)]].
 
 %% refs:start %%
+**Cites in this wiki**: [[Particle MCMC (Andrieu 2010)]]
 **Cited by in this wiki**: [[IFT for UQ of differential equations (Hao 2024)]], [[IFT state and parameter estimation (Hao 2024)]], [[Neural information field filter (Hao 2025)]]
 %% refs:end %%
 
 **Sources**: `papers/Stochastic Methods/Chopin, Jacob, Papaspiliopoulos - SMC2 An efficient algorithm for sequential analysis of state space models.pdf`.
-**Last updated**: 2026-11-21
+**Last updated**: 2026-12-21
 
 ---
 
 ## Related pages
 - [[Particle filter]]
 - [[Particle MCMC]]
+- [[Particle MCMC (Andrieu 2010)]]
 - [[Stochastic state-space model]]
 - [[Markov chain Monte Carlo]]
 - [[IFT state and parameter estimation (Hao 2024)]]

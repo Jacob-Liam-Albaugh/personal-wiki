@@ -17,7 +17,7 @@ A sequential Monte Carlo method for filtering in a [[Stochastic state-space mode
 > 2. Weight: $w^{(i)}\propto p_\theta(y_t\mid x_t^{(i)})$.
 > 3. Resample particles in proportion to $w^{(i)}$.
 
-The weighted particle set approximates $p(x_t\mid y_{1:t})$. The average weight at each step multiplies into an unbiased estimate $\hat Z$ of the likelihood $p_\theta(y_{1:T})$ **[unverified here: standard SMC fact, used by [[Particle MCMC]]]**.
+The weighted particle set approximates $p(x_t\mid y_{1:t})$. The average weight at each step multiplies into an unbiased estimate $\hat Z$ of the likelihood $p_\theta(y_{1:T})$ (source: [[Particle MCMC (Andrieu 2010)]], pp. 297–298, citing Del Moral 2004). [[Particle MCMC]] relies on this.
 
 ## Smoother
 The bootstrap smoother keeps whole trajectories and conditions on all data, giving $p(x_t\mid y_{1:T})$. The book uses 1000 trajectories (source: 03_smoother.ipynb).
@@ -36,7 +36,7 @@ The bootstrap smoother keeps whole trajectories and conditions on all data, givi
 
 **Examples**: [[Duffing oscillator examples]] (see [[Examples catalogue]])
 **Covered in**: ASML book sinverse/fs (ME 697 6.2)
-**Sources**: `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/sinverse/fs/02_filter.ipynb`, `03_smoother.ipynb`, `01_reading.md` (heading "Particle Filters" only), `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/sinverse/fs/intro.md`; `papers/Stochastic Methods/Dhayalkar - Particle Filter Made Simple.pdf`.
+**Sources**: `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/sinverse/fs/02_filter.ipynb`, `03_smoother.ipynb`, `01_reading.md` (heading "Particle Filters" only), `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/sinverse/fs/intro.md`; `papers/Stochastic Methods/Dhayalkar - Particle Filter Made Simple.pdf`; `papers/Stochastic Methods/Andrieu, Doucet, Holenstein - Particle Markov Chain Monte Carlo Methods.pdf`.
 **Further reading**: Särkkä 2013 ch. 7 (particle filter), ch. 11 (particle smoothers), `text_books/Machine Learning & Statistics/Sarkka - Bayseian Filtering and Smoothing.pdf`; Murphy PML2 ch. 13 (SMC), `text_books/Machine Learning & Statistics/Murphy - Probabilistic Machine Learning Advanced Topics.pdf`.
 **Last updated**: 2026-12-21
 
@@ -46,4 +46,4 @@ The bootstrap smoother keeps whole trajectories and conditions on all data, givi
 - [[Stochastic state-space model]] · [[Kalman filter]] · [[Expectation-maximization]] · [[Particle MCMC]]
 - [[Markov chain Monte Carlo]] · [[Euler-Maruyama method]]
 - [[IFT state and parameter estimation (Hao 2024)]]
-- [[Particle filter tutorial (Dhayalkar 2025)]]
+- [[Particle filter tutorial (Dhayalkar 2025)]] · [[Particle MCMC (Andrieu 2010)]]

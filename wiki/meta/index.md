@@ -220,6 +220,7 @@ Sub-wikis, which overlap: [[Classes wiki.base|Classes]] (ECE and Bilionis course
 | [[Ornstein-Uhlenbeck process]] | definition | Ornstein-Uhlenbeck process |
 | [[Particle filter]] | method | Particle filter |
 | [[Particle filter tutorial (Dhayalkar 2025)]] | paper | Particle filter made simple: a beginner guide |
+| [[Particle MCMC (Andrieu 2010)]] | paper | Particle MCMC: PIMH, PMMH and particle Gibbs, exact for any number of particles |
 | [[Riemannian manifold HMC]] | method | Riemannian manifold HMC |
 | [[Sample average approximation]] | method | Sample average approximation and optimality-gap bounds |
 | [[SG-MCMC]] | concept | Stochastic-gradient MCMC |
