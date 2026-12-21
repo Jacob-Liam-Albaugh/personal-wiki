@@ -6,7 +6,7 @@ import fitz
 from letter import convert, fingerprint, status
 from authors import firsts, norm, split_names
 from inbox import best_wanted, existing, filename, ref_surnames
-from refs import matches, software, words
+from refs import by_hand, matches, software, words
 from wikis import memberships, write
 
 ddpm = dict(first="ho", title="DDPM Denoising diffusion probabilistic models", year="2020", file="x.pdf")
@@ -69,4 +69,7 @@ with tempfile.TemporaryDirectory() as t:
     assert write(f, ["ml"]) and f.read_text() == "---\ntype: concept\narea: ml\nwikis: [ml]\n---\nbody\n"
     assert not write(f, ["ml"])
     assert write(f, []) and f.read_text() == "---\ntype: concept\narea: ml\n---\nbody\n"
+hand = "## Added by hand\n\n| a |\n\n"
+assert by_hand(f"| row |\n\n{hand}**Last updated**: 2026-01-01\n") == hand
+assert by_hand("| row |\n\n**Last updated**: 2026-01-01\n") == ""
 print("ok")

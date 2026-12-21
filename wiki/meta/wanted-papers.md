@@ -27,4 +27,12 @@ Link is the publisher DOI where Crossref finds a confident title match, else arX
 | 4 | 1997 |  13  Sepp Hochreiter and Jürgen Schmidhuber. Long short-term memory. Neural computation, 9(8):1735–1780, 1997. | [DOI](https://doi.org/10.1162/neco.1997.9.8.1735) | [[Attention is all you need (Vaswani 2017)]], [[Diesel PM as OU process (Bolt 2026)]], [[Mamba (Gu 2023)]], [[SINDy autoencoders (Champion 2019)]] |
 | 4 | 2019 |  55  Yang Song and Stefano Ermon. Generative modeling by estimating gradients of the data distribution. In Advances in Neural Information Processing Systems, pages 11895–11907, 2019. | [Scholar](https://scholar.google.com/scholar?q=%5B55%5D+Yang+Song+and+Stefano+Ermon.+Generative+modeling+by+estimating+gradients+of+the+data+distribution.+In+Advances+in+Neural+Information+Processing+Systems%2C+pages+11895%E2%80%9311907%2C+2019.) | [[DDPM (Ho 2020)]], [[EDM2 (Karras 2024)]], [[Min-SNR weighting (Hang 2023)]], [[NCSNv2 (Song 2020)]] |
 
+## Added by hand
+
+Kept when the table above is regenerated. Delete a row once its paper is ingested.
+
+| Year | Reference | Link | Wanted for |
+|---|---|---|---|
+| 2010 | Christophe Andrieu, Arnaud Doucet, and Roman Holenstein. Particle Markov chain Monte Carlo methods. Journal of the Royal Statistical Society: Series B, 72(3):269–342, 2010. | [DOI](https://doi.org/10.1111/j.1467-9868.2009.00736.x) | [[Particle MCMC]]: named in ME 697 lecture 7.3.4 for the theory and the unbiased-likelihood proof |
+
 **Last updated**: 2026-12-21

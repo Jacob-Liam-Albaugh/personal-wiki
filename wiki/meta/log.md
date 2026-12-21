@@ -325,3 +325,6 @@
 ## [2026-12-21] ingest | Dhayalkar 2025 (particle filter tutorial)
 - [[Particle filter tutorial (Dhayalkar 2025)]]: beginner mini-book on the bootstrap (SIR) particle filter; importance-sampling derivation, ESS with resampling below N/2, hand-worked 5-particle 1D example and Python for 2D constant-velocity tracking. arXiv:2511.01281.
 - Back-links on Particle filter, Kalman filter, Stochastic state-space model and SMC² (Chopin 2013).
+
+## [2026-12-21] wanted | Andrieu 2010 (particle MCMC)
+- Added to [[wanted-papers]] under "Added by hand": the one particle filter paper named in ME 697 Module 7 (lecture 7.3.4). `make refs` now keeps that section.
