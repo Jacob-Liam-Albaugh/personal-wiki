@@ -87,7 +87,7 @@ The common auxiliary-filter shortcut, a point estimate $g(y_n\mid\mu(x_{n-1}))$ 
 | Generalised two-filter (eq. 50) | $O(N^2T)$, reducible to $O(NT)$ | best when later data move the estimate a lot |
 
 ## Results
-- **Why resampling matters** (pp. 12, 17): for a product of normals with proposal variance 1.2 and $n=1000$, a relative variance of 0.01 needs about $2\times10^{23}$ particles without resampling and about $10^4$ with it. The authors say this factorised target flatters SMC.
+- **Why resampling matters** (pp. 12, 17): for a product of normals with proposal variance 1.2 and $n=1000$, a relative variance of 0.01 needs about 2×10²³ particles without resampling and about 10,000 with it. The authors say this factorised target flatters SMC.
 - **Stochastic volatility, 1000 particles** (Figs. 2-6): without resampling, a few tens of particles carry the weight by step 10 and one dominates by step 50. With resampling the filter tracks well, but smoothed estimates of early states from the same particles are unreliable.
 - **Convergence** (pp. 16-18): under mixing conditions the relative variance of the likelihood estimate is bounded by $C\,n/N$ and the error of the filtering marginal does not grow with $n$. The constants typically grow polynomially or exponentially with the state dimension.
 
