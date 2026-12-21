@@ -337,3 +337,8 @@
 ## [2026-12-21] ingest | Hänseroth 2026 (diffusion system identification)
 - [[Diffusion system identification (Hänseroth 2026)]]: one conditional diffusion model for joint inference and reconstruction in state-space models; Markov attention mask; state posteriors hold on longer records, parameter posteriors stay too wide.
 - Back-links on Particle MCMC, Particle MCMC (Andrieu 2010), Stochastic state-space model, Diffusion models, Amortized VI, Bayesian inverse problems, Diffusion posterior sampling and Score matching.
+
+## [2026-12-21] ingest | Doucet & Johansen 2008 (particle filtering and smoothing tutorial)
+- [[Particle filtering and smoothing tutorial (Doucet 2008)]]: particle filters as one generic SMC algorithm; proposals, auxiliary filter, resample-move, block sampling, Rao-Blackwellisation, smoothing. Known parameters only.
+- Replaced the unverified limits on Particle filter with page citations.
+- Back-links on Particle filter, Stochastic state-space model, Particle MCMC (Andrieu 2010), Particle filter tutorial (Dhayalkar 2025) and Kalman filter.

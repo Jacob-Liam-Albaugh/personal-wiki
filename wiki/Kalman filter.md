@@ -54,6 +54,7 @@ $$
 - Exact for linear drift with additive Gaussian noise, such as an [[Ornstein-Uhlenbeck process]] observed with Gaussian noise.
 - The stochastic Duffing oscillator of [[Particle filter]] has the cubic term $\beta x^3$, so the state law is non-Gaussian and the book uses a bootstrap [[Particle filter]]. Extended and unscented Kalman filters are Gaussian approximations of that case **[unverified]**.
 - The Gaussian marginal likelihood from the filter's innovations makes [[Expectation-maximization]] and likelihood calibration exact in the linear case.
+- Rao-Blackwellised particle filters run one Kalman filter per particle for the linear Gaussian part of a model ([[Particle filtering and smoothing tutorial (Doucet 2008)]] §4.6).
 - The smoothing analogue is the Rauch-Tung-Striebel smoother **[unverified]**.
 
 **Examples**: [[Forced damped oscillator (Kalman)]] · [[Object tracking point mass]] (see [[Examples catalogue]])
@@ -63,7 +64,7 @@ The Wiener filter is the Gaussian posterior mean for a linear measurement; the M
 **Covered in**: ASML book sinverse/fs (ME 697 6.2); Enßlin IT & IFT chs. 5, 10.1 (pp. 79-82, 115)
 **Sources**: none in `text_books/Machine Learning & Statistics/advanced-scientific-machine-learning/book/`; context from `sinverse/fs/intro.md`, `text_books/Machine Learning & Statistics/Ensslin - Information Theory & Information Field Theory.pdf`.
 **Further reading**: Särkkä 2013 ch. 4 (KF), ch. 5 (EKF, UKF), ch. 6 (Gaussian filters), ch. 8 (RTS smoother), `text_books/Machine Learning & Statistics/Sarkka - Bayseian Filtering and Smoothing.pdf`; Murphy PML2 ch. 8, `text_books/Machine Learning & Statistics/Murphy - Probabilistic Machine Learning Advanced Topics.pdf`; ME 539 book ch. 20, `text_books/Machine Learning & Statistics/intro-to-scientific-machine-learning/intro-to-scientific-machine-learning.pdf`.
-**Last updated**: 2026-11-21
+**Last updated**: 2026-12-21
 
 ---
 
@@ -71,4 +72,4 @@ The Wiener filter is the Gaussian posterior mean for a linear measurement; the M
 - [[Particle filter]] · [[Stochastic state-space model]] · [[Ornstein-Uhlenbeck process]] · [[Gaussian process]]
 - [[IFT state and parameter estimation (Hao 2024)]]
 - [[Wiener filter]] · [[Wiener process]]
-- [[Particle filter tutorial (Dhayalkar 2025)]]
+- [[Particle filter tutorial (Dhayalkar 2025)]] · [[Particle filtering and smoothing tutorial (Doucet 2008)]]

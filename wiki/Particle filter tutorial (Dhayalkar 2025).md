@@ -86,3 +86,4 @@ The paper notes a trade-off: resampling too rarely lets degeneracy grow, and res
 - [[SMC² (Chopin 2013)]]
 - [[Particle MCMC]]
 - [[Particle MCMC (Andrieu 2010)]]
+- [[Particle filtering and smoothing tutorial (Doucet 2008)]]: the next step up

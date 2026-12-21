@@ -120,9 +120,11 @@ The transition density has no closed form but can be simulated, so the prior dyn
 - [[SMC² (Chopin 2013)]]: uses the PMMH kernel as the rejuvenation move in a sequential sampler over $\theta$.
 - [[Metropolis-Hastings correction]]: same acceptance rule, applied on the extended space.
 - [[Particle filter tutorial (Dhayalkar 2025)]]: read first if particle filters are new.
+- [[Particle filtering and smoothing tutorial (Doucet 2008)]]: the SMC background, by one of the same authors; it leaves unknown parameters open (§6).
 - Not in wiki: Beaumont (2003) and Andrieu and Roberts (2009), the pseudo-marginal approach; Del Moral (2004), *Feynman-Kac Formulae*.
 
 %% refs:start %%
+**Cites in this wiki**: [[Particle filtering and smoothing tutorial (Doucet 2008)]]
 **Cited by in this wiki**: [[Diffusion system identification (Hänseroth 2026)]], [[Neural information field filter (Hao 2025)]], [[RMHMC (Girolami 2011)]], [[SMC² (Chopin 2013)]]
 %% refs:end %%
 
@@ -134,5 +136,5 @@ The transition density has no closed form but can be simulated, so the prior dyn
 ## Related pages
 - [[Particle MCMC]] · [[Particle filter]] · [[Stochastic state-space model]]
 - [[Markov chain Monte Carlo]] · [[Metropolis-Hastings correction]]
-- [[SMC² (Chopin 2013)]] · [[Particle filter tutorial (Dhayalkar 2025)]]
+- [[SMC² (Chopin 2013)]] · [[Particle filter tutorial (Dhayalkar 2025)]] · [[Particle filtering and smoothing tutorial (Doucet 2008)]]
 - [[Diffusion system identification (Hänseroth 2026)]]: uses PMMH as its reference

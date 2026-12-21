@@ -46,7 +46,7 @@ centered at the Euler step, and only $x$ is observed with noise standard deviati
 | Task | Target | Tool |
 |---|---|---|
 | Filtering | $p(x_t\mid y_{1:t})$ | [[Particle filter]], [[Kalman filter]] if linear-Gaussian |
-| Smoothing | $p(x_t\mid y_{1:T})$ | bootstrap smoother |
+| Smoothing | $p(x_t\mid y_{1:T})$ | bootstrap smoother; options and costs in [[Particle filtering and smoothing tutorial (Doucet 2008)]] §5 |
 | Point calibration | $\arg\max_\theta p_\theta(y_{1:T})$ | [[Expectation-maximization]] |
 | Posterior calibration | $p(\theta\mid y_{1:T})$ | [[Particle MCMC]] |
 | Any of these, amortized | $p(v_u\mid v_o)$ | [[Diffusion system identification (Hänseroth 2026)]] |
@@ -69,4 +69,4 @@ The likelihood $p_\theta(y_{1:T})$ is an integral over all state paths, which is
 - [[Particle filter]] · [[Expectation-maximization]]
 - [[Kalman filter]] · [[Particle MCMC]] · [[Particle MCMC (Andrieu 2010)]] · [[Euler-Maruyama method]]
 - [[IFT state and parameter estimation (Hao 2024)]]
-- [[Particle filter tutorial (Dhayalkar 2025)]]
+- [[Particle filter tutorial (Dhayalkar 2025)]] · [[Particle filtering and smoothing tutorial (Doucet 2008)]]
