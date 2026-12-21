@@ -56,14 +56,16 @@ Data migration: for $F : C \to D$, precomposition $\Delta_F : \mathsf{Set}^D \to
 
 ## Where it appears
 
+- Pierce defines an adjunction by its unit: functors $F : C \to D$, $G : D \to C$ and $\eta : I_C \to G F$ such that each $f : X \to G(Y)$ factors as $G(f') \circ \eta_X$ for a unique $f' : F(X) \to Y$ (Def. 2.4.3, p. 47). The motivating example is free monoids (List) left adjoint to the forgetful functor. Currying is an adjunction (Ex. 2.4.8): [[Cartesian closed category]].
 Every [[Universal property]] defines an adjoint when it holds for all inputs.
 
-**Covered in**: Niu-Spivak, Polynomial Functors ch. 5 (pp. 146-148, 165); ch. 8 (pp. 315, 321-325); Fong-Spivak (Seven Sketches) ch. 3 (pp. 102-107); ch. 1 (pp. 27-34, Galois connections)
-**Sources**: Fong, Spivak, Seven Sketches (2019), ch. 1, ch. 3; Niu, Spivak, Polynomial Functors (2024), ch. 5, ch. 8; `text_books/Mathmatics/Category Theory/Spivak, Niu - Polynomial Functors.pdf`; `text_books/Mathmatics/Category Theory/Spivak, Fong - Seven Sketches in Compositionality.pdf` (ch. 1, 3).
-**Last updated**: 2026-11-06
+**Covered in**: Niu-Spivak, Polynomial Functors ch. 5 (pp. 146-148, 165); ch. 8 (pp. 315, 321-325); Fong-Spivak (Seven Sketches) ch. 3 (pp. 102-107); ch. 1 (pp. 27-34, Galois connections); Pierce §2.4 (pp. 45-52)
+**Sources**: Fong, Spivak, Seven Sketches (2019), ch. 1, ch. 3; Niu, Spivak, Polynomial Functors (2024), ch. 5, ch. 8; `text_books/Mathmatics/Category Theory/Spivak, Niu - Polynomial Functors.pdf`; `text_books/Mathmatics/Category Theory/Spivak, Fong - Seven Sketches in Compositionality.pdf` (ch. 1, 3); Pierce, Basic Category Theory for Computer Scientists (1991); `text_books/Mathmatics/Category Theory/Pierce - Basic Category Theory for Computer Scientists.pdf`.
+**Last updated**: 2026-12-21
 
 ---
 
 ## Related pages
 [[Functor]] · [[Galois connection]] · [[Universal property]] · [[Category]] · [[Natural transformation]] · [[Yoneda lemma]] · [[Cofree comonoid on a polynomial]] · [[Vertical and cartesian lens]]
 - [[Profunctor]]
+- [[Cartesian closed category]]

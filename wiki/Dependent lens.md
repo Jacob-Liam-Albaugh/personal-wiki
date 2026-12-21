@@ -64,3 +64,4 @@ tags: [category-theory]
 
 ## Related pages
 - [[Polynomial functor]] · [[Dynamical system as lens]] · [[Protocol transport along a lens]] · [[Vertical and cartesian lens]] · [[Poly parallel product]] · [[Poly composition product]]
+- [[Agent harnesses (Reimer 2026)]]

@@ -32,9 +32,9 @@ tags: [category-theory]
 
 Adjunctions have a unit and counit that are natural transformations: [[Adjunction]]. Naturality of $\mathrm{Set}$-valued diagrams over a [[Category]] is how data migration functors are compared.
 
-**Covered in**: Fong-Spivak (Seven Sketches) ch. 3 (pp. 95-101, natural transformations, functor categories, instance homomorphisms)
-**Sources**: Fong, Spivak, Seven Sketches (2019), ch. 3; file `text_books/Mathmatics/Category Theory/Spivak, Fong - Seven Sketches in Compositionality.pdf`.
-**Last updated**: 2026-11-06
+**Covered in**: Fong-Spivak (Seven Sketches) ch. 3 (pp. 95-101, natural transformations, functor categories, instance homomorphisms); Pierce §2.3 (pp. 41-45)
+**Sources**: Fong, Spivak, Seven Sketches (2019), ch. 3; file `text_books/Mathmatics/Category Theory/Spivak, Fong - Seven Sketches in Compositionality.pdf`; Pierce, Basic Category Theory for Computer Scientists (1991); `text_books/Mathmatics/Category Theory/Pierce - Basic Category Theory for Computer Scientists.pdf`.
+**Last updated**: 2026-12-21
 
 ---
 

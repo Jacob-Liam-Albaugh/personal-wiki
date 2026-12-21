@@ -46,11 +46,12 @@ Prop. 5.29 (p. 156): prop functors $\mathrm{Free}(G)\to\mathcal C$ correspond on
 
 Wiki note: a universal property that holds for all inputs assembles into an [[Adjunction]].
 
-**Covered in**: Fong-Spivak (Seven Sketches) ch. 3 (pp. 108-114, limits), ch. 6 (pp. 185-194, colimits), ch. 5 (free props)
-**Sources**: Fong, Spivak, Seven Sketches (2019), ch. 3, 5, 6; file `text_books/Mathmatics/Category Theory/Spivak, Fong - Seven Sketches in Compositionality.pdf`.
-**Last updated**: 2026-11-06
+**Covered in**: Fong-Spivak (Seven Sketches) ch. 3 (pp. 108-114, limits), ch. 6 (pp. 185-194, colimits), ch. 5 (free props); Pierce §1.4-1.9 (pp. 16-33, initial and terminal objects, products, equalizers, pullbacks, limits and colimits), §1.10 exponentials
+**Sources**: Fong, Spivak, Seven Sketches (2019), ch. 3, 5, 6; file `text_books/Mathmatics/Category Theory/Spivak, Fong - Seven Sketches in Compositionality.pdf`; Pierce, Basic Category Theory for Computer Scientists (1991); `text_books/Mathmatics/Category Theory/Pierce - Basic Category Theory for Computer Scientists.pdf`.
+**Last updated**: 2026-12-21
 
 ---
 
 ## Related pages
 [[Category]] · [[Adjunction]] · [[Functor]] · [[Yoneda lemma]] · [[Poly product]] · [[Poly coproduct]] · [[Hypergraph category]] · [[Signal flow graph]] · [[Topos]]
+- [[Cartesian closed category]]

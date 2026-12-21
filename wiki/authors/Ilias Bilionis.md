@@ -7,6 +7,7 @@ tags: []
 
 Pages in this wiki by Ilias Bilionis:
 
+- [[Agent harnesses (Reimer 2026)]]
 - [[Amortized VI for inverse problems (Karumuri 2024)]]
 - [[Communication delays in habitats (Mirfarah 2026)]]
 - [[Entropy switch (Manikkan 2026)]]

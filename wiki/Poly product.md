@@ -52,3 +52,4 @@ Wiki note: Poly also has the composition product $\triangleright$ ([[Poly compos
 
 ## Related pages
 - [[Polynomial functor]] · [[Poly coproduct]] · [[Poly parallel product]] · [[Poly composition product]] · [[Adjunction]]
+- [[Cartesian closed category]]

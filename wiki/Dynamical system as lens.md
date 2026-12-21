@@ -60,3 +60,5 @@ The special case $p = Iy^A$ is a [[Moore machine]] (Def 4.4). Further examples:
 
 ## Related pages
 - [[Polynomial functor]] · [[Dependent lens]] · [[Modeled playability]] · [[Moore machine]] · [[Polynomial comonoid]] · [[Poly composition product]]
+- [[Agent harnesses (Reimer 2026)]]
+- [[F-algebra]]

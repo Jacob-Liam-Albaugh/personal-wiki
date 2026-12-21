@@ -42,6 +42,7 @@ Regenerate the file list when files are added; keep the status column in sync on
 | File | Pages | Status | Notes |
 |---|---|---|---|
 | `Bilionis - Polynomial Equipment Interfaces and Experimental Protocols.pdf` | 16 | ingested → [[Polynomial equipment interfaces (Bilionis 2026)]] |  |
+| `Reimer, Bilionis - A Compositional Theory of Agent Harnesses.pdf` | 58 | ingested → [[Agent harnesses (Reimer 2026)]] |  |
 
 ## papers/Diffusion
 
@@ -376,6 +377,7 @@ Regenerate the file list when files are added; keep the status column in sync on
 
 | File | Pages | Status | Notes |
 |---|---|---|---|
+| `Pierce - Basic Category Theory for Computer Scientists.pdf` | 114 | ingested → [[Cartesian closed category]], [[F-algebra]] | folded into Category, Functor, Natural transformation, Adjunction, Universal property |
 | `Spivak - Poly.pdf` | 14 | ingested → [[Poly (Spivak 2020)]] |  |
 | `Spivak, Fong - Seven Sketches in Compositionality.pdf` | 354 | ingested → [[Galois connection]] |  |
 | `Spivak, Niu - Polynomial Functors.pdf` | 375 | ingested → [[Polynomial comonoid]] |  |
@@ -477,4 +479,4 @@ Cited by URL and commit; no local copy, because `text_books/` is read only.
 
 ## Totals
 
-alias: 8, ingested: 236, reference: 38
+alias: 8, ingested: 238, reference: 38

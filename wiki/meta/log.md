@@ -316,3 +316,8 @@
 - [[Mercer priors for BNNs (Alberts 2026)]]: Mercer prior, a weight prior from the GP precision operator's eigenpairs, sampled with SGLD; matches Brownian motion at about 1000 eigenpairs and 1000 neurons; motorcycle, Mauna Loa CO2 and OFI conductivity examples.
 - Alberts and Bilionis thank Sascha Ranftl (now Purdue ME) for the conversation behind the idea and cite his NeurIPS 2023 workshop paper.
 - Back-links on Neural network Gaussian process, Gaussian process, Karhunen-Loève expansion, SGLD, Information field theory, PINN, Kernel integral operator, Bayesian neural networks, Mercer's theorem, RKHS, PIFT (Alberts 2023), IFT thermal conductivity (Alberts 2026), Wide networks as GPs (Matthews 2018), SIREN, Fourier features, Brownian motion and Priors in BDL (Fortuin 2022).
+
+## [2026-12-21] ingest | Reimer 2026 (agent harnesses), Pierce 1991 (category theory book)
+- [[Agent harnesses (Reimer 2026)]]: a harness is a lens from a socket and its own coordination state to an external interface; it lives in the category Harn, with sequential, parallel, state-holding and hierarchical composition. Harn has no products or coproducts (Thm. B.7). Chat, tools, Bash, skills and an autoresearch harness whose best score never regresses for any model (Prop. 7.1).
+- Pierce, Basic Category Theory for Computer Scientists, added to text_books/Mathmatics/Category Theory; folded into [[Category]], [[Functor]], [[Natural transformation]], [[Adjunction]] and [[Universal property]], with new pages [[Cartesian closed category]] and [[F-algebra]]. Book page = PDF page minus 12.
+- Back-links on Polynomial equipment interfaces (Bilionis 2026), Dependent lens, Dynamical system as lens, Polynomial functor, Moore machine and Poly product.

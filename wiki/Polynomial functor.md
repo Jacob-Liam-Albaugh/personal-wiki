@@ -90,3 +90,4 @@ Questions 1, 9, 10, 11 in the book's closing list concern the generality of the 
 
 ## Related pages
 - [[Dependent lens]] · [[Poly coproduct]] · [[Poly product]] · [[Poly parallel product]] · [[Poly composition product]] · [[Dynamical system as lens]] · [[Yoneda lemma]] · [[Polynomial comonoid]]
+- [[Agent harnesses (Reimer 2026)]]

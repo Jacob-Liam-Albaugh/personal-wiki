@@ -276,3 +276,4 @@ Wiki notes (not from the paper): (i) no associativity or unit laws are establish
 - [[Sequential protocol composition]]
 - [[Same-position restriction lens]]
 - Background: [[Poly (Spivak 2020)]], [[Poly composition product]].
+- [[Agent harnesses (Reimer 2026)]]

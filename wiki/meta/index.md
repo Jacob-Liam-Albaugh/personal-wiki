@@ -9,13 +9,16 @@ Sub-wikis, which overlap: [[Classes wiki.base|Classes]] (ECE and Bilionis course
 | Page | Type | Title |
 |---|---|---|
 | [[Poly (Spivak 2020)]] | paper | Poly: An abundant categorical setting for mode-dependent dynamics |
+| [[Agent harnesses (Reimer 2026)]] | paper | A compositional theory of agent harnesses |
 | [[Polynomial equipment interfaces (Bilionis 2026)]] | paper | Polynomial equipment interfaces and experimental protocols (Bilionis 2026) |
 | [[Adjunction]] | definition | Adjunction |
+| [[Cartesian closed category]] | definition | Cartesian closed category |
 | [[Category]] | definition | Category |
 | [[Cofree comonoid on a polynomial]] | theorem | Cofree comonoid on a polynomial |
 | [[Dependent lens]] | definition | Dependent lens |
 | [[Dynamical system as lens]] | definition | Dynamical system as a lens |
 | [[Enriched category]] | definition | Enriched category |
+| [[F-algebra]] | definition | F-algebra |
 | [[Functor]] | definition | Functor |
 | [[Galois connection]] | definition | Galois connection |
 | [[Hypergraph category]] | concept | Hypergraph category |

@@ -42,11 +42,13 @@ A schema is a category $C$; an instance is a functor $C\to\mathrm{Set}$ (Def. 3.
 
 [[Functor]]s map between categories, [[Natural transformation]]s map between functors, [[Adjunction]] relates two categories. A category with a tensor is a [[Monoidal category]]. Limits and colimits: [[Universal property]].
 
-**Covered in**: Fong-Spivak (Seven Sketches) ch. 3 (pp. 81-90, categories, free categories, Set, isomorphism)
-**Sources**: Fong, Spivak, Seven Sketches (2019), ch. 3; file `text_books/Mathmatics/Category Theory/Spivak, Fong - Seven Sketches in Compositionality.pdf`.
-**Last updated**: 2026-11-06
+**Covered in**: Fong-Spivak (Seven Sketches) ch. 3 (pp. 81-90, categories, free categories, Set, isomorphism); Pierce, Basic Category Theory for Computer Scientists §1.1-1.3 (pp. 1-16, categories, diagrams, monos, epis, isos)
+**Sources**: Fong, Spivak, Seven Sketches (2019), ch. 3; file `text_books/Mathmatics/Category Theory/Spivak, Fong - Seven Sketches in Compositionality.pdf`; Pierce, Basic Category Theory for Computer Scientists (1991); `text_books/Mathmatics/Category Theory/Pierce - Basic Category Theory for Computer Scientists.pdf`.
+**Last updated**: 2026-12-21
 
 ---
 
 ## Related pages
 [[Functor]] · [[Natural transformation]] · [[Adjunction]] · [[Monoidal category]] · [[Universal property]] · [[Preorder]] · [[Enriched category]] · [[Signal flow graph]] · [[Topos]]
+- [[F-algebra]]
+- [[Cartesian closed category]]

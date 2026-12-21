@@ -53,3 +53,4 @@ The state system $Sy^S$ carries a do-nothing section $\epsilon$ and a transition
 
 ## Related pages
 [[Dynamical system as lens]] · [[Dependent lens]] · [[Polynomial functor]] · [[Polynomial comonoid]] · [[Poly composition product]]
+- [[Agent harnesses (Reimer 2026)]]

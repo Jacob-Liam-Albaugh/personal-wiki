@@ -36,13 +36,15 @@ For $F : C\to D$, precomposition $\Delta_F : \mathrm{Set}^D\to\mathrm{Set}^C$ pu
 
 ## Where it appears
 
+- Pierce defines hom-functors $\mathcal{C}(A,-)$ (Ex. 2.1.11, p. 39) and endofunctor algebras: [[F-algebra]].
 [[Natural transformation]] compares two functors; [[Adjunction]] pairs two functors; [[Yoneda lemma]] concerns representable functors. Hosts: [[Category]].
 
-**Covered in**: Fong-Spivak (Seven Sketches) ch. 3 (pp. 91-107, functors, instances, pullback along a functor, data migration)
-**Sources**: Fong, Spivak, Seven Sketches (2019), ch. 3; file `text_books/Mathmatics/Category Theory/Spivak, Fong - Seven Sketches in Compositionality.pdf`.
-**Last updated**: 2026-11-06
+**Covered in**: Fong-Spivak (Seven Sketches) ch. 3 (pp. 91-107, functors, instances, pullback along a functor, data migration); Pierce §2.1 (pp. 36-39, functors, hom-functors)
+**Sources**: Fong, Spivak, Seven Sketches (2019), ch. 3; file `text_books/Mathmatics/Category Theory/Spivak, Fong - Seven Sketches in Compositionality.pdf`; Pierce, Basic Category Theory for Computer Scientists (1991); `text_books/Mathmatics/Category Theory/Pierce - Basic Category Theory for Computer Scientists.pdf`.
+**Last updated**: 2026-12-21
 
 ---
 
 ## Related pages
 [[Category]] · [[Natural transformation]] · [[Adjunction]] · [[Yoneda lemma]] · [[Polynomial functor]] · [[Preorder]] · [[Signal flow graph]] · [[Operad]] · [[Topos]]
+- [[F-algebra]]
